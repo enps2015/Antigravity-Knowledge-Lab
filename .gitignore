@@ -1,0 +1,26 @@
+# Ambientes e artefatos Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks Jupyter
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Arquivos temporários e logs locais
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db

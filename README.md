@@ -70,6 +70,6 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - [x] **KW-01 — Reconhecimento inicial e diagnóstico** *(Concluída; evidências preservadas e auditadas em [evaluations/kw-01-baseline.md](evaluations/kw-01-baseline.md))*
 - [x] **KW-02 — Fundação do laboratório** *(Concluída; commit `28ee5a7c76b87e13a5edd2c2579f76e739191b69`, árvore limpa)*
 - [x] **KW-03 — Pesquisa científica/tecnológica e análise crítica** *(Concluída; commit `5265445da87237ac5e89decd46b87ad167796bca`, Red-Team Rodada 2 `17/18`)*
-- [ ] **KW-04 — Diagnóstico empírico dos dados do IARA Data Hub** *(Blocos 1–4, Política Híbrida Opção C, correções `M1–M4`/`m1–m8`, suíte `pytest` [`12 passed` / `11 passed, 1 skipped` clone limpo] e Red-Team Rodada 3 `17/18` **`APROVADO PARA COMMIT`** concluídos; aguardando autorização explícita do responsável para `git add`/`git commit` — ver [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md))*
+- [x] **KW-04 — Diagnóstico empírico dos dados do IARA Data Hub** *(Concluída; commit `a81131db71dbc744b85cc6adb102d249a16defb2`, Política Híbrida Opção C, suíte `12/12` e Red-Team Rodada 3 `17/18` — ver [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md))*
 - [ ] **KW-05 — Pipeline reproduzível, baselines estatísticos e avaliação de rigor (Evals)** *(Planejada)*
 - [ ] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Planejada)*

@@ -1,0 +1,515 @@
+{
+  "mission": "KW-05",
+  "sistema_fonte": "SNIS",
+  "periodo": "2017-2022",
+  "observacao_metodologica": "Extracao filtrada exclusivamente para os 8 codigos IBGE da RMB; nenhum municipio externo armazenado.",
+  "years": {
+    "2022": {
+      "records_by_cod6": {
+        "150080": {
+          "cod_ibge_6": "150080",
+          "fonte_interna": "Planilha_AE2022_Completa_Regionais/COSANPA/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 42.74,
+          "IN023": null,
+          "IN049": 35.06,
+          "IN056": 3.42,
+          "IN016": 100.0,
+          "IN046": 3.19,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150140": {
+          "cod_ibge_6": "150140",
+          "fonte_interna": "Planilha_AE2022_Completa_Regionais/COSANPA/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 95.52,
+          "IN023": null,
+          "IN049": 35.1,
+          "IN056": 19.88,
+          "IN016": 37.9,
+          "IN046": 2.38,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150240": {
+          "cod_ibge_6": "150240",
+          "fonte_interna": "Planilha_AE2022_Completa_Regionais/COSANPA/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 26.31,
+          "IN023": null,
+          "IN049": 37.05,
+          "IN056": 0.78,
+          "IN016": 96.11,
+          "IN046": 7.73,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150442": {
+          "cod_ibge_6": "150442",
+          "fonte_interna": "Planilha_AE2022_Completa_Regionais/COSANPA/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 48.99,
+          "IN023": null,
+          "IN049": 29.63,
+          "IN056": 13.83,
+          "IN016": 100.0,
+          "IN046": 10.22,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150150": {
+          "cod_ibge_6": "150150",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2022/Planilha_Pesquisa_Simplificada_AE2022.xlsx",
+          "pesquisa_simplificada": true,
+          "sigla_prestador": "PMB",
+          "abrangencia": "Local",
+          "tipo_servico": "Água",
+          "POP_TOT": 63567
+        },
+        "150650": {
+          "cod_ibge_6": "150650",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2022/Planilha_Pesquisa_Simplificada_AE2022.xlsx",
+          "pesquisa_simplificada": true,
+          "sigla_prestador": "SAAE",
+          "abrangencia": "Local",
+          "tipo_servico": "Água",
+          "POP_TOT": 73019
+        }
+      },
+      "upstream_entries_used": [
+        {
+          "entry": "Planilhas_AE2022/Planilha_AE2022_Completa_Regionais.zip::Planilha_AE2022_Completa_Regionais/COSANPA/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "bytes": 113664,
+          "sha256": "c17e7887a0f6c3f76e37437e3b42fd9ae223b02151f717030eb1efdc13810d47"
+        },
+        {
+          "entry": "Planilhas_AE2022/Planilha_AE2022_Completa_Regionais.zip::Planilha_AE2022_Completa_Regionais/COSANPA/Planilha_AE_Informacoes_COSANPA-15014000.xls",
+          "bytes": 222720,
+          "sha256": "9ab96c48e1f132606c3ee9f71791477a52b86632ef25339029c0633a2042de57"
+        },
+        {
+          "entry": "Planilhas_AE2022/Planilha_Pesquisa_Simplificada_AE2022.zip::Planilha_Pesquisa_Simplificada_AE2022/Planilha_Pesquisa_Simplificada_AE2022.xlsx",
+          "bytes": 599740,
+          "sha256": "cd6f6e8ffc5a2b037833ec0fec9fd205ed9ab85691f2e43173d3b0944e326516"
+        }
+      ]
+    },
+    "2021": {
+      "records_by_cod6": {
+        "150080": {
+          "cod_ibge_6": "150080",
+          "fonte_interna": "Planilha_AE2021_Completa_Regionais/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 33.79,
+          "IN023": 33.88,
+          "IN049": 49.49,
+          "IN056": 2.86,
+          "IN016": 100.0,
+          "IN046": 4.48,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150140": {
+          "cod_ibge_6": "150140",
+          "fonte_interna": "Planilha_AE2021_Completa_Regionais/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 76.84,
+          "IN023": 77.51,
+          "IN049": 45.17,
+          "IN056": 17.12,
+          "IN016": 49.74,
+          "IN046": 3.63,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150240": {
+          "cod_ibge_6": "150240",
+          "fonte_interna": "Planilha_AE2021_Completa_Regionais/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 21.47,
+          "IN023": 24.23,
+          "IN049": 46.53,
+          "IN056": 0.73,
+          "IN016": 95.79,
+          "IN046": 10.04,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150442": {
+          "cod_ibge_6": "150442",
+          "fonte_interna": "Planilha_AE2021_Completa_Regionais/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 32.13,
+          "IN023": 32.46,
+          "IN049": 49.96,
+          "IN056": 10.49,
+          "IN016": 95.65,
+          "IN046": 19.62,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150150": {
+          "cod_ibge_6": "150150",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2021/Planilha_Pesquisa_Simplificada_AE2021.xls",
+          "sigla_prestador": "PMB",
+          "abrangencia": "Local",
+          "tipo_servico": "Água"
+        },
+        "150650": {
+          "cod_ibge_6": "150650",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2021/Planilha_Pesquisa_Simplificada_AE2021.xls",
+          "sigla_prestador": "SAAE",
+          "abrangencia": "Local",
+          "tipo_servico": "Água"
+        }
+      },
+      "upstream_entries_used": [
+        {
+          "entry": "Planilhas_AE2021/Planilha_AE2021_Completa_Regionais.zip::Planilha_AE2021_Completa_Regionais/Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "bytes": 103936,
+          "sha256": "a2cdd6c56d25528da54f547f5e86f821451a568d1854449f61003ac62ff1947c"
+        },
+        {
+          "entry": "Planilhas_AE2021/Planilha_AE2021_Completa_Regionais.zip::Planilha_AE2021_Completa_Regionais/Planilha_AE_Informacoes_COSANPA-15014000.xls",
+          "bytes": 174080,
+          "sha256": "75349e25b7a600419a5a765ba21f19fa57d806bd21f7738b91f8abca8c1dd148"
+        },
+        {
+          "entry": "Planilhas_AE2021/Planilha_Pesquisa_Simplificada_AE2021.zip::Planilha_Pesquisa_Simplificada_AE2021/Planilha_Pesquisa_Simplificada_AE2021.xls",
+          "bytes": 1781760,
+          "sha256": "30db1211d417badb2df455ed228282aaba68d5e3845a23bfe1b83bd58899dd7f"
+        }
+      ]
+    },
+    "2020": {
+      "records_by_cod6": {
+        "150080": {
+          "cod_ibge_6": "150080",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 33.8,
+          "IN023": 33.88,
+          "IN049": 46.68,
+          "IN056": 2.38,
+          "IN016": 100.0,
+          "IN046": 4.39
+        },
+        "150140": {
+          "cod_ibge_6": "150140",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 73.41,
+          "IN023": 74.04,
+          "IN049": 40.99,
+          "IN056": 17.14,
+          "IN016": 49.74,
+          "IN046": 3.61
+        },
+        "150240": {
+          "cod_ibge_6": "150240",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 21.6,
+          "IN023": 24.38,
+          "IN049": 48.28,
+          "IN056": 0.73,
+          "IN016": 100.0,
+          "IN046": 4.02
+        },
+        "150442": {
+          "cod_ibge_6": "150442",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 30.67,
+          "IN023": 30.99,
+          "IN049": 51.55,
+          "IN056": 10.66,
+          "IN016": 100.0,
+          "IN046": 26.89
+        },
+        "150150": {
+          "cod_ibge_6": "150150",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2020.xlsx",
+          "pesquisa_simplificada": true,
+          "sigla_prestador": "PMB",
+          "abrangencia": "Local",
+          "tipo_servico": "Água",
+          "POP_TOT": 63768
+        },
+        "150650": {
+          "cod_ibge_6": "150650",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2020.xlsx",
+          "pesquisa_simplificada": true,
+          "sigla_prestador": "SAAE",
+          "abrangencia": "Local",
+          "tipo_servico": "Água",
+          "POP_TOT": 71837
+        }
+      },
+      "upstream_entries_used": [
+        {
+          "entry": "Planilha_AE2020_Completa_Regionais.zip::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "bytes": 104960,
+          "sha256": "0c7bb87136e2417c3b3d8b97c8799d8292fbf9f8cbab06746099b53bba993a64"
+        },
+        {
+          "entry": "Planilha_AE2020_Completa_Regionais.zip::Planilha_AE_Informacoes_COSANPA-15014000.xlsx",
+          "bytes": 100464,
+          "sha256": "b4d52b5e2dc6b60a458d2c131fd173d96b171d5758b828bce586db5d7216a0eb"
+        },
+        {
+          "entry": "Planilha_Pesquisa_Simplificada_AE2020.zip::Planilha_Pesquisa_Simplificada_AE2020.xlsx",
+          "bytes": 516131,
+          "sha256": "2c5bf9ff224a1026f9b5a79a7798767a1ca987d2ca277ae40a710520af441aeb"
+        }
+      ]
+    },
+    "2019": {
+      "records_by_cod6": {
+        "150080": {
+          "cod_ibge_6": "150080",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água e Esgotos",
+          "IN055": 32.42,
+          "IN023": 32.5,
+          "IN049": 38.88,
+          "IN056": 2.08,
+          "IN016": 100.0,
+          "IN046": 6.84
+        },
+        "150140": {
+          "cod_ibge_6": "150140",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água e Esgotos",
+          "IN055": 71.5,
+          "IN023": 72.11,
+          "IN049": 40.37,
+          "IN056": 15.77,
+          "IN016": 9.22,
+          "IN046": 2.82
+        },
+        "150240": {
+          "cod_ibge_6": "150240",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água",
+          "IN055": 24.87,
+          "IN023": 28.08,
+          "IN049": 48.2,
+          "IN056": null,
+          "IN016": null,
+          "IN046": null
+        },
+        "150442": {
+          "cod_ibge_6": "150442",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água e Esgotos",
+          "IN055": 31.17,
+          "IN023": 31.5,
+          "IN049": 47.5,
+          "IN056": 10.83,
+          "IN016": 44.51,
+          "IN046": 18.92
+        },
+        "150650": {
+          "cod_ibge_6": "150650",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2019.xls",
+          "sigla_prestador": "SAAE",
+          "abrangencia": "Local",
+          "tipo_servico": "Água"
+        }
+      },
+      "upstream_entries_used": [
+        {
+          "entry": "Planilha_AE2019_Completa_Regionais.zip::Planilha_AE_Informacoes_COSANPA-15014000.xls",
+          "bytes": 162304,
+          "sha256": "72a22e1c0b840041d53e325c8006349ebf7dd3aa4c7bbf216c45e88341992029"
+        },
+        {
+          "entry": "Planilha_AE2019_Completa_Regionais.zip::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "bytes": 104448,
+          "sha256": "fda09ac43e63af6fd02a0d7df77610dc17c45a548417b5eac76d2f93528a687c"
+        },
+        {
+          "entry": "Planilha_Pesquisa_Simplificada_AE2019.zip::Planilha_Pesquisa_Simplificada_AE2019.xls",
+          "bytes": 1475584,
+          "sha256": "f98f0d1b2941cbb238c8a495d4265df908fc38a50afe5e27bd9db12850d707d9"
+        }
+      ]
+    },
+    "2018": {
+      "records_by_cod6": {
+        "150130": {
+          "cod_ibge_6": "150130",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2018.xls",
+          "sigla_prestador": "ASF",
+          "abrangencia": "Local",
+          "tipo_servico": "Água"
+        },
+        "150150": {
+          "cod_ibge_6": "150150",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2018.xls",
+          "sigla_prestador": "PMB",
+          "abrangencia": "Local",
+          "tipo_servico": "Água"
+        },
+        "150240": {
+          "cod_ibge_6": "150240",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Esgoto",
+          "IN055": 25.09,
+          "IN023": 28.32,
+          "IN049": 44.97,
+          "IN056": null,
+          "IN016": null,
+          "IN046": null
+        },
+        "150650": {
+          "cod_ibge_6": "150650",
+          "fonte_interna": "Planilha_Pesquisa_Simplificada_AE2018.xls",
+          "sigla_prestador": "SAAE",
+          "abrangencia": "Local",
+          "tipo_servico": "Água"
+        },
+        "150080": {
+          "cod_ibge_6": "150080",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água e Esgotos",
+          "IN055": 32.63,
+          "IN023": 32.71,
+          "IN049": 49.82,
+          "IN056": 2.05,
+          "IN016": 50.0,
+          "IN046": 1.75
+        },
+        "150140": {
+          "cod_ibge_6": "150140",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água e Esgotos",
+          "IN055": 70.3,
+          "IN023": 70.9,
+          "IN049": 39.87,
+          "IN056": 13.56,
+          "IN016": 9.05,
+          "IN046": 2.33
+        },
+        "150442": {
+          "cod_ibge_6": "150442",
+          "fonte_interna": "Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "tipo_servico": "Água e Esgotos",
+          "IN055": 31.68,
+          "IN023": 32.01,
+          "IN049": 46.62,
+          "IN056": 11.01,
+          "IN016": 50.0,
+          "IN046": 15.59
+        }
+      },
+      "upstream_entries_used": [
+        {
+          "entry": "Planilha_Pesquisa_Simplificada_AE2018.zip::Planilha_Pesquisa_Simplificada_AE2018.xls",
+          "bytes": 1384448,
+          "sha256": "de31e66389f933fa6d4de0f2d03cffd7acb954a51fcccaa29d1f70ba4b0bfea9"
+        },
+        {
+          "entry": "Planilhas_AE2018_Completa_Regionais.zip::Planilha_AE_Informacoes_COSANPA-15014000.xls",
+          "bytes": 169984,
+          "sha256": "0461cfd8320931639d50651fa067b765cde5616f9f4554a4d221b8974f466128"
+        },
+        {
+          "entry": "Planilhas_AE2018_Completa_Regionais.zip::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "bytes": 104448,
+          "sha256": "88b704523aaf778048e3b8748ebbcdf1cf9343fbfd4c37af3dbeb5a1cf74ca72"
+        }
+      ]
+    },
+    "2017": {
+      "records_by_cod6": {
+        "150080": {
+          "cod_ibge_6": "150080",
+          "fonte_interna": "Regionais::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 32.42,
+          "IN023": 32.5,
+          "IN049": 41.72,
+          "IN056": 0.98,
+          "IN016": 33.8,
+          "IN046": 0.77,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150140": {
+          "cod_ibge_6": "150140",
+          "fonte_interna": "Regionais::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 71.27,
+          "IN023": 71.88,
+          "IN049": 36.42,
+          "IN056": 12.99,
+          "IN016": 20.21,
+          "IN046": 0.78,
+          "tipo_servico": "Água e Esgotos"
+        },
+        "150240": {
+          "cod_ibge_6": "150240",
+          "fonte_interna": "Regionais::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 25.13,
+          "IN023": 28.36,
+          "IN049": 61.06,
+          "IN056": null,
+          "IN016": null,
+          "IN046": null,
+          "tipo_servico": "Água"
+        },
+        "150442": {
+          "cod_ibge_6": "150442",
+          "fonte_interna": "Regionais::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "sigla_prestador": "COSANPA",
+          "abrangencia": "Regional",
+          "IN055": 21.86,
+          "IN023": 22.09,
+          "IN049": 37.11,
+          "IN056": null,
+          "IN016": null,
+          "IN046": null,
+          "tipo_servico": "Água"
+        }
+      },
+      "upstream_entries_used": [
+        {
+          "entry": "Regionais::Planilha_AE_Indicadores_COSANPA-15014000.xls",
+          "bytes": 93184,
+          "sha256": "b928de94a01016683a9f763eb067bb7f0c70d34aec98b0e486774a1d609a1e98"
+        },
+        {
+          "entry": "Regionais::Planilha_AE_Informacoes_COSANPA-15014000.xls",
+          "bytes": 161280,
+          "sha256": "49c5cf4632e643cf2f7540769339cfd1348be9576dc8f31c7c97853ff38052d2"
+        }
+      ]
+    }
+  }
+}

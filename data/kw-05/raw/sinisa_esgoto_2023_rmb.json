@@ -1,0 +1,354 @@
+{
+  "mission": "KW-05",
+  "sistema_fonte": "SINISA",
+  "ano_referencia": 2023,
+  "origin_zip_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/SINISA_ESGOTO_Planilhas_2023_v2.zip",
+  "upstream_entries": {
+    "Esgoto - Base Municipal/SINISA_ESGOTO_Indicadores_Base Municipal_2023_V2.xlsx": {
+      "bytes": 1413127,
+      "sha256": "a6adb0daca3330f6762c5ad9c0b0102aeb0aa05a1b0967c2a0bdb411a6f6379d"
+    },
+    "Esgoto - Base Municipal/SINISA_ESGOTO_Informacoes_Gestao Tecnica Esgoto_Base Municipal_2023_V2.xlsx": {
+      "bytes": 1586723,
+      "sha256": "637ab3ec286e2f871edcec6bdc5826a0931022aa6129752e341ea8e4a04c57a9"
+    }
+  },
+  "indicadores_rmb": {
+    "sheets_headers": {
+      "Atendimento": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0003": "Abrangência",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla",
+        "IES0001": "Atendimento da população total com rede coletora de esgoto",
+        "IES0002": "Atendimento da população urbana com rede coletora de esgoto"
+      },
+      "Estruturais e Operacionais": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0003": "Abrangência",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla",
+        "IES2003": "Esgoto tratado referido à água consumida",
+        "IES2004": "Esgoto tratado referido ao esgoto coletado"
+      },
+      "Qualidade": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0003": "Abrangência",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla"
+      },
+      "Administrativo e Financeiro": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0003": "Abrangência",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Atendimento": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES0001": 13.68,
+          "IES0002": 13.83
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES2003": 31.03,
+          "IES2004": 100
+        },
+        "Qualidade": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1501303": {
+        "Atendimento": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "IES0001": 13.08,
+          "IES0002": 35.97
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "IES2003": 39.05,
+          "IES2004": 100
+        },
+        "Qualidade": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF"
+        }
+      },
+      "1506351": {},
+      "1506500": {},
+      "1501402": {
+        "Atendimento": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES0001": 19.34,
+          "IES0002": 19.51
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES2003": 27.51,
+          "IES2004": 100
+        },
+        "Qualidade": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1502400": {
+        "Atendimento": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES0001": 0.77,
+          "IES0002": 0.87
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES2003": 3.33,
+          "IES2004": 100
+        },
+        "Qualidade": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1500800": {
+        "Atendimento": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista; Município",
+          "CAD0003": "Regional; Local",
+          "CAD0005": "Companhia de Saneamento do Pará; Prefeitura Municipal de Ananindeua",
+          "CAD0006": "COSANPA; PMA",
+          "IES0001": 37.39,
+          "IES0002": 37.48
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista; Município",
+          "CAD0003": "Regional; Local",
+          "CAD0005": "Companhia de Saneamento do Pará; Prefeitura Municipal de Ananindeua",
+          "CAD0006": "COSANPA; PMA",
+          "IES2003": 39.22,
+          "IES2004": 61.62
+        },
+        "Qualidade": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista; Município",
+          "CAD0003": "Regional; Local",
+          "CAD0005": "Companhia de Saneamento do Pará; Prefeitura Municipal de Ananindeua",
+          "CAD0006": "COSANPA; PMA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista; Município",
+          "CAD0003": "Regional; Local",
+          "CAD0005": "Companhia de Saneamento do Pará; Prefeitura Municipal de Ananindeua",
+          "CAD0006": "COSANPA; PMA"
+        }
+      },
+      "1501501": {}
+    }
+  },
+  "gestao_tecnica_rmb": {
+    "sheets_headers": {
+      "Gestão Técnica de Esgoto": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Juridica",
+        "CAD0003": "Abrangência",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla",
+        "DFE0001": "População Total Residente",
+        "DFE0002": "População Urbana Residente",
+        "GTE0001": "População urbana atendida com rede de esgotamento sanitário",
+        "GTE0002": "População rural atendida com rede de esgotamento sanitário",
+        "GTE1002": "Volume total de esgoto coletado",
+        "GTE1014": "Volume total de esgoto tratado"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Gestão Técnica de Esgoto": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 112906,
+          "DFE0002": 111735,
+          "GTE0001": 15449,
+          "GTE0002": 0,
+          "GTE1002": 828.12,
+          "GTE1014": 828.12
+        }
+      },
+      "1501303": {
+        "Gestão Técnica de Esgoto": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "DFE0001": 127942,
+          "DFE0002": 46505,
+          "GTE0001": 16729,
+          "GTE0002": 0,
+          "GTE1002": 671.58,
+          "GTE1014": 671.58
+        }
+      },
+      "1506351": {},
+      "1506500": {},
+      "1501402": {
+        "Gestão Técnica de Esgoto": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 1316365,
+          "DFE0002": 1305100,
+          "GTE0001": 254572,
+          "GTE0002": 0,
+          "GTE1002": 15574.67,
+          "GTE1014": 15574.67
+        }
+      },
+      "1502400": {
+        "Gestão Técnica de Esgoto": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 194195,
+          "DFE0002": 172021,
+          "GTE0001": 1499,
+          "GTE0002": 0,
+          "GTE1002": 88.59,
+          "GTE1014": 88.59
+        }
+      },
+      "1500800": {
+        "Gestão Técnica de Esgoto": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista | Município",
+          "CAD0003": "Regional | Local",
+          "CAD0005": "Companhia de Saneamento do Pará | Prefeitura Municipal de Ananindeua",
+          "CAD0006": "COSANPA | PMA",
+          "DFE0001": 483572,
+          "DFE0002": 482382,
+          "GTE0001": 180809,
+          "GTE0002": 0,
+          "GTE1002": 6757.57,
+          "GTE1014": 4163.93
+        }
+      },
+      "1501501": {}
+    }
+  }
+}

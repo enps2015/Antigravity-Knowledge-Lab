@@ -1,0 +1,1726 @@
+{
+  "mission": "KW-05",
+  "generated_at": "2026-12-02T19:06:40-03:00",
+  "guardrails": {
+    "ecological_causal_inference": "PROHIBITED",
+    "direct_12_bin_standardization": "PROHIBITED",
+    "ml_xgboost_rf_shap_on_n72": "PROHIBITED",
+    "snis_sinisa_mixing": "PROHIBITED",
+    "ibge_2023_silent_imputation": "PROHIBITED"
+  },
+  "descriptive_and_spatial": {
+    "panel_8x9_rows": 72,
+    "panel_7x9_rows": 63,
+    "panel_8x9_sih_total": 28982,
+    "panel_8x9_sih_lt5": 16385,
+    "panel_8x9_sih_ge5": 12597,
+    "panel_7x9_sih_total": 28239,
+    "panel_7x9_sih_lt5": 15940,
+    "per_municipality_summary": [
+      {
+        "cod_ibge_7": "1500800",
+        "municipio": "Ananindeua",
+        "sih_total_2017_2025": 7487,
+        "sih_lt5_2017_2025": 1523,
+        "sih_ge5_2017_2025": 5964,
+        "sih_pct_lt5_mean": 19.78,
+        "sih_total_median_annual": 156.0,
+        "sih_total_iqr_annual": 1674.0,
+        "taxa_bruta_100k_mean_excl2023": 175.35,
+        "taxa_bruta_100k_min_excl2023": 17.96,
+        "taxa_bruta_100k_max_excl2023": 382.96,
+        "ans_cobertura_mean_pct": 18.14
+      },
+      {
+        "cod_ibge_7": "1501303",
+        "municipio": "Barcarena",
+        "sih_total_2017_2025": 743,
+        "sih_lt5_2017_2025": 445,
+        "sih_ge5_2017_2025": 298,
+        "sih_pct_lt5_mean": 60.61,
+        "sih_total_median_annual": 86.0,
+        "sih_total_iqr_annual": 24.0,
+        "taxa_bruta_100k_mean_excl2023": 65.65,
+        "taxa_bruta_100k_min_excl2023": 35.68,
+        "taxa_bruta_100k_max_excl2023": 103.14,
+        "ans_cobertura_mean_pct": 13.9
+      },
+      {
+        "cod_ibge_7": "1501402",
+        "municipio": "Belém",
+        "sih_total_2017_2025": 17409,
+        "sih_lt5_2017_2025": 13009,
+        "sih_ge5_2017_2025": 4400,
+        "sih_pct_lt5_mean": 72.88,
+        "sih_total_median_annual": 2279.0,
+        "sih_total_iqr_annual": 1460.0,
+        "taxa_bruta_100k_mean_excl2023": 141.29,
+        "taxa_bruta_100k_min_excl2023": 47.23,
+        "taxa_bruta_100k_max_excl2023": 219.45,
+        "ans_cobertura_mean_pct": 29.67
+      },
+      {
+        "cod_ibge_7": "1501501",
+        "municipio": "Benevides",
+        "sih_total_2017_2025": 185,
+        "sih_lt5_2017_2025": 82,
+        "sih_ge5_2017_2025": 103,
+        "sih_pct_lt5_mean": 44.64,
+        "sih_total_median_annual": 13.0,
+        "sih_total_iqr_annual": 20.0,
+        "taxa_bruta_100k_mean_excl2023": 35.96,
+        "taxa_bruta_100k_min_excl2023": 13.05,
+        "taxa_bruta_100k_max_excl2023": 90.78,
+        "ans_cobertura_mean_pct": 6.47
+      },
+      {
+        "cod_ibge_7": "1502400",
+        "municipio": "Castanhal",
+        "sih_total_2017_2025": 1491,
+        "sih_lt5_2017_2025": 703,
+        "sih_ge5_2017_2025": 788,
+        "sih_pct_lt5_mean": 46.89,
+        "sih_total_median_annual": 180.0,
+        "sih_total_iqr_annual": 51.0,
+        "taxa_bruta_100k_mean_excl2023": 83.76,
+        "taxa_bruta_100k_min_excl2023": 42.31,
+        "taxa_bruta_100k_max_excl2023": 114.21,
+        "ans_cobertura_mean_pct": 7.33
+      },
+      {
+        "cod_ibge_7": "1504422",
+        "municipio": "Marituba",
+        "sih_total_2017_2025": 988,
+        "sih_lt5_2017_2025": 446,
+        "sih_ge5_2017_2025": 542,
+        "sih_pct_lt5_mean": 44.35,
+        "sih_total_median_annual": 77.0,
+        "sih_total_iqr_annual": 166.0,
+        "taxa_bruta_100k_mean_excl2023": 89.86,
+        "taxa_bruta_100k_min_excl2023": 16.75,
+        "taxa_bruta_100k_max_excl2023": 189.45,
+        "ans_cobertura_mean_pct": 5.46
+      },
+      {
+        "cod_ibge_7": "1506351",
+        "municipio": "Santa Bárbara do Pará",
+        "sih_total_2017_2025": 38,
+        "sih_lt5_2017_2025": 15,
+        "sih_ge5_2017_2025": 23,
+        "sih_pct_lt5_mean": 39.34,
+        "sih_total_median_annual": 3.0,
+        "sih_total_iqr_annual": 5.0,
+        "taxa_bruta_100k_mean_excl2023": 22.5,
+        "taxa_bruta_100k_min_excl2023": 8.88,
+        "taxa_bruta_100k_max_excl2023": 48.3,
+        "ans_cobertura_mean_pct": 2.63
+      },
+      {
+        "cod_ibge_7": "1506500",
+        "municipio": "Santa Izabel do Pará",
+        "sih_total_2017_2025": 641,
+        "sih_lt5_2017_2025": 162,
+        "sih_ge5_2017_2025": 479,
+        "sih_pct_lt5_mean": 26.35,
+        "sih_total_median_annual": 63.0,
+        "sih_total_iqr_annual": 32.0,
+        "taxa_bruta_100k_mean_excl2023": 102.52,
+        "taxa_bruta_100k_min_excl2023": 54.9,
+        "taxa_bruta_100k_max_excl2023": 169.82,
+        "ans_cobertura_mean_pct": 2.68
+      }
+    ],
+    "covid_period_summary": {
+      "pre_covid_2017_2019": {
+        "years": [
+          2017,
+          2018,
+          2019
+        ],
+        "sih_res_atend_total": 16506,
+        "sih_res_atend_lt5": 8779,
+        "sih_res_atend_ge5": 7727,
+        "pct_lt5": 53.19
+      },
+      "covid_2020_2022": {
+        "years": [
+          2020,
+          2021,
+          2022
+        ],
+        "sih_res_atend_total": 8178,
+        "sih_res_atend_lt5": 5291,
+        "sih_res_atend_ge5": 2887,
+        "pct_lt5": 64.7
+      },
+      "pos_covid_2023_2025": {
+        "years": [
+          2023,
+          2024,
+          2025
+        ],
+        "sih_res_atend_total": 4298,
+        "sih_res_atend_lt5": 2315,
+        "sih_res_atend_ge5": 1983,
+        "pct_lt5": 53.86
+      }
+    },
+    "structural_breaks": {
+      "belem_sih_by_year": {
+        "2017": 3187,
+        "2018": 2898,
+        "2019": 2646,
+        "2020": 2279,
+        "2021": 2423,
+        "2022": 1186,
+        "2023": 906,
+        "2024": 1224,
+        "2025": 660
+      },
+      "ananindeua_sih_by_year": {
+        "2017": {
+          "sih_res_atend_total": 1962,
+          "sih_res_atend_lt5": 544,
+          "sih_res_atend_ge5": 1418
+        },
+        "2018": {
+          "sih_res_atend_total": 1810,
+          "sih_res_atend_lt5": 378,
+          "sih_res_atend_ge5": 1432
+        },
+        "2019": {
+          "sih_res_atend_total": 2032,
+          "sih_res_atend_lt5": 375,
+          "sih_res_atend_ge5": 1657
+        },
+        "2020": {
+          "sih_res_atend_total": 1040,
+          "sih_res_atend_lt5": 92,
+          "sih_res_atend_ge5": 948
+        },
+        "2021": {
+          "sih_res_atend_total": 139,
+          "sih_res_atend_lt5": 31,
+          "sih_res_atend_ge5": 108
+        },
+        "2022": {
+          "sih_res_atend_total": 86,
+          "sih_res_atend_lt5": 13,
+          "sih_res_atend_ge5": 73
+        },
+        "2023": {
+          "sih_res_atend_total": 126,
+          "sih_res_atend_lt5": 28,
+          "sih_res_atend_ge5": 98
+        },
+        "2024": {
+          "sih_res_atend_total": 156,
+          "sih_res_atend_lt5": 33,
+          "sih_res_atend_ge5": 123
+        },
+        "2025": {
+          "sih_res_atend_total": 136,
+          "sih_res_atend_lt5": 29,
+          "sih_res_atend_ge5": 107
+        }
+      }
+    },
+    "spearman_censo_2022_transversal": {
+      "method_note": "Transversal M=8 em 2022; baixo poder estatistico e risco de falacia ecologica; associacao descritiva apenas.",
+      "correlations": [
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_agua_rede_principal_pct",
+          "covariate_label": "Rede geral de agua Censo 2022 (%)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": -0.2857,
+          "p_value": 0.4927
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_agua_rede_principal_pct",
+          "covariate_label": "Rede geral de agua Censo 2022 (%)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": -0.1905,
+          "p_value": 0.6514
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_agua_rede_principal_pct",
+          "covariate_label": "Rede geral de agua Censo 2022 (%)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": -0.2857,
+          "p_value": 0.4927
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_esgoto_rede_fossa_lig_pct",
+          "covariate_label": "Rede ou fossa ligada a rede Censo 2022 (%)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": 0.5,
+          "p_value": 0.207
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_esgoto_rede_fossa_lig_pct",
+          "covariate_label": "Rede ou fossa ligada a rede Censo 2022 (%)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": 0.3571,
+          "p_value": 0.3851
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_esgoto_rede_fossa_lig_pct",
+          "covariate_label": "Rede ou fossa ligada a rede Censo 2022 (%)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": 0.5952,
+          "p_value": 0.1195
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_esgoto_fossa_rudimentar_pct",
+          "covariate_label": "Fossa rudimentar/outro Censo 2022 (%)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": 0.0952,
+          "p_value": 0.8225
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_esgoto_fossa_rudimentar_pct",
+          "covariate_label": "Fossa rudimentar/outro Censo 2022 (%)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": 0.1667,
+          "p_value": 0.6932
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_esgoto_fossa_rudimentar_pct",
+          "covariate_label": "Fossa rudimentar/outro Censo 2022 (%)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": 0.1667,
+          "p_value": 0.6932
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_alfabetizacao_15m_pct",
+          "covariate_label": "Alfabetizacao 15+ anos Censo 2022 (%)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": 0.0238,
+          "p_value": 0.9554
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_alfabetizacao_15m_pct",
+          "covariate_label": "Alfabetizacao 15+ anos Censo 2022 (%)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": -0.0238,
+          "p_value": 0.9554
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_alfabetizacao_15m_pct",
+          "covariate_label": "Alfabetizacao 15+ anos Censo 2022 (%)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": 0.1905,
+          "p_value": 0.6514
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_renda_media_pc_brl",
+          "covariate_label": "Renda domiciliar per capita media Censo 2022 (BRL)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": 0.6667,
+          "p_value": 0.071
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_renda_media_pc_brl",
+          "covariate_label": "Renda domiciliar per capita media Censo 2022 (BRL)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": 0.5,
+          "p_value": 0.207
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_renda_media_pc_brl",
+          "covariate_label": "Renda domiciliar per capita media Censo 2022 (BRL)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": 0.7381,
+          "p_value": 0.0366
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_renda_mediana_pc_brl",
+          "covariate_label": "Renda domiciliar per capita mediana Censo 2022 (BRL)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": 0.619,
+          "p_value": 0.1017
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_renda_mediana_pc_brl",
+          "covariate_label": "Renda domiciliar per capita mediana Censo 2022 (BRL)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": 0.4762,
+          "p_value": 0.2329
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "censo2022_renda_mediana_pc_brl",
+          "covariate_label": "Renda domiciliar per capita mediana Censo 2022 (BRL)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": 0.6905,
+          "p_value": 0.058
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "ans_cobertura_medica_pct",
+          "covariate_label": "Cobertura ANS dez/2022 (%)",
+          "outcome": "taxa_bruta_100k",
+          "spearman_rho": 0.3114,
+          "p_value": 0.4528
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "ans_cobertura_medica_pct",
+          "covariate_label": "Cobertura ANS dez/2022 (%)",
+          "outcome": "taxa_lt5_100k",
+          "spearman_rho": 0.3473,
+          "p_value": 0.3993
+        },
+        {
+          "year": 2022,
+          "n_municipalities": 8,
+          "covariate": "ans_cobertura_medica_pct",
+          "covariate_label": "Cobertura ANS dez/2022 (%)",
+          "outcome": "taxa_bruta_sus_dep_100k",
+          "spearman_rho": 0.4431,
+          "p_value": 0.2715
+        }
+      ]
+    }
+  },
+  "censo_2022_standardization_sir": {
+    "reference_year": 2022,
+    "direct_12_bin_standardization_performed": false,
+    "rationale_against_12_bin_direct": "Dados anuais SIH TabNet disponiveis neste recorte possuem 2 estratos (<5 e >=5) e contagens muito baixas/esparsas em municipios menores (ex.: Santa Barbara n=3 em 2022), tornando a padronizacao direta em 12 faixas instavel e vedada pela politica metodologica.",
+    "rmb_standard_rates_per_100k": {
+      "lt5": 810.7,
+      "ge5": 23.91,
+      "crude_total": 70.95
+    },
+    "municipalities": [
+      {
+        "cod_ibge_7": "1500800",
+        "municipio": "Ananindeua",
+        "pop_total_censo2022": 478778,
+        "pop_0_4": 28889,
+        "pop_5p": 449889,
+        "obs_total": 86,
+        "obs_lt5": 13,
+        "obs_ge5": 73,
+        "taxa_bruta_100k": 17.96,
+        "taxa_lt5_100k": 45.0,
+        "taxa_ge5_100k": 16.23,
+        "expected_cases_rmb_std": 341.79,
+        "sir_rmb_ref": 0.2516,
+        "sir_byar_ci95_low": 0.2013,
+        "sir_byar_ci95_high": 0.3107
+      },
+      {
+        "cod_ibge_7": "1501303",
+        "municipio": "Barcarena",
+        "pop_total_censo2022": 126650,
+        "pop_0_4": 10125,
+        "pop_5p": 116525,
+        "obs_total": 89,
+        "obs_lt5": 51,
+        "obs_ge5": 38,
+        "taxa_bruta_100k": 70.27,
+        "taxa_lt5_100k": 503.7,
+        "taxa_ge5_100k": 32.61,
+        "expected_cases_rmb_std": 109.95,
+        "sir_rmb_ref": 0.8095,
+        "sir_byar_ci95_low": 0.65,
+        "sir_byar_ci95_high": 0.9961
+      },
+      {
+        "cod_ibge_7": "1501402",
+        "municipio": "Belém",
+        "pop_total_censo2022": 1303403,
+        "pop_0_4": 70625,
+        "pop_5p": 1232778,
+        "obs_total": 1186,
+        "obs_lt5": 939,
+        "obs_ge5": 247,
+        "taxa_bruta_100k": 90.99,
+        "taxa_lt5_100k": 1329.56,
+        "taxa_ge5_100k": 20.04,
+        "expected_cases_rmb_std": 867.37,
+        "sir_rmb_ref": 1.3674,
+        "sir_byar_ci95_low": 1.2906,
+        "sir_byar_ci95_high": 1.4475
+      },
+      {
+        "cod_ibge_7": "1501501",
+        "municipio": "Benevides",
+        "pop_total_censo2022": 63567,
+        "pop_0_4": 4550,
+        "pop_5p": 59017,
+        "obs_total": 9,
+        "obs_lt5": 5,
+        "obs_ge5": 4,
+        "taxa_bruta_100k": 14.16,
+        "taxa_lt5_100k": 109.89,
+        "taxa_ge5_100k": 6.78,
+        "expected_cases_rmb_std": 51.0,
+        "sir_rmb_ref": 0.1765,
+        "sir_byar_ci95_low": 0.0805,
+        "sir_byar_ci95_high": 0.335
+      },
+      {
+        "cod_ibge_7": "1502400",
+        "municipio": "Castanhal",
+        "pop_total_censo2022": 192256,
+        "pop_0_4": 13300,
+        "pop_5p": 178956,
+        "obs_total": 207,
+        "obs_lt5": 102,
+        "obs_ge5": 105,
+        "taxa_bruta_100k": 107.67,
+        "taxa_lt5_100k": 766.92,
+        "taxa_ge5_100k": 58.67,
+        "expected_cases_rmb_std": 150.62,
+        "sir_rmb_ref": 1.3743,
+        "sir_byar_ci95_low": 1.1935,
+        "sir_byar_ci95_high": 1.5749
+      },
+      {
+        "cod_ibge_7": "1504422",
+        "municipio": "Marituba",
+        "pop_total_censo2022": 111785,
+        "pop_0_4": 7695,
+        "pop_5p": 104090,
+        "obs_total": 43,
+        "obs_lt5": 22,
+        "obs_ge5": 21,
+        "taxa_bruta_100k": 38.47,
+        "taxa_lt5_100k": 285.9,
+        "taxa_ge5_100k": 20.17,
+        "expected_cases_rmb_std": 87.28,
+        "sir_rmb_ref": 0.4927,
+        "sir_byar_ci95_low": 0.3565,
+        "sir_byar_ci95_high": 0.6637
+      },
+      {
+        "cod_ibge_7": "1506351",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_total_censo2022": 21087,
+        "pop_0_4": 1516,
+        "pop_5p": 19571,
+        "obs_total": 3,
+        "obs_lt5": 1,
+        "obs_ge5": 2,
+        "taxa_bruta_100k": 14.23,
+        "taxa_lt5_100k": 65.96,
+        "taxa_ge5_100k": 10.22,
+        "expected_cases_rmb_std": 16.97,
+        "sir_rmb_ref": 0.1768,
+        "sir_byar_ci95_low": 0.0355,
+        "sir_byar_ci95_high": 0.5165
+      },
+      {
+        "cod_ibge_7": "1506500",
+        "municipio": "Santa Izabel do Pará",
+        "pop_total_censo2022": 73019,
+        "pop_0_4": 5029,
+        "pop_5p": 67990,
+        "obs_total": 59,
+        "obs_lt5": 16,
+        "obs_ge5": 43,
+        "taxa_bruta_100k": 80.8,
+        "taxa_lt5_100k": 318.15,
+        "taxa_ge5_100k": 63.24,
+        "expected_cases_rmb_std": 57.03,
+        "sir_rmb_ref": 1.0346,
+        "sir_byar_ci95_low": 0.7875,
+        "sir_byar_ci95_high": 1.3345
+      }
+    ]
+  },
+  "annual_ecological_models_snis_only": {
+    "policy_compliance": {
+      "strict_snis_only": true,
+      "sinisa_mixed": false,
+      "ibge_2023_excluded": true,
+      "causal_inference_claimed": false,
+      "disclaimer": "Modelos ecologicos longitudinais restritos a 2017-2022; evidenciam associacoes descritivas e forte sobredispersao residual. Nao sustentam inferencia causal nem extrapolacao para municipios fora da amostra COSANPA."
+    },
+    "models": [
+      {
+        "model_id": "A1_snis_water_cosanpa_fe_2017_2022",
+        "description": "4 municipios COSANPA (n=24), agua IN055 + ANS + periodo COVID + efeito fixo municipio",
+        "years_used": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "municipalities_used": [
+          "Ananindeua",
+          "Belém",
+          "Castanhal",
+          "Marituba"
+        ],
+        "n_obs": 24,
+        "outcome": "sih_res_atend_total",
+        "offset_denominator": "pop_ibge",
+        "sinisa_mixed": false,
+        "ibge_2023_used": false,
+        "predictor_centering_means": {
+          "snis_in055": 41.984,
+          "ans_cobertura_medica_pct": 15.188
+        },
+        "poisson": {
+          "aic": 3015.39,
+          "llf": -1500.7,
+          "pearson_chi2": 2218.45,
+          "df_resid": 17,
+          "dispersion_phi": 130.497
+        },
+        "quasi_poisson": {
+          "scale_phi": 130.497,
+          "terms": {
+            "const": {
+              "coef": -5.9922,
+              "se_quasi": 0.4692,
+              "irr": 0.0025,
+              "irr_ci95_low": 0.001,
+              "irr_ci95_high": 0.0063,
+              "p_value_quasi": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.1627,
+              "se_quasi": 0.1647,
+              "irr": 0.8499,
+              "irr_ci95_low": 0.6154,
+              "irr_ci95_high": 1.1736,
+              "p_value_quasi": 0.3232
+            },
+            "ans_cobertura_medica_pct_per10pp": {
+              "coef": 0.0354,
+              "se_quasi": 1.3247,
+              "irr": 1.036,
+              "irr_ci95_low": 0.0772,
+              "irr_ci95_high": 13.8996,
+              "p_value_quasi": 0.9787
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.5676,
+              "se_quasi": 0.2057,
+              "irr": 0.5669,
+              "irr_ci95_low": 0.3788,
+              "irr_ci95_high": 0.8484,
+              "p_value_quasi": 0.0058
+            },
+            "muni_Belém": {
+              "coef": 0.3109,
+              "se_quasi": 1.7721,
+              "irr": 1.3647,
+              "irr_ci95_low": 0.0423,
+              "irr_ci95_high": 43.998,
+              "p_value_quasi": 0.8607
+            },
+            "muni_Castanhal": {
+              "coef": -1.1138,
+              "se_quasi": 1.5358,
+              "irr": 0.3283,
+              "irr_ci95_low": 0.0162,
+              "irr_ci95_high": 6.6626,
+              "p_value_quasi": 0.4683
+            },
+            "muni_Marituba": {
+              "coef": -0.6843,
+              "se_quasi": 1.735,
+              "irr": 0.5044,
+              "irr_ci95_low": 0.0168,
+              "irr_ci95_high": 15.1229,
+              "p_value_quasi": 0.6933
+            }
+          }
+        },
+        "negative_binomial_mle": {
+          "converged": true,
+          "aic": 338.99,
+          "bic": 348.42,
+          "llf": -161.5,
+          "alpha": 0.2162,
+          "alpha_se": 0.0613,
+          "terms": {
+            "const": {
+              "coef": -6.4713,
+              "se": 0.8507,
+              "irr": 0.0015,
+              "irr_ci95_low": 0.0003,
+              "irr_ci95_high": 0.0082,
+              "p_value": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.2037,
+              "se": 0.1792,
+              "irr": 0.8157,
+              "irr_ci95_low": 0.5741,
+              "irr_ci95_high": 1.159,
+              "p_value": 0.2557
+            },
+            "ans_cobertura_medica_pct_per10pp": {
+              "coef": 1.2187,
+              "se": 2.7876,
+              "irr": 3.3828,
+              "irr_ci95_low": 0.0143,
+              "irr_ci95_high": 798.2165,
+              "p_value": 0.662
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.7288,
+              "se": 0.2203,
+              "irr": 0.4825,
+              "irr_ci95_low": 0.3133,
+              "irr_ci95_high": 0.7431,
+              "p_value": 0.0009
+            },
+            "muni_Belém": {
+              "coef": -0.6573,
+              "se": 3.5944,
+              "irr": 0.5182,
+              "irr_ci95_low": 0.0005,
+              "irr_ci95_high": 594.539,
+              "p_value": 0.8549
+            },
+            "muni_Castanhal": {
+              "coef": 0.3603,
+              "se": 3.1066,
+              "irr": 1.4338,
+              "irr_ci95_low": 0.0033,
+              "irr_ci95_high": 632.1921,
+              "p_value": 0.9077
+            },
+            "muni_Marituba": {
+              "coef": 0.9032,
+              "se": 3.5597,
+              "irr": 2.4675,
+              "irr_ci95_low": 0.0023,
+              "irr_ci95_high": 2644.2745,
+              "p_value": 0.7997
+            }
+          }
+        }
+      },
+      {
+        "model_id": "A2_snis_water_sewage_cosanpa_fe_2017_2022",
+        "description": "Subconjunto completo agua IN055 + esgoto IN056 (n=20) + COVID + efeito fixo municipio",
+        "years_used": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "municipalities_used": [
+          "Ananindeua",
+          "Belém",
+          "Castanhal",
+          "Marituba"
+        ],
+        "n_obs": 20,
+        "outcome": "sih_res_atend_total",
+        "offset_denominator": "pop_ibge",
+        "sinisa_mixed": false,
+        "ibge_2023_used": false,
+        "predictor_centering_means": {
+          "snis_in055": 45.533,
+          "snis_in056": 8.465
+        },
+        "poisson": {
+          "aic": 2893.17,
+          "llf": -1439.59,
+          "pearson_chi2": 2150.47,
+          "df_resid": 13,
+          "dispersion_phi": 165.421
+        },
+        "quasi_poisson": {
+          "scale_phi": 165.421,
+          "terms": {
+            "const": {
+              "coef": -5.6978,
+              "se_quasi": 0.5648,
+              "irr": 0.0034,
+              "irr_ci95_low": 0.0011,
+              "irr_ci95_high": 0.0101,
+              "p_value_quasi": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.2602,
+              "se_quasi": 0.2408,
+              "irr": 0.7709,
+              "irr_ci95_low": 0.4808,
+              "irr_ci95_high": 1.2359,
+              "p_value_quasi": 0.2799
+            },
+            "snis_in056_per10pp": {
+              "coef": 0.6542,
+              "se_quasi": 0.9323,
+              "irr": 1.9236,
+              "irr_ci95_low": 0.3094,
+              "irr_ci95_high": 11.9587,
+              "p_value_quasi": 0.4828
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.6857,
+              "se_quasi": 0.2707,
+              "irr": 0.5038,
+              "irr_ci95_low": 0.2963,
+              "irr_ci95_high": 0.8564,
+              "p_value_quasi": 0.0113
+            },
+            "muni_Belém": {
+              "coef": -0.1225,
+              "se_quasi": 1.0199,
+              "irr": 0.8847,
+              "irr_ci95_low": 0.1199,
+              "irr_ci95_high": 6.531,
+              "p_value_quasi": 0.9044
+            },
+            "muni_Castanhal": {
+              "coef": -1.003,
+              "se_quasi": 0.7348,
+              "irr": 0.3668,
+              "irr_ci95_low": 0.0869,
+              "irr_ci95_high": 1.5484,
+              "p_value_quasi": 0.1722
+            },
+            "muni_Marituba": {
+              "coef": -1.3114,
+              "se_quasi": 0.9861,
+              "irr": 0.2695,
+              "irr_ci95_low": 0.039,
+              "irr_ci95_high": 1.8614,
+              "p_value_quasi": 0.1836
+            }
+          }
+        },
+        "negative_binomial_mle": {
+          "converged": true,
+          "aic": 293.11,
+          "bic": 301.08,
+          "llf": -138.55,
+          "alpha": 0.2385,
+          "alpha_se": 0.0737,
+          "terms": {
+            "const": {
+              "coef": -5.4754,
+              "se": 0.8355,
+              "irr": 0.0042,
+              "irr_ci95_low": 0.0008,
+              "irr_ci95_high": 0.0215,
+              "p_value": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.3939,
+              "se": 0.3336,
+              "irr": 0.6744,
+              "irr_ci95_low": 0.3507,
+              "irr_ci95_high": 1.2969,
+              "p_value": 0.2377
+            },
+            "snis_in056_per10pp": {
+              "coef": 1.2816,
+              "se": 1.5829,
+              "irr": 3.6025,
+              "irr_ci95_low": 0.1619,
+              "irr_ci95_high": 80.1596,
+              "p_value": 0.4181
+            },
+            "is_covid_2020_2022": {
+              "coef": -1.0335,
+              "se": 0.3101,
+              "irr": 0.3558,
+              "irr_ci95_low": 0.1937,
+              "irr_ci95_high": 0.6533,
+              "p_value": 0.0009
+            },
+            "muni_Belém": {
+              "coef": -0.1525,
+              "se": 1.3946,
+              "irr": 0.8586,
+              "irr_ci95_low": 0.0558,
+              "irr_ci95_high": 13.2089,
+              "p_value": 0.9129
+            },
+            "muni_Castanhal": {
+              "coef": -0.6405,
+              "se": 0.4614,
+              "irr": 0.527,
+              "irr_ci95_low": 0.2133,
+              "irr_ci95_high": 1.3019,
+              "p_value": 0.1651
+            },
+            "muni_Marituba": {
+              "coef": -1.7472,
+              "se": 1.4415,
+              "irr": 0.1743,
+              "irr_ci95_low": 0.0103,
+              "irr_ci95_high": 2.9395,
+              "p_value": 0.2255
+            }
+          }
+        }
+      },
+      {
+        "model_id": "A2_sens_sus_dep_offset_2017_2022",
+        "description": "Sensibilidade de A2 usando denominador estimado SUS-dependente (IBGE*(1-ANS))",
+        "years_used": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "municipalities_used": [
+          "Ananindeua",
+          "Belém",
+          "Castanhal",
+          "Marituba"
+        ],
+        "n_obs": 20,
+        "outcome": "sih_res_atend_total",
+        "offset_denominator": "pop_sus_dependente_est",
+        "sinisa_mixed": false,
+        "ibge_2023_used": false,
+        "predictor_centering_means": {
+          "snis_in055": 45.533,
+          "snis_in056": 8.465
+        },
+        "poisson": {
+          "aic": 2909.68,
+          "llf": -1447.84,
+          "pearson_chi2": 2165.84,
+          "df_resid": 13,
+          "dispersion_phi": 166.603
+        },
+        "quasi_poisson": {
+          "scale_phi": 166.603,
+          "terms": {
+            "const": {
+              "coef": -5.5314,
+              "se_quasi": 0.5671,
+              "irr": 0.004,
+              "irr_ci95_low": 0.0013,
+              "irr_ci95_high": 0.012,
+              "p_value_quasi": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.2498,
+              "se_quasi": 0.2418,
+              "irr": 0.779,
+              "irr_ci95_low": 0.485,
+              "irr_ci95_high": 1.2512,
+              "p_value_quasi": 0.3015
+            },
+            "snis_in056_per10pp": {
+              "coef": 0.5831,
+              "se_quasi": 0.9364,
+              "irr": 1.7915,
+              "irr_ci95_low": 0.2858,
+              "irr_ci95_high": 11.229,
+              "p_value_quasi": 0.5335
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.6821,
+              "se_quasi": 0.2717,
+              "irr": 0.5056,
+              "irr_ci95_low": 0.2968,
+              "irr_ci95_high": 0.8611,
+              "p_value_quasi": 0.0121
+            },
+            "muni_Belém": {
+              "coef": 0.0884,
+              "se_quasi": 1.0236,
+              "irr": 1.0925,
+              "irr_ci95_low": 0.1469,
+              "irr_ci95_high": 8.1237,
+              "p_value_quasi": 0.9311
+            },
+            "muni_Castanhal": {
+              "coef": -1.1292,
+              "se_quasi": 0.7374,
+              "irr": 0.3233,
+              "irr_ci95_low": 0.0762,
+              "irr_ci95_high": 1.3717,
+              "p_value_quasi": 0.1257
+            },
+            "muni_Marituba": {
+              "coef": -1.3917,
+              "se_quasi": 0.9901,
+              "irr": 0.2487,
+              "irr_ci95_low": 0.0357,
+              "irr_ci95_high": 1.7312,
+              "p_value_quasi": 0.1598
+            }
+          }
+        },
+        "negative_binomial_mle": {
+          "converged": true,
+          "aic": 293.14,
+          "bic": 301.11,
+          "llf": -138.57,
+          "alpha": 0.2388,
+          "alpha_se": 0.0738,
+          "terms": {
+            "const": {
+              "coef": -5.3019,
+              "se": 0.8357,
+              "irr": 0.005,
+              "irr_ci95_low": 0.001,
+              "irr_ci95_high": 0.0256,
+              "p_value": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.3857,
+              "se": 0.3337,
+              "irr": 0.68,
+              "irr_ci95_low": 0.3536,
+              "irr_ci95_high": 1.3077,
+              "p_value": 0.2477
+            },
+            "snis_in056_per10pp": {
+              "coef": 1.2238,
+              "se": 1.5828,
+              "irr": 3.4002,
+              "irr_ci95_low": 0.1528,
+              "irr_ci95_high": 75.6566,
+              "p_value": 0.4394
+            },
+            "is_covid_2020_2022": {
+              "coef": -1.0343,
+              "se": 0.3104,
+              "irr": 0.3555,
+              "irr_ci95_low": 0.1935,
+              "irr_ci95_high": 0.6531,
+              "p_value": 0.0009
+            },
+            "muni_Belém": {
+              "coef": 0.0514,
+              "se": 1.3951,
+              "irr": 1.0528,
+              "irr_ci95_low": 0.0684,
+              "irr_ci95_high": 16.2118,
+              "p_value": 0.9706
+            },
+            "muni_Castanhal": {
+              "coef": -0.7637,
+              "se": 0.4617,
+              "irr": 0.4659,
+              "irr_ci95_low": 0.1885,
+              "irr_ci95_high": 1.1517,
+              "p_value": 0.0981
+            },
+            "muni_Marituba": {
+              "coef": -1.8396,
+              "se": 1.4417,
+              "irr": 0.1589,
+              "irr_ci95_low": 0.0094,
+              "irr_ci95_high": 2.6809,
+              "p_value": 0.202
+            }
+          }
+        }
+      },
+      {
+        "model_id": "A1_lt5_exploratory_pop_total_offset",
+        "description": "Exploratorio <5 anos com offset pop total (nao ha pop <5 anual intercensitaria 2017-2021)",
+        "years_used": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "municipalities_used": [
+          "Ananindeua",
+          "Belém",
+          "Castanhal",
+          "Marituba"
+        ],
+        "n_obs": 24,
+        "outcome": "sih_res_atend_lt5",
+        "offset_denominator": "pop_ibge",
+        "sinisa_mixed": false,
+        "ibge_2023_used": false,
+        "predictor_centering_means": {
+          "snis_in055": 41.984
+        },
+        "poisson": {
+          "aic": 1237.0,
+          "llf": -612.5,
+          "pearson_chi2": 920.46,
+          "df_resid": 18,
+          "dispersion_phi": 51.136
+        },
+        "quasi_poisson": {
+          "scale_phi": 51.136,
+          "terms": {
+            "const": {
+              "coef": -7.6753,
+              "se_quasi": 0.2354,
+              "irr": 0.0005,
+              "irr_ci95_low": 0.0003,
+              "irr_ci95_high": 0.0007,
+              "p_value_quasi": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.1758,
+              "se_quasi": 0.1182,
+              "irr": 0.8388,
+              "irr_ci95_low": 0.6654,
+              "irr_ci95_high": 1.0575,
+              "p_value_quasi": 0.1371
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.3328,
+              "se_quasi": 0.1567,
+              "irr": 0.7169,
+              "irr_ci95_low": 0.5273,
+              "irr_ci95_high": 0.9747,
+              "p_value_quasi": 0.0337
+            },
+            "muni_Belém": {
+              "coef": 1.7417,
+              "se_quasi": 0.5192,
+              "irr": 5.7071,
+              "irr_ci95_low": 2.063,
+              "irr_ci95_high": 15.7885,
+              "p_value_quasi": 0.0008
+            },
+            "muni_Castanhal": {
+              "coef": -0.2111,
+              "se_quasi": 0.3833,
+              "irr": 0.8097,
+              "irr_ci95_low": 0.382,
+              "irr_ci95_high": 1.7164,
+              "p_value_quasi": 0.5819
+            },
+            "muni_Marituba": {
+              "coef": 0.0772,
+              "se_quasi": 0.4056,
+              "irr": 1.0803,
+              "irr_ci95_low": 0.4878,
+              "irr_ci95_high": 2.3921,
+              "p_value_quasi": 0.849
+            }
+          }
+        },
+        "negative_binomial_mle": {
+          "converged": true,
+          "aic": 297.87,
+          "bic": 306.11,
+          "llf": -141.93,
+          "alpha": 0.2209,
+          "alpha_se": 0.0653,
+          "terms": {
+            "const": {
+              "coef": -7.6901,
+              "se": 0.2671,
+              "irr": 0.0005,
+              "irr_ci95_low": 0.0003,
+              "irr_ci95_high": 0.0008,
+              "p_value": 0.0
+            },
+            "snis_in055_per10pp": {
+              "coef": -0.1547,
+              "se": 0.1769,
+              "irr": 0.8567,
+              "irr_ci95_low": 0.6057,
+              "irr_ci95_high": 1.2117,
+              "p_value": 0.3819
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.9279,
+              "se": 0.2273,
+              "irr": 0.3954,
+              "irr_ci95_low": 0.2533,
+              "irr_ci95_high": 0.6173,
+              "p_value": 0.0
+            },
+            "muni_Belém": {
+              "coef": 2.0627,
+              "se": 0.8043,
+              "irr": 7.8671,
+              "irr_ci95_low": 1.6263,
+              "irr_ci95_high": 38.0573,
+              "p_value": 0.0103
+            },
+            "muni_Castanhal": {
+              "coef": 0.1488,
+              "se": 0.3415,
+              "irr": 1.1604,
+              "irr_ci95_low": 0.5942,
+              "irr_ci95_high": 2.2661,
+              "p_value": 0.6631
+            },
+            "muni_Marituba": {
+              "coef": 0.304,
+              "se": 0.2864,
+              "irr": 1.3553,
+              "irr_ci95_low": 0.7731,
+              "irr_ci95_high": 2.3759,
+              "p_value": 0.2884
+            }
+          }
+        }
+      },
+      {
+        "model_id": "A3_all_8_rmb_ans_covid_fe_2017_2022",
+        "description": "Todos os 8 municipios RMB em 2017-2022 (n=48) sem imputar SNIS ausente",
+        "years_used": [
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022
+        ],
+        "municipalities_used": [
+          "Ananindeua",
+          "Barcarena",
+          "Belém",
+          "Benevides",
+          "Castanhal",
+          "Marituba",
+          "Santa Bárbara do Pará",
+          "Santa Izabel do Pará"
+        ],
+        "n_obs": 48,
+        "outcome": "sih_res_atend_total",
+        "offset_denominator": "pop_ibge",
+        "sinisa_mixed": false,
+        "ibge_2023_used": false,
+        "predictor_centering_means": {
+          "ans_cobertura_medica_pct": 10.425
+        },
+        "poisson": {
+          "aic": 3337.71,
+          "llf": -1658.86,
+          "pearson_chi2": 2439.99,
+          "df_resid": 38,
+          "dispersion_phi": 64.21
+        },
+        "quasi_poisson": {
+          "scale_phi": 64.21,
+          "terms": {
+            "const": {
+              "coef": -5.9826,
+              "se_quasi": 0.6614,
+              "irr": 0.0025,
+              "irr_ci95_low": 0.0007,
+              "irr_ci95_high": 0.0092,
+              "p_value_quasi": 0.0
+            },
+            "ans_cobertura_medica_pct_per10pp": {
+              "coef": 0.2187,
+              "se_quasi": 0.8243,
+              "irr": 1.2444,
+              "irr_ci95_low": 0.2473,
+              "irr_ci95_high": 6.2611,
+              "p_value_quasi": 0.7908
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.6733,
+              "se_quasi": 0.116,
+              "irr": 0.51,
+              "irr_ci95_low": 0.4063,
+              "irr_ci95_high": 0.6402,
+              "p_value_quasi": 0.0
+            },
+            "muni_Barcarena": {
+              "coef": -0.9993,
+              "se_quasi": 0.6835,
+              "irr": 0.3681,
+              "irr_ci95_low": 0.0964,
+              "irr_ci95_high": 1.4055,
+              "p_value_quasi": 0.1438
+            },
+            "muni_Belém": {
+              "coef": -0.5665,
+              "se_quasi": 0.9967,
+              "irr": 0.5675,
+              "irr_ci95_low": 0.0805,
+              "irr_ci95_high": 4.0026,
+              "p_value_quasi": 0.5698
+            },
+            "muni_Benevides": {
+              "coef": -1.3833,
+              "se_quasi": 1.1819,
+              "irr": 0.2507,
+              "irr_ci95_low": 0.0247,
+              "irr_ci95_high": 2.5426,
+              "p_value_quasi": 0.2418
+            },
+            "muni_Castanhal": {
+              "coef": -0.7539,
+              "se_quasi": 0.9539,
+              "irr": 0.4705,
+              "irr_ci95_low": 0.0725,
+              "irr_ci95_high": 3.0517,
+              "p_value_quasi": 0.4293
+            },
+            "muni_Marituba": {
+              "coef": -0.4022,
+              "se_quasi": 1.0856,
+              "irr": 0.6688,
+              "irr_ci95_low": 0.0797,
+              "irr_ci95_high": 5.6157,
+              "p_value_quasi": 0.711
+            },
+            "muni_Santa Bárbara do Pará": {
+              "coef": -1.7806,
+              "se_quasi": 1.8883,
+              "irr": 0.1685,
+              "irr_ci95_low": 0.0042,
+              "irr_ci95_high": 6.8238,
+              "p_value_quasi": 0.3457
+            },
+            "muni_Santa Izabel do Pará": {
+              "coef": -0.5526,
+              "se_quasi": 1.3585,
+              "irr": 0.5755,
+              "irr_ci95_low": 0.0401,
+              "irr_ci95_high": 8.2495,
+              "p_value_quasi": 0.6842
+            }
+          }
+        },
+        "negative_binomial_mle": {
+          "converged": true,
+          "aic": 523.56,
+          "bic": 544.15,
+          "llf": -250.78,
+          "alpha": 0.1504,
+          "alpha_se": 0.0322,
+          "terms": {
+            "const": {
+              "coef": -6.6779,
+              "se": 0.6519,
+              "irr": 0.0013,
+              "irr_ci95_low": 0.0004,
+              "irr_ci95_high": 0.0045,
+              "p_value": 0.0
+            },
+            "ans_cobertura_medica_pct_per10pp": {
+              "coef": 1.0146,
+              "se": 0.8243,
+              "irr": 2.7583,
+              "irr_ci95_low": 0.5482,
+              "irr_ci95_high": 13.8783,
+              "p_value": 0.2184
+            },
+            "is_covid_2020_2022": {
+              "coef": -0.8365,
+              "se": 0.1254,
+              "irr": 0.4332,
+              "irr_ci95_low": 0.3388,
+              "irr_ci95_high": 0.554,
+              "p_value": 0.0
+            },
+            "muni_Barcarena": {
+              "coef": -0.2874,
+              "se": 0.607,
+              "irr": 0.7502,
+              "irr_ci95_low": 0.2283,
+              "irr_ci95_high": 2.4653,
+              "p_value": 0.6359
+            },
+            "muni_Belém": {
+              "coef": -1.2807,
+              "se": 0.9894,
+              "irr": 0.2778,
+              "irr_ci95_low": 0.04,
+              "irr_ci95_high": 1.9319,
+              "p_value": 0.1955
+            },
+            "muni_Benevides": {
+              "coef": -0.3541,
+              "se": 1.0247,
+              "irr": 0.7018,
+              "irr_ci95_low": 0.0942,
+              "irr_ci95_high": 5.2288,
+              "p_value": 0.7296
+            },
+            "muni_Castanhal": {
+              "coef": 0.3398,
+              "se": 0.9385,
+              "irr": 1.4047,
+              "irr_ci95_low": 0.2232,
+              "irr_ci95_high": 8.8402,
+              "p_value": 0.7173
+            },
+            "muni_Marituba": {
+              "coef": 0.6819,
+              "se": 1.0746,
+              "irr": 1.9776,
+              "irr_ci95_low": 0.2407,
+              "irr_ci95_high": 16.2509,
+              "p_value": 0.5257
+            },
+            "muni_Santa Bárbara do Pará": {
+              "coef": -0.4089,
+              "se": 1.3231,
+              "irr": 0.6644,
+              "irr_ci95_low": 0.0497,
+              "irr_ci95_high": 8.8844,
+              "p_value": 0.7573
+            },
+            "muni_Santa Izabel do Pará": {
+              "coef": 0.8862,
+              "se": 1.316,
+              "irr": 2.426,
+              "irr_ci95_low": 0.1839,
+              "irr_ci95_high": 31.9979,
+              "p_value": 0.5007
+            }
+          }
+        }
+      }
+    ]
+  },
+  "belem_monthly_temporal_validation": {
+    "series_rows": 66,
+    "consolidated_months_2021_2025": 60,
+    "clima_disponivel_true_2021_2025": 58,
+    "months_below_80pct_2021_2025": [
+      "2022-06",
+      "2025-12"
+    ],
+    "regime_descriptive_belem": {
+      "2021_2022_mean_monthly": 150.38,
+      "2021_2022_median_monthly": 142.5,
+      "2023_2025_mean_monthly": 77.5,
+      "2023_2025_median_monthly": 77.0,
+      "2026_jan_jun_mean_monthly_provisional": 49.33
+    },
+    "prohibited_models_used": false,
+    "temporal_validation_windows": {
+      "expanding_36m_2023_2025": {
+        "mode": "expanding",
+        "test_range": "2023-01..2025-12",
+        "strict_max_train_lt_test": true,
+        "metrics_all_test_months": {
+          "n_test_months": 36,
+          "seasonal_naive_t12": {
+            "mae": 42.556,
+            "rmse": 50.917,
+            "smape_pct": 54.95
+          },
+          "last_value_naive_t1": {
+            "mae": 24.444,
+            "rmse": 31.9,
+            "smape_pct": 33.73
+          },
+          "seasonal_nb_time": {
+            "mae": 26.948,
+            "rmse": 35.32,
+            "smape_pct": 37.24
+          }
+        },
+        "metrics_clima_lag1_subset": {
+          "n_test_months_clima_lag1_valid": 36,
+          "excluded_test_months_no_clima_lag1": [],
+          "seasonal_naive_t12": {
+            "mae": 42.556,
+            "rmse": 50.917,
+            "smape_pct": 54.95
+          },
+          "last_value_naive_t1": {
+            "mae": 24.444,
+            "rmse": 31.9,
+            "smape_pct": 33.73
+          },
+          "seasonal_nb_time_same_train": {
+            "mae": 26.76,
+            "rmse": 34.658,
+            "smape_pct": 36.96
+          },
+          "seasonal_nb_clima_lag1": {
+            "mae": 28.572,
+            "rmse": 36.902,
+            "smape_pct": 38.4
+          }
+        }
+      },
+      "rolling24_36m_2023_2025": {
+        "mode": "rolling24",
+        "test_range": "2023-01..2025-12",
+        "strict_max_train_lt_test": true,
+        "metrics_all_test_months": {
+          "n_test_months": 36,
+          "seasonal_naive_t12": {
+            "mae": 42.556,
+            "rmse": 50.917,
+            "smape_pct": 54.95
+          },
+          "last_value_naive_t1": {
+            "mae": 24.444,
+            "rmse": 31.9,
+            "smape_pct": 33.73
+          },
+          "seasonal_nb_time": {
+            "mae": 33.986,
+            "rmse": 44.289,
+            "smape_pct": 42.16
+          }
+        },
+        "metrics_clima_lag1_subset": {
+          "n_test_months_clima_lag1_valid": 36,
+          "excluded_test_months_no_clima_lag1": [],
+          "seasonal_naive_t12": {
+            "mae": 42.556,
+            "rmse": 50.917,
+            "smape_pct": 54.95
+          },
+          "last_value_naive_t1": {
+            "mae": 24.444,
+            "rmse": 31.9,
+            "smape_pct": 33.73
+          },
+          "seasonal_nb_time_same_train": {
+            "mae": 32.866,
+            "rmse": 43.112,
+            "smape_pct": 40.74
+          },
+          "seasonal_nb_clima_lag1": {
+            "mae": 36.177,
+            "rmse": 48.644,
+            "smape_pct": 43.33
+          }
+        }
+      },
+      "expanding_42m_2023_2026jun": {
+        "mode": "expanding",
+        "test_range": "2023-01..2026-06",
+        "strict_max_train_lt_test": true,
+        "metrics_all_test_months": {
+          "n_test_months": 42,
+          "seasonal_naive_t12": {
+            "mae": 40.048,
+            "rmse": 48.293,
+            "smape_pct": 53.17
+          },
+          "last_value_naive_t1": {
+            "mae": 22.667,
+            "rmse": 29.95,
+            "smape_pct": 32.44
+          },
+          "seasonal_nb_time": {
+            "mae": 24.605,
+            "rmse": 32.994,
+            "smape_pct": 35.01
+          }
+        },
+        "metrics_clima_lag1_subset": {
+          "n_test_months_clima_lag1_valid": 36,
+          "excluded_test_months_no_clima_lag1": [
+            "2026-01",
+            "2026-02",
+            "2026-03",
+            "2026-04",
+            "2026-05",
+            "2026-06"
+          ],
+          "seasonal_naive_t12": {
+            "mae": 42.556,
+            "rmse": 50.917,
+            "smape_pct": 54.95
+          },
+          "last_value_naive_t1": {
+            "mae": 24.444,
+            "rmse": 31.9,
+            "smape_pct": 33.73
+          },
+          "seasonal_nb_time_same_train": {
+            "mae": 26.76,
+            "rmse": 34.658,
+            "smape_pct": 36.96
+          },
+          "seasonal_nb_clima_lag1": {
+            "mae": 28.572,
+            "rmse": 36.902,
+            "smape_pct": 38.4
+          }
+        }
+      }
+    },
+    "fold_leakage_audit_sample": [
+      {
+        "test_t_idx": 24,
+        "test_ano_mes": "2023-01",
+        "train_max_t": 23,
+        "train_n": 23,
+        "time_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 12.0,
+            "std": 6.6332
+          },
+          "log_y_lag1": {
+            "mean": 4.9661,
+            "std": 0.4259
+          }
+        },
+        "clima_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 11.7273,
+            "std": 6.655
+          },
+          "log_y_lag1": {
+            "mean": 4.9863,
+            "std": 0.4245
+          },
+          "precip_lag1": {
+            "mean": 339.3909,
+            "std": 133.8358
+          },
+          "temp_lag1": {
+            "mean": 26.8453,
+            "std": 0.6528
+          }
+        }
+      },
+      {
+        "test_t_idx": 36,
+        "test_ano_mes": "2024-01",
+        "train_max_t": 35,
+        "train_n": 35,
+        "time_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 18.0,
+            "std": 10.0995
+          },
+          "log_y_lag1": {
+            "mean": 4.6759,
+            "std": 0.6312
+          }
+        },
+        "clima_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 18.0,
+            "std": 10.247
+          },
+          "log_y_lag1": {
+            "mean": 4.6804,
+            "std": 0.6399
+          },
+          "precip_lag1": {
+            "mean": 300.4824,
+            "std": 155.61
+          },
+          "temp_lag1": {
+            "mean": 27.0595,
+            "std": 0.8483
+          }
+        }
+      },
+      {
+        "test_t_idx": 48,
+        "test_ano_mes": "2025-01",
+        "train_max_t": 47,
+        "train_n": 47,
+        "time_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 24.0,
+            "std": 13.5647
+          },
+          "log_y_lag1": {
+            "mean": 4.6583,
+            "std": 0.5603
+          }
+        },
+        "clima_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 24.1304,
+            "std": 13.6821
+          },
+          "log_y_lag1": {
+            "mean": 4.6613,
+            "std": 0.566
+          },
+          "precip_lag1": {
+            "mean": 287.2826,
+            "std": 166.2487
+          },
+          "temp_lag1": {
+            "mean": 27.2845,
+            "std": 0.8997
+          }
+        }
+      },
+      {
+        "test_t_idx": 59,
+        "test_ano_mes": "2025-12",
+        "train_max_t": 58,
+        "train_n": 58,
+        "time_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 29.5,
+            "std": 16.7407
+          },
+          "log_y_lag1": {
+            "mean": 4.5362,
+            "std": 0.5875
+          }
+        },
+        "clima_scalers_fit_on_train_only": {
+          "t_idx": {
+            "mean": 29.7018,
+            "std": 16.8168
+          },
+          "log_y_lag1": {
+            "mean": 4.5364,
+            "std": 0.5927
+          },
+          "precip_lag1": {
+            "mean": 289.0421,
+            "std": 161.1195
+          },
+          "temp_lag1": {
+            "mean": 27.2425,
+            "std": 0.8414
+          }
+        }
+      }
+    ]
+  }
+}

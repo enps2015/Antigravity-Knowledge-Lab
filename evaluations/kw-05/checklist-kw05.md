@@ -1,0 +1,10 @@
+# Checklist da Missão KW-05
+
+- [x] **Bloco 0 — Preflight e continuidade:** raiz Git conferida, commits KW-01..KW-04 intactos, causa do exit 1 no bloco 1 de encerramento da KW-04 diagnosticada (`sort` `pt_BR.UTF-8` em `test` posicional).
+- [x] **Bloco 1 — Ambiente `uv` isolado:** [pyproject.toml](../../projects/kw-05/pyproject.toml) criado e `projects/kw-05/.venv` sincronizado (`numpy`, `pandas`, `scipy`, `statsmodels`, `openpyxl`, `xlrd`, `pypdf`, `pytest`).
+- [x] **Bloco 2 — Aquisição oficial controlada:** `SINISA 2023`, `SNIS 2017–2022`, `IBGE SIDRA 9543/10295`, `ANS TabNet 2017–2025`, `DATASUS nrpa <5` e sondas `IBGE`/`SINISA` salvos apenas para os 8 municípios da RMB e catalogados em [metadata-manifest.json](../../sources/kw-05/metadata-manifest.json) e [ingestion-log.json](../../sources/kw-05/ingestion-log.json).
+- [x] **Bloco 3/4 — Painel Gold e série mensal de Belém:** [build_gold_panel.py](../../projects/kw-05/scripts/build_gold_panel.py) executado de forma determinística gerando `8×9` (`72`), `7×9` (`63`) e `belem_monthly_modeling_series.csv` (`66`).
+- [x] **Bloco 5 — Baselines estatísticos e validação temporal:** [run_statistical_baselines.py](../../projects/kw-05/scripts/run_statistical_baselines.py) executado sem warnings, gerando `SIR 2022`, regressões `Poisson/Quasi-Poisson/NB 2017–2022` e validação temporal `Expanding`/`Rolling-24` sem vazamento em [baseline_results_summary.json](../../data/kw-05/processed/baseline_results_summary.json).
+- [x] **Bloco 6 — Suíte de Evals e regressão:** [test_kw05_evals.py](../../projects/kw-05/tests/test_kw05_evals.py) (`10/10 PASSED`), correção permanente do risco `m-R3-1` em [test_kw04_integrity.py](../../projects/kw-04/tests/test_kw04_integrity.py) (`12/12 PASSED`) e simulação de clone limpo (`KW04_SIMULATE_CLEAN_CLONE=1`: `11 passed, 1 skipped`).
+- [x] **Bloco 7 — Documentação e síntese final:** entregáveis de `sources/kw-05/`, `knowledge/kw-05/`, `projects/kw-05/`, `evaluations/kw-05/` e [README.md](../../README.md) concluídos e verificados após a última edição.
+- [ ] **Commit local KW-05:** pendente revisão e autorização explícita do responsável pelo laboratório.

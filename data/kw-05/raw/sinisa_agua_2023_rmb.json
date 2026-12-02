@@ -1,0 +1,474 @@
+{
+  "mission": "KW-05",
+  "sistema_fonte": "SINISA",
+  "ano_referencia": 2023,
+  "origin_zip_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/arquivos/SINISA_Resultados_Ref2023.zip",
+  "upstream_entries": {
+    "SINISA_Resultados_Ref2023/├ügua - Base Municipal/SINISA_AGUA_Indicadores_Base Municipal_2023.xlsx": {
+      "bytes": 3162607,
+      "sha256": "39ad4d8b7433629f08a1fbcf7adb1cd34d2966d5365eee654f59145fdcd6fe64"
+    },
+    "SINISA_Resultados_Ref2023/├ügua - Base Municipal/SINISA_AGUA_Informacoes_Gestao Tecnica Agua_Base Municipal_2023.xlsx": {
+      "bytes": 2839320,
+      "sha256": "c672540c82f59cafa65e4b3ecab109802e8fcdbb2f7645b85b998a8e2411d220"
+    }
+  },
+  "indicadores_rmb": {
+    "sheets_headers": {
+      "Atendimento": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla",
+        "IAG0001": "Atendimento da população total com rede de abastecimento de água",
+        "IAG0002": "Atendimento da população urbana com rede de abastecimento de água",
+        "IAG0003": "Atendimento da população rural com rede de abastecimento de água"
+      },
+      "Estruturais e Operacionais": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla",
+        "IAG2013": "Perdas totais de água na distribuição"
+      },
+      "Qualidade": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla"
+      },
+      "Administrativo e Financeiro": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Jurídica",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Atendimento": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 45.24,
+          "IAG0002": 45.72,
+          "IAG0003": 0
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG2013": 99.98
+        },
+        "Qualidade": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1501303": {
+        "Atendimento": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "IAG0001": 36.35,
+          "IAG0002": 100,
+          "IAG0003": 0
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "IAG2013": 38.83
+        },
+        "Qualidade": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF"
+        }
+      },
+      "1506351": {
+        "Atendimento": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP",
+          "IAG0001": 56.89,
+          "IAG0002": 52.31,
+          "IAG0003": 59.03
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP",
+          "IAG2013": 82.9
+        },
+        "Qualidade": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP"
+        }
+      },
+      "1506500": {
+        "Atendimento": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE",
+          "IAG0001": 63.72,
+          "IAG0002": 65.62,
+          "IAG0003": 58.75
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE",
+          "IAG2013": 16.14
+        },
+        "Qualidade": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE"
+        }
+      },
+      "1501402": {
+        "Atendimento": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 94.62,
+          "IAG0002": 95.44,
+          "IAG0003": 0
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG2013": 99.96
+        },
+        "Qualidade": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1502400": {
+        "Atendimento": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 26.5,
+          "IAG0002": 29.91,
+          "IAG0003": 0
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG2013": 99.98
+        },
+        "Qualidade": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1500800": {
+        "Atendimento": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 41.6,
+          "IAG0002": 41.71,
+          "IAG0003": 0
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG2013": 99.95
+        },
+        "Qualidade": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA"
+        }
+      },
+      "1501501": {
+        "Atendimento": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB",
+          "IAG0001": 95.14,
+          "IAG0002": 96.79,
+          "IAG0003": 93.03
+        },
+        "Estruturais e Operacionais": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB",
+          "IAG2013": "Não Calc.- Dados Não Inf."
+        },
+        "Qualidade": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB"
+        },
+        "Administrativo e Financeiro": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB"
+        }
+      }
+    }
+  },
+  "gestao_tecnica_rmb": {
+    "sheets_headers": {
+      "Gestão Técnica de Água": {
+        "cod_IBGE": "Codigo do IBGE",
+        "Município": "Município",
+        "CAD0002": "Natureza Juridica",
+        "CAD0005": "Nome do Prestador",
+        "CAD0006": "Sigla",
+        "DFE0001": "População Total Residente",
+        "DFE0002": "População Urbana Residente",
+        "DFE0003": "População Rural Residente",
+        "GTA0001": "População urbana atendida com rede de abastecimento de água",
+        "GTA0002": "População rural atendida com rede de abastecimento de água",
+        "GTA1001": "Volume de água produzido",
+        "GTA1211": "Volume de água consumido"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 112906,
+          "DFE0002": 111735,
+          "DFE0003": 1171,
+          "GTA0001": 51081,
+          "GTA0002": 0,
+          "GTA1001": 6916.71,
+          "GTA1211": 2668.49
+        }
+      },
+      "1501303": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "DFE0001": 127942,
+          "DFE0002": 46505,
+          "DFE0003": 81437,
+          "GTA0001": 46505,
+          "GTA0002": 0,
+          "GTA1001": 5494.02,
+          "GTA1211": 1719.9
+        }
+      },
+      "1506351": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP",
+          "DFE0001": 21302,
+          "DFE0002": 6783,
+          "DFE0003": 14519,
+          "GTA0001": 3548,
+          "GTA0002": 8571,
+          "GTA1001": 657,
+          "GTA1211": 112.33
+        }
+      },
+      "1506500": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE",
+          "DFE0001": 73761,
+          "DFE0002": 53337,
+          "DFE0003": 20424,
+          "GTA0001": 35000,
+          "GTA0002": 12000,
+          "GTA1001": 378,
+          "GTA1211": 297
+        }
+      },
+      "1501402": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 1316365,
+          "DFE0002": 1305100,
+          "DFE0003": 11265,
+          "GTA0001": 1245558,
+          "GTA0002": 0,
+          "GTA1001": 155885.26,
+          "GTA1211": 56608.62
+        }
+      },
+      "1502400": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 194195,
+          "DFE0002": 172021,
+          "DFE0003": 22174,
+          "GTA0001": 51458,
+          "GTA0002": 0,
+          "GTA1001": 8848.01,
+          "GTA1211": 2657.3
+        }
+      },
+      "1500800": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 483572,
+          "DFE0002": 482382,
+          "DFE0003": 1190,
+          "GTA0001": 201190,
+          "GTA0002": 0,
+          "GTA1001": 19692.15,
+          "GTA1211": 10616.01
+        }
+      },
+      "1501501": {
+        "Gestão Técnica de Água": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB",
+          "DFE0001": 64214,
+          "DFE0002": 35944,
+          "DFE0003": 28270,
+          "GTA0001": 34790,
+          "GTA0002": 26300,
+          "GTA1001": null,
+          "GTA1211": null
+        }
+      }
+    }
+  }
+}

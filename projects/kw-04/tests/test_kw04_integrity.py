@@ -333,14 +333,80 @@ def test_sinisa_official_pdf_agua_and_esgoto_pairings() -> None:
 
 
 def test_privacy_whitespace_eof_and_kw01_to_03_preservation() -> None:
-    diff_tracked = sorted(
-        subprocess.check_output(["git", "diff", "--name-only"], cwd=ROOT, text=True).rstrip("\n").splitlines()
+    commit_hashes = {
+        "KW-02": "28ee5a7c76b87e13a5edd2c2579f76e739191b69",
+        "KW-03": "5265445da87237ac5e89decd46b87ad167796bca",
+        "KW-04-main": "a81131db71dbc744b85cc6adb102d249a16defb2",
+        "KW-04-docs": "165dc9d9900748c03bc7702fd4e3070ca21e2189",
+    }
+    for label, commit_hash in commit_hashes.items():
+        exists = subprocess.run(
+            ["git", "cat-file", "-e", f"{commit_hash}^{{commit}}"], cwd=ROOT, check=False
+        )
+        assert exists.returncode == 0, f"Commit ausente no repositorio ({label}): {commit_hash}"
+        ancestor = subprocess.run(
+            ["git", "merge-base", "--is-ancestor", commit_hash, "HEAD"], cwd=ROOT, check=False
+        )
+        assert ancestor.returncode == 0, f"Commit {label} ({commit_hash}) nao eh ancestral de HEAD"
+
+    kw01_to_03_files = (
+        "AGENTS.md",
+        "docs/adr-0001-lab-architecture.md",
+        "docs/rubric-v1.md",
+        "evaluations/kw-01-baseline.md",
+        "evaluations/kw-03-adversarial-review.md",
+        "knowledge/.gitkeep",
+        "knowledge/kw-03-evidence-matrix.md",
+        "knowledge/kw-03-research-dossier.md",
+        "projects/.gitkeep",
+        "sources/.gitkeep",
+        "sources/kw-03-search-log.md",
     )
-    assert diff_tracked == [".gitignore", "README.md"], f"Unexpected tracked edits: {diff_tracked}"
-    staged = subprocess.check_output(["git", "diff", "--cached", "--name-only"], cwd=ROOT, text=True).strip()
-    assert staged == "", f"Staging area deve estar vazia: {staged}"
+    kw03_commit = commit_hashes["KW-03"]
+    for rel in kw01_to_03_files:
+        path = ROOT / rel
+        assert path.is_file(), f"Arquivo protegido KW-01..KW-03 ausente: {rel}"
+        expected_bytes = subprocess.check_output(["git", "show", f"{kw03_commit}:{rel}"], cwd=ROOT)
+        assert path.read_bytes() == expected_bytes, f"Divergencia byte a byte em KW-01..KW-03: {rel}"
+    unstaged_kw03 = subprocess.check_output(
+        ["git", "diff", "--name-only", "--", *kw01_to_03_files], cwd=ROOT, text=True
+    ).strip()
+    assert unstaged_kw03 == "", f"Alteracao unstaged em KW-01..KW-03: {unstaged_kw03}"
+    staged_kw03 = subprocess.check_output(
+        ["git", "diff", "--cached", "--name-only", "--", *kw01_to_03_files], cwd=ROOT, text=True
+    ).strip()
+    assert staged_kw03 == "", f"Alteracao staged em KW-01..KW-03: {staged_kw03}"
+
+    kw04_commit = commit_hashes["KW-04-docs"]
+    kw04_protected = subprocess.check_output(
+        [
+            "git",
+            "ls-tree",
+            "-r",
+            "--name-only",
+            kw04_commit,
+            "--",
+            "data/kw-04",
+            "sources/kw-04",
+            "knowledge/kw-04",
+            "evaluations/kw-04",
+            "projects/kw-04",
+        ],
+        cwd=ROOT,
+        text=True,
+    ).splitlines()
+    for rel in kw04_protected:
+        if rel == "projects/kw-04/tests/test_kw04_integrity.py":
+            continue
+        path = ROOT / rel
+        assert path.is_file(), f"Arquivo protegido KW-04 ausente: {rel}"
+        expected_bytes = subprocess.check_output(["git", "show", f"{kw04_commit}:{rel}"], cwd=ROOT)
+        assert path.read_bytes() == expected_bytes, f"Divergencia byte a byte em arquivo protegido KW-04: {rel}"
+
     diff_check = subprocess.run(["git", "diff", "--check"], cwd=ROOT, check=False)
     assert diff_check.returncode == 0
+    staged_check = subprocess.run(["git", "diff", "--cached", "--check"], cwd=ROOT, check=False)
+    assert staged_check.returncode == 0
 
     os_user = getpass.getuser()
     host = socket.gethostname()

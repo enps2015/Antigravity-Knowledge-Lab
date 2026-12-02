@@ -1,0 +1,71 @@
+{
+  "mission": "KW-05",
+  "generated_at": "2026-12-02T18:42:25-03:00",
+  "total_cataloged_files": 9,
+  "total_cataloged_bytes": 54327,
+  "files": [
+    {
+      "path": "data/kw-05/raw/ans_tabnet_cobertura_rmb_2017_2025.csv",
+      "bytes": 702,
+      "sha256": "5b41f2974ab0fffa6415fe8dbd06198f2f628e8f90be4164b295499866d932a5",
+      "category": "official_extracted_transcoded",
+      "git_tracked": true
+    },
+    {
+      "path": "data/kw-05/raw/datasus_tabnet_nrpa_a00_a09_anual_lt5.csv",
+      "bytes": 627,
+      "sha256": "fa46c016ef92a8900de8d7a9110f2b309131e73596c8710fed2db92629bbb60f",
+      "category": "official_extracted_transcoded",
+      "git_tracked": true
+    },
+    {
+      "path": "data/kw-05/raw/ibge_sidra_10295_censo2022_renda_rmb.json",
+      "bytes": 3075,
+      "sha256": "151ce57073d73828c4bd0788e1eea6163caf0eee447828053ae13ad17a038ccd",
+      "category": "official_raw_response",
+      "git_tracked": true
+    },
+    {
+      "path": "data/kw-05/raw/ibge_sidra_9543_censo2022_alfabetizacao_rmb.json",
+      "bytes": 1321,
+      "sha256": "fa6f6b670f8347eebcd348a3d748bbb7d5400fc3de49c116f947f12739bd2f1c",
+      "category": "official_raw_response",
+      "git_tracked": true
+    },
+    {
+      "path": "data/kw-05/raw/sinisa_agua_2023_rmb.json",
+      "bytes": 15730,
+      "sha256": "d906f5a9df85ec8620bb6cbd8e8a5a9f0aa99e57249e26c586da3bc863c989c0",
+      "category": "official_extracted_filtered",
+      "git_tracked": true
+    },
+    {
+      "path": "data/kw-05/raw/sinisa_esgoto_2023_rmb.json",
+      "bytes": 12097,
+      "sha256": "26088842d84b05c98b9079ce046f6ea839c9775f653aa93e0be4ecde435679a5",
+      "category": "official_extracted_filtered",
+      "git_tracked": true
+    },
+    {
+      "path": "data/kw-05/raw/snis_ae_2017_2022_rmb.json",
+      "bytes": 18137,
+      "sha256": "ace7ecfa80f84b7a68a26e10756d340ecdfd8637b5495dc1e0a2d282a4750e32",
+      "category": "official_extracted_filtered",
+      "git_tracked": true
+    },
+    {
+      "path": "sources/kw-05/ibge_demography_probe.json",
+      "bytes": 2233,
+      "sha256": "6e1e4e783856b57aa9204c91d2dc11ae8309286070613aae8d19cb46a3b8af42",
+      "category": "script_generated_probe",
+      "git_tracked": true
+    },
+    {
+      "path": "sources/kw-05/sinisa_2024_availability_probe.json",
+      "bytes": 405,
+      "sha256": "12150a2b79f117d713e8c6f47491cb8b471fee7bb4429e489851b607314eb9c5",
+      "category": "script_generated_probe",
+      "git_tracked": true
+    }
+  ]
+}

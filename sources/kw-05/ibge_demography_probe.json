@@ -1,0 +1,81 @@
+{
+  "checked_at": "2026-12-02T18:42:14-03:00",
+  "sources": {
+    "IBGE-POP2024-PDF": {
+      "url": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2024/POP2024_20241230.pdf",
+      "bytes": 3009497,
+      "sha256": "6ce7cf64e9928095cfee4621effb0ae2260e4033846eef7cd2714c5312c22a96",
+      "pages": 125,
+      "methodological_lines_sample": []
+    },
+    "IBGE-POP2025-PDF": {
+      "url": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/POP2025_20260828.pdf",
+      "bytes": 3111677,
+      "sha256": "2a1b9a01db35be732bb7ce10009e5ca9967cde071c4a5b9e4072764b12a1ac27",
+      "pages": 119,
+      "methodological_lines_sample": [
+        "Nota:"
+      ]
+    }
+  },
+  "ftp_estimativa_2024_rmb_crosscheck": {
+    "1500800": 507838,
+    "1501303": 137331,
+    "1501402": 1398531,
+    "1501501": 68191,
+    "1502400": 207603,
+    "1504422": 118998,
+    "1506351": 22288,
+    "1506500": 78317
+  },
+  "ftp_estimativas_available_years": [
+    "Estimativas_1989/",
+    "Estimativas_1992/",
+    "Estimativas_1993/",
+    "Estimativas_1994/",
+    "Estimativas_1995/",
+    "Estimativas_1997/",
+    "Estimativas_1998/",
+    "Estimativas_1999/",
+    "Estimativas_2000/",
+    "Estimativas_2001/",
+    "Estimativas_2002/",
+    "Estimativas_2003/",
+    "Estimativas_2004/",
+    "Estimativas_2005/",
+    "Estimativas_2006/",
+    "Estimativas_2008/",
+    "Estimativas_2009/",
+    "Estimativas_2011/",
+    "Estimativas_2012/",
+    "Estimativas_2013/",
+    "Estimativas_2014/",
+    "Estimativas_2015/",
+    "Estimativas_2016/",
+    "Estimativas_2017/",
+    "Estimativas_2018/",
+    "Estimativas_2019/",
+    "Estimativas_2020/",
+    "Estimativas_2021/",
+    "Estimativas_2024/",
+    "Estimativas_2025/",
+    "Estimativas_2026/"
+  ],
+  "ftp_retroprojecao_available_periods": [
+    "2000_1980/",
+    "2010_2000/"
+  ],
+  "official_2023_municipal_estimate_exists": false,
+  "official_2010_2022_municipal_retroprojection_exists": false,
+  "sidra_6579_metadata": {
+    "id": 6579,
+    "nome": "População residente estimada",
+    "pesquisa": "Estimativas de População",
+    "periodicidade": {
+      "frequencia": "anual",
+      "inicio": 2001,
+      "fim": 2026
+    },
+    "URL": "https://sidra.ibge.gov.br/tabela/6579"
+  }
+}

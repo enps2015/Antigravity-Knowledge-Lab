@@ -24,3 +24,8 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+# Política Híbrida KW-04 (Opção C): CSVs horários pesados do INMET (18 arquivos, 13,60 MiB)
+# Excluídos do Git e reidratáveis via HTTP Range com verificação SHA-256 em sources/kw-04/metadata-manifest.json
+data/kw-04/raw/inmet_A201_*.csv
+data/kw-04/raw/inmet_A202_*.csv

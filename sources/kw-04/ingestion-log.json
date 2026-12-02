@@ -1,0 +1,470 @@
+{
+  "mission": "KW-04",
+  "generated_at": "2026-12-02T14:44:47-03:00",
+  "reconciled_at": "2026-12-02T16:36:10-03:00",
+  "versioning_policy": "Option C (Hybrid)",
+  "reconciliation_note": "Preserva integralmente os timestamps e entradas da coleta original de 2026-12-02; separa network_bytes_downloaded (5.559.563 B) de cached_bytes_read (1.863.740 B, 5 PDFs 200-cached), corrige agency por PDF, registra output_files/transformation e reposiciona os 2 resumos de sonda para sources/kw-04/.",
+  "total_requests": 36,
+  "network_bytes_downloaded": 5559563,
+  "cached_bytes_read": 1863740,
+  "total_payload_bytes": 7423303,
+  "historical_total_bytes_downloaded_legacy": 7423303,
+  "probe_artifacts": [
+    "sources/kw-04/inmet_rmb_range_summary.json",
+    "sources/kw-04/sinisa_snis_catalog_probe.json"
+  ],
+  "entries": [
+    {
+      "timestamp": "2026-12-02T14:43:50-03:00",
+      "source_id": "IBGE-RMB-00601",
+      "agency": "IBGE",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/regioes-metropolitanas/00601",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 487,
+      "output_file": "data/kw-04/raw/ibge_rmb_00601.json",
+      "note": ""
+    },
+    {
+      "timestamp": "2026-12-02T14:43:50-03:00",
+      "source_id": "IBGE-SIDRA-6579",
+      "agency": "IBGE",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2017|2018|2019|2020|2021|2022|2023|2024|2025|2026/variaveis/9324?localidades=N6[1500800,1501303,1501402,1501501,1502400,1504422,1506351,1506500]",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 2006,
+      "output_file": "data/kw-04/raw/ibge_sidra_6579_pop_est_rmb.json",
+      "note": "Estimativas anuais de populacao 2017-2026 (nota: Censo 2022 ausente em 6579 se aplicavel)"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:50-03:00",
+      "source_id": "IBGE-SIDRA-4714",
+      "agency": "IBGE",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/all?localidades=N6[1500800,1501303,1501402,1501501,1502400,1504422,1506351,1506500]",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 3406,
+      "output_file": "data/kw-04/raw/ibge_sidra_4714_censo2022_pop_area_rmb.json",
+      "note": "Censo 2022: populacao residente, area territorial e densidade demografica"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:51-03:00",
+      "source_id": "IBGE-SIDRA-6803",
+      "agency": "IBGE",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6803/periodos/2022/variaveis/all?localidades=N6[1500800,1501303,1501402,1501501,1502400,1504422,1506351,1506500]&classificacao=1821[all]",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 44921,
+      "output_file": "data/kw-04/raw/ibge_sidra_6803_censo2022_agua_rmb.json",
+      "note": "Censo 2022: domicilios por ligacao a rede geral e principal forma de abastecimento de agua"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:51-03:00",
+      "source_id": "IBGE-SIDRA-6805",
+      "agency": "IBGE",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6805/periodos/2022/variaveis/all?localidades=N6[1500800,1501303,1501402,1501501,1502400,1504422,1506351,1506500]&classificacao=11558[all]",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 22725,
+      "output_file": "data/kw-04/raw/ibge_sidra_6805_censo2022_esgoto_rmb.json",
+      "note": "Censo 2022: domicilios por tipo de esgotamento sanitario"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:52-03:00",
+      "source_id": "IBGE-SIDRA-9514",
+      "agency": "IBGE",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9514/periodos/2022/variaveis/93?localidades=N6[1500800,1501303,1501402,1501501,1502400,1504422,1506351,1506500]&classificacao=2[all]|287[93070,93084,93085,93086,93087,93088,93089,93090,93091,93092,93093,93094,93095,93096,93097,93098,49108,49109,60040,60041,6653]",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 76652,
+      "output_file": "data/kw-04/raw/ibge_sidra_9514_censo2022_idade_sexo_rmb.json",
+      "note": "Censo 2022: populacao residente por grupo de idade e sexo"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:52-03:00",
+      "source_id": "DATASUS-DEF-nrpa.def",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nrpa.def",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 83067,
+      "output_file": null,
+      "note": "Metadados formulario nrpa.def: 117 arquivos 2017-2026"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:52-03:00",
+      "source_id": "DATASUS-DEF-nipa.def",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nipa.def",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 83083,
+      "output_file": null,
+      "note": "Metadados formulario nipa.def: 117 arquivos 2017-2026"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:56-03:00",
+      "source_id": "DATASUS-NRPA-ANUAL-ATEND",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 10058,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_anual.csv",
+      "note": "Residencia RMB x Ano_atendimento (arquivos 2017-Set/2026); saved_bytes=661",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:43:57-03:00",
+      "source_id": "DATASUS-NRPA-ANUAL-PROC",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 9759,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_anual_proc.csv",
+      "note": "Residencia RMB x Ano_processamento (arquivos 2017-Set/2026); saved_bytes=634",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:01-03:00",
+      "source_id": "DATASUS-NIPA-ANUAL-ATEND",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nipa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 10068,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nipa_a00_a09_anual.csv",
+      "note": "Local internacao RMB x Ano_atendimento (arquivos 2017-Set/2026); saved_bytes=655",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:02-03:00",
+      "source_id": "DATASUS-NRPA-MENSAL-21-23",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 18607,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_mensal_2021_2023.csv",
+      "note": "Residencia RMB x Ano/mes_atendimento (arquivos proc. 2021-2023); saved_bytes=1536",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:02-03:00",
+      "source_id": "DATASUS-NRPA-MENSAL-24-26",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 17691,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_mensal_2024_2026.csv",
+      "note": "Residencia RMB x Ano/mes_atendimento (arquivos proc. 2024-Set/2026); saved_bytes=1434",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:04-03:00",
+      "source_id": "DATASUS-NRPA-CID-SUBGRUPOS",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 28912,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_cid_subgrupos.csv",
+      "note": "Subgrupos Lista Morb A00-A09 na RMB x Ano_atendimento (2017-Set/2026); saved_bytes=563",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:05-03:00",
+      "source_id": "DATASUS-NRPA-FAIXA-ETARIA",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 10463,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_faixa_etaria.csv",
+      "note": "Residencia RMB x Faixa Etaria 1 acumulado 2017-Set/2026; saved_bytes=786",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:06-03:00",
+      "source_id": "DATASUS-NRPA-FAIXA-ETARIA-2024",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 10340,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_faixa_etaria_2024.csv",
+      "note": "Residencia RMB x Faixa Etaria 1 apenas arquivos proc. 2024 (diagnostico de celulas pequenas anuais); saved_bytes=676",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:07-03:00",
+      "source_id": "DATASUS-NRPA-SEXO",
+      "agency": "DATASUS",
+      "url": "http://tabnet.datasus.gov.br/cgi/tabcgi.exe?sih/cnv/nrpa.def",
+      "method": "POST",
+      "http_status": 200,
+      "bytes_fetched": 7252,
+      "output_file": "data/kw-04/raw/datasus_tabnet_nrpa_a00_a09_sexo.csv",
+      "note": "Residencia RMB x Sexo (2017-Set/2026); saved_bytes=332",
+      "transformation": "html_pre_extraction_rmb_filter_latin1_to_utf8"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:09-03:00",
+      "source_id": "SINISA-PDF-IND-AGUA",
+      "agency": "Ministério das Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/INDICADORES_SINISA_ABASTECIMENTO_DE_AGUA_2024_v2.pdf",
+      "method": "GET",
+      "http_status": "200-cached",
+      "bytes_fetched": 711403,
+      "output_file": "data/kw-04/raw/sinisa_indicadores_agua_2024_v2.pdf",
+      "note": "PDF oficial lido via pypdf (20 pags, 173 termos); leitura local em cache (nao contabilizada como trafego HTTP)"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:10-03:00",
+      "source_id": "SINISA-PDF-IND-ESGOTO",
+      "agency": "Ministério das Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/arquivos/INDICADORES_SINISA_ESGOTAMENTOSANITRIO_2024_V2.pdf",
+      "method": "GET",
+      "http_status": "200-cached",
+      "bytes_fetched": 183901,
+      "output_file": "data/kw-04/raw/sinisa_indicadores_esgoto_2024_v2.pdf",
+      "note": "PDF oficial lido via pypdf (14 pags, 150 termos); leitura local em cache (nao contabilizada como trafego HTTP)"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:10-03:00",
+      "source_id": "SINISA-PDF-GLOSS-AGUA",
+      "agency": "Ministério das Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/GlossriodeIndicadores_GUA_2024.pdf",
+      "method": "GET",
+      "http_status": "200-cached",
+      "bytes_fetched": 173260,
+      "output_file": "data/kw-04/raw/sinisa_glossario_indicadores_agua_2024.pdf",
+      "note": "PDF oficial lido via pypdf (2 pags, 94 termos); leitura local em cache (nao contabilizada como trafego HTTP)"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:11-03:00",
+      "source_id": "SINISA-PDF-GLOSS-ESGOTO",
+      "agency": "Ministério das Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/GlossrioIndicadores_ESGOTO_2024.pdf",
+      "method": "GET",
+      "http_status": "200-cached",
+      "bytes_fetched": 209744,
+      "output_file": "data/kw-04/raw/sinisa_glossario_indicadores_esgoto_2024.pdf",
+      "note": "PDF oficial lido via pypdf (1 pags, 72 termos); leitura local em cache (nao contabilizada como trafego HTTP)"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:12-03:00",
+      "source_id": "DATASUS-PDF-NOTA-SIH",
+      "agency": "DATASUS / Ministério da Saúde",
+      "url": "http://tabnet.datasus.gov.br/cgi/sih/Morb_geral_loc_res_2008.pdf",
+      "method": "GET",
+      "http_status": "200-cached",
+      "bytes_fetched": 585432,
+      "output_file": "data/kw-04/raw/datasus_nota_tecnica_sih_2008.pdf",
+      "note": "PDF oficial lido via pypdf (34 pags, 0 termos); leitura local em cache (nao contabilizada como trafego HTTP)"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:20-03:00",
+      "source_id": "SNSA-PROBE-sinisa_planilhas",
+      "agency": "Min. Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/planilhas-de-informacoes-e-indicadores",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 156421,
+      "output_file": null,
+      "note": "19 links detectados"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:29-03:00",
+      "source_id": "SNSA-PROBE-snis_dados_abertos",
+      "agency": "Min. Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/snis/dados-abertos",
+      "method": "GET",
+      "http_status": "ERR",
+      "bytes_fetched": 0,
+      "output_file": null,
+      "note": "HTTP Error 404: Not Found"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:37-03:00",
+      "source_id": "SINISA-ZIP-PROBE",
+      "agency": "Min. Cidades (SNSA)",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/arquivos/SINISA_Resultados_Ref2023.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 16,
+      "output_file": null,
+      "note": "Content-Range=bytes 0-15/19854365"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:37-03:00",
+      "source_id": "INMET-CAT-T",
+      "agency": "INMET",
+      "url": "https://apitempo.inmet.gov.br/estacoes/T",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 259888,
+      "output_file": "data/kw-04/raw/inmet_estacoes_T_pa.json",
+      "note": "BR=665, PA=32",
+      "transformation": "json_filter_sg_estado_pa_repackaged"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:37-03:00",
+      "source_id": "INMET-CAT-M",
+      "agency": "INMET",
+      "url": "https://apitempo.inmet.gov.br/estacoes/M",
+      "method": "GET",
+      "http_status": 200,
+      "bytes_fetched": 33458,
+      "output_file": "data/kw-04/raw/inmet_estacoes_M_pa.json",
+      "note": "BR=85, PA=8",
+      "transformation": "json_filter_sg_estado_pa_repackaged"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:38-03:00",
+      "source_id": "INMET-RANGE-2017",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2017.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 545831,
+      "output_file": null,
+      "note": "ZIP BR=109677898 bytes (564 estacoes); baixados apenas 545831 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2017.csv",
+        "data/kw-04/raw/inmet_A202_2017.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:39-03:00",
+      "source_id": "INMET-RANGE-2018",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2018.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 535428,
+      "output_file": null,
+      "note": "ZIP BR=117898042 bytes (597 estacoes); baixados apenas 535428 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2018.csv",
+        "data/kw-04/raw/inmet_A202_2018.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:41-03:00",
+      "source_id": "INMET-RANGE-2019",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2019.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 535897,
+      "output_file": null,
+      "note": "ZIP BR=117560201 bytes (590 estacoes); baixados apenas 535897 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2019.csv",
+        "data/kw-04/raw/inmet_A202_2019.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:42-03:00",
+      "source_id": "INMET-RANGE-2020",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2020.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 533733,
+      "output_file": null,
+      "note": "ZIP BR=103653055 bytes (589 estacoes); baixados apenas 533733 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2020.csv",
+        "data/kw-04/raw/inmet_A202_2020.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:43-03:00",
+      "source_id": "INMET-RANGE-2021",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2021.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 464960,
+      "output_file": null,
+      "note": "ZIP BR=80571564 bytes (588 estacoes); baixados apenas 464960 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2021.csv",
+        "data/kw-04/raw/inmet_A202_2021.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:44-03:00",
+      "source_id": "INMET-RANGE-2022",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2022.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 467053,
+      "output_file": null,
+      "note": "ZIP BR=90362801 bytes (567 estacoes); baixados apenas 467053 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2022.csv",
+        "data/kw-04/raw/inmet_A202_2022.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:45-03:00",
+      "source_id": "INMET-RANGE-2023",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2023.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 509568,
+      "output_file": null,
+      "note": "ZIP BR=107069252 bytes (567 estacoes); baixados apenas 509568 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2023.csv",
+        "data/kw-04/raw/inmet_A202_2023.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:46-03:00",
+      "source_id": "INMET-RANGE-2024",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2024.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 548549,
+      "output_file": null,
+      "note": "ZIP BR=102772199 bytes (565 estacoes); baixados apenas 548549 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2024.csv",
+        "data/kw-04/raw/inmet_A202_2024.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    },
+    {
+      "timestamp": "2026-12-02T14:44:47-03:00",
+      "source_id": "INMET-RANGE-2025",
+      "agency": "INMET",
+      "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2025.zip",
+      "method": "GET-Range",
+      "http_status": 206,
+      "bytes_fetched": 529264,
+      "output_file": null,
+      "note": "ZIP BR=90898634 bytes (595 estacoes); baixados apenas 529264 bytes (2 entradas RMB extraidas)",
+      "output_files": [
+        "data/kw-04/raw/inmet_A201_2025.csv",
+        "data/kw-04/raw/inmet_A202_2025.csv"
+      ],
+      "transformation": "selective_zip_range_extraction_with_crc32_verification"
+    }
+  ]
+}

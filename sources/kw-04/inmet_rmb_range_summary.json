@@ -1,0 +1,227 @@
+[
+  {
+    "year": 2017,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2017.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "2017/INMET_N_PA_A201_BELEM_01-01-2017_A_31-12-2017.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2017.csv",
+        "compressed_bytes": 208427,
+        "uncompressed_bytes": 830082,
+        "crc32": "8915b454",
+        "sha256": "9c0fceca120b489fc1f24003780f6a48a9cc4b1ad900afc557f8c248257dc1c7"
+      },
+      "A202": {
+        "zip_entry": "2017/INMET_N_PA_A202_CASTANHAL_01-01-2017_A_31-12-2017.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2017.csv",
+        "compressed_bytes": 205133,
+        "uncompressed_bytes": 823839,
+        "crc32": "4f33f82c",
+        "sha256": "55db13622cd614ad0702871a2654dbaa9e2bfa50398a96e26f32b70e9342616b"
+      }
+    },
+    "zip_total_bytes": 109677898,
+    "zip_entries_count": 564,
+    "total_range_bytes_downloaded": 545831
+  },
+  {
+    "year": 2018,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2018.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "2018/INMET_N_PA_A201_BELEM_01-01-2018_A_31-12-2018.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2018.csv",
+        "compressed_bytes": 207810,
+        "uncompressed_bytes": 824978,
+        "crc32": "916383d9",
+        "sha256": "23321dd3c64ad6638b2efec8ff0267c8a195cebfa97caf89c7a0d96101ceed0b"
+      },
+      "A202": {
+        "zip_entry": "2018/INMET_N_PA_A202_CASTANHAL_01-01-2018_A_31-12-2018.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2018.csv",
+        "compressed_bytes": 195347,
+        "uncompressed_bytes": 814946,
+        "crc32": "8147af22",
+        "sha256": "8fa0ff251063a17c988c6108fddb320fb2b7050db9e3808dd428a0fafd182c28"
+      }
+    },
+    "zip_total_bytes": 117898042,
+    "zip_entries_count": 597,
+    "total_range_bytes_downloaded": 535428
+  },
+  {
+    "year": 2019,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2019.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "2019/INMET_N_PA_A201_BELEM_01-01-2019_A_31-12-2019.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2019.csv",
+        "compressed_bytes": 211750,
+        "uncompressed_bytes": 841378,
+        "crc32": "655f88ba",
+        "sha256": "0d270f39058e3593c48b3dbe9168563279296eca914807ded82279d2c4fcb1dd"
+      },
+      "A202": {
+        "zip_entry": "2019/INMET_N_PA_A202_CASTANHAL_01-01-2019_A_31-12-2019.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2019.csv",
+        "compressed_bytes": 191876,
+        "uncompressed_bytes": 803000,
+        "crc32": "4cb33e3d",
+        "sha256": "d49c592b71b18269bb232bffd9ad4f91de8dd048dfd9e2d2c5ce7d8baee12310"
+      }
+    },
+    "zip_total_bytes": 117560201,
+    "zip_entries_count": 590,
+    "total_range_bytes_downloaded": 535897
+  },
+  {
+    "year": 2020,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2020.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "INMET_N_PA_A201_BELEM_01-01-2020_A_31-12-2020.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2020.csv",
+        "compressed_bytes": 205898,
+        "uncompressed_bytes": 819818,
+        "crc32": "134edf1e",
+        "sha256": "fb983a534d9f6ae743f288a5881a91b649d1ffb1dc112059eedad4bffbb10321"
+      },
+      "A202": {
+        "zip_entry": "INMET_N_PA_A202_CASTANHAL_01-01-2020_A_31-12-2020.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2020.csv",
+        "compressed_bytes": 195574,
+        "uncompressed_bytes": 811587,
+        "crc32": "91407132",
+        "sha256": "bba51ae261eb50cb61c76fd354a4f70547b9121cf976570ba0e59f899a862854"
+      }
+    },
+    "zip_total_bytes": 103653055,
+    "zip_entries_count": 589,
+    "total_range_bytes_downloaded": 533733
+  },
+  {
+    "year": 2021,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2021.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "INMET_N_PA_A201_BELEM_01-01-2021_A_31-12-2021.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2021.csv",
+        "compressed_bytes": 208273,
+        "uncompressed_bytes": 827409,
+        "crc32": "026a7b89",
+        "sha256": "42ee5e9741e5916838e49cc797a165aaf8ab8adc0afb8121288a0b185c53578d"
+      },
+      "A202": {
+        "zip_entry": "INMET_N_PA_A202_CASTANHAL_01-01-2021_A_31-12-2021.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2021.csv",
+        "compressed_bytes": 124426,
+        "uncompressed_bytes": 595841,
+        "crc32": "94459c67",
+        "sha256": "8b9d6aa80d034a64a6e4fa5c01ec67b7046eb01651aa7d0d6701bf82a93a6341"
+      }
+    },
+    "zip_total_bytes": 80571564,
+    "zip_entries_count": 588,
+    "total_range_bytes_downloaded": 464960
+  },
+  {
+    "year": 2022,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2022.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "INMET_N_PA_A201_BELEM_01-01-2022_A_31-12-2022.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2022.csv",
+        "compressed_bytes": 199115,
+        "uncompressed_bytes": 807302,
+        "crc32": "3e0c6de7",
+        "sha256": "58d0547614c4a26dbb0b0de385ddbd538b26de9d93c35a9002c1081d4260410b"
+      },
+      "A202": {
+        "zip_entry": "INMET_N_PA_A202_CASTANHAL_01-01-2022_A_31-12-2022.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2022.csv",
+        "compressed_bytes": 135677,
+        "uncompressed_bytes": 615697,
+        "crc32": "1fed3324",
+        "sha256": "8608637fbb4397170bd89753472e1210afb25aa6b70a881e3819034760d218ff"
+      }
+    },
+    "zip_total_bytes": 90362801,
+    "zip_entries_count": 567,
+    "total_range_bytes_downloaded": 467053
+  },
+  {
+    "year": 2023,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2023.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "INMET_N_PA_A201_BELEM_01-01-2023_A_31-12-2023.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2023.csv",
+        "compressed_bytes": 206465,
+        "uncompressed_bytes": 825302,
+        "crc32": "9537e0bd",
+        "sha256": "2cfd780a70f90bcdb96ab2211975744bcd25800c480450b290a1b20bec677776"
+      },
+      "A202": {
+        "zip_entry": "INMET_N_PA_A202_CASTANHAL_01-01-2023_A_31-12-2023.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2023.csv",
+        "compressed_bytes": 170842,
+        "uncompressed_bytes": 720292,
+        "crc32": "5dda795a",
+        "sha256": "086fcb7fbc3ede30a3fa39fc77d3a46aa3e1eeb21aca7534b463d087e2de9a4e"
+      }
+    },
+    "zip_total_bytes": 107069252,
+    "zip_entries_count": 567,
+    "total_range_bytes_downloaded": 509568
+  },
+  {
+    "year": 2024,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2024.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "INMET_N_PA_A201_BELEM_01-01-2024_A_31-12-2024.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2024.csv",
+        "compressed_bytes": 212546,
+        "uncompressed_bytes": 849596,
+        "crc32": "a2c2db45",
+        "sha256": "865596b306abf777b908f5d7d2c60520b681b34fef01ea5420a09fdd82724b5a"
+      },
+      "A202": {
+        "zip_entry": "INMET_N_PA_A202_CASTANHAL_01-01-2024_A_31-12-2024.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2024.csv",
+        "compressed_bytes": 203742,
+        "uncompressed_bytes": 825954,
+        "crc32": "17f4d984",
+        "sha256": "130780e5daa01be957e14e6a71bb2169ede3bf7c58c559cf041358ea62f50f26"
+      }
+    },
+    "zip_total_bytes": 102772199,
+    "zip_entries_count": 565,
+    "total_range_bytes_downloaded": 548549
+  },
+  {
+    "year": 2025,
+    "url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2025.zip",
+    "entries": {
+      "A201": {
+        "zip_entry": "2025/INMET_N_PA_A201_BELEM_01-01-2025_A_31-12-2025.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A201_2025.csv",
+        "compressed_bytes": 194308,
+        "uncompressed_bytes": 799077,
+        "crc32": "6025c252",
+        "sha256": "2d2b3bbac55662a9d475c141819c0935401899644b862598560d551607d41621"
+      },
+      "A202": {
+        "zip_entry": "2025/INMET_N_PA_A202_CASTANHAL_01-01-2025_A_31-12-2025.CSV",
+        "saved_file": "data/kw-04/raw/inmet_A202_2025.csv",
+        "compressed_bytes": 202685,
+        "uncompressed_bytes": 823031,
+        "crc32": "bac822b7",
+        "sha256": "6b81f56083eea2f3fc62016824354803f9416db2285f994bf3450d86a23ca404"
+      }
+    },
+    "zip_total_bytes": 90898634,
+    "zip_entries_count": 595,
+    "total_range_bytes_downloaded": 529264
+  }
+]

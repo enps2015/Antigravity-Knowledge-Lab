@@ -21,15 +21,17 @@ Laboratório experimental de **Aprendizado Baseado em Projetos (Project-Based Le
 ├── docs/
 │   ├── adr-0001-lab-architecture.md   # Registro de decisões arquiteturais iniciais (ADR-0001)
 │   └── rubric-v1.md                   # Rubrica objetiva v1 de avaliação dos entregáveis
-├── sources/                           # Materiais de entrada brutos e imutáveis (kw-03-search-log.md)
-├── knowledge/                         # Conhecimento sintetizado (kw-03-evidence-matrix.md, kw-03-research-dossier.md)
-├── projects/                          # Projetos práticos isolados e reproduzíveis (PBL)
+├── sources/                           # Materiais de entrada, manifestos e sondas técnicas (kw-03-search-log.md, kw-04/)
+├── knowledge/                         # Conhecimento sintetizado (kw-03-*, kw-04/)
+├── projects/                          # Projetos práticos isolados e reproduzíveis (kw-04/)
+├── data/                              # Política Híbrida (Opção C): snapshots leves/PDFs versionados e CSVs INMET no .gitignore (kw-04/)
 └── evaluations/
     ├── kw-01-baseline.md              # Baseline auditado do ambiente e evidências preservadas da KW-01
-    └── kw-03-adversarial-review.md    # Auditoria adversarial independente e escore da KW-03
+    ├── kw-03-adversarial-review.md    # Auditoria adversarial independente e escore da KW-03
+    └── kw-04/                         # Auditoria, Red-Team e checklist da KW-04
 ```
 
-> **Princípio YAGNI:** novos subdiretórios dentro de `docs/`, `sources/`, `knowledge/`, `projects/` ou `evaluations/` só devem ser criados quando houver necessidade demonstrável em uma missão específica.
+> **Princípio YAGNI:** novos subdiretórios dentro de `docs/`, `sources/`, `knowledge/`, `projects/`, `data/` ou `evaluations/` só devem ser criados quando houver necessidade demonstrável em uma missão específica (subdiretórios `kw-04/` e `data/kw-04/` criados mediante autorização expressa da Missão KW-04).
 
 ## Taxonomia epistêmica obrigatória (4 níveis)
 
@@ -59,12 +61,15 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - Matriz de evidências e fluxo de seleção exploratório (KW-03): [knowledge/kw-03-evidence-matrix.md](knowledge/kw-03-evidence-matrix.md)
 - Dossiê técnico-científico RMB (KW-03): [knowledge/kw-03-research-dossier.md](knowledge/kw-03-research-dossier.md)
 - Revisão adversarial e avaliação v1 (KW-03): [evaluations/kw-03-adversarial-review.md](evaluations/kw-03-adversarial-review.md)
+- Inventário, arquitetura e viabilidade IARA (KW-04): [sources/kw-04/source-inventory.md](sources/kw-04/source-inventory.md), [projects/kw-04/ingestion-architecture.md](projects/kw-04/ingestion-architecture.md), [projects/kw-04/processing-plan.md](projects/kw-04/processing-plan.md), [projects/kw-04/feasibility-matrix.md](projects/kw-04/feasibility-matrix.md)
+- Diagnósticos de qualidade, compatibilidade e epidemiologia (KW-04): [knowledge/kw-04/data-dictionary.md](knowledge/kw-04/data-dictionary.md), [knowledge/kw-04/quality-diagnostic.md](knowledge/kw-04/quality-diagnostic.md), [knowledge/kw-04/territorial-temporal-compatibility.md](knowledge/kw-04/territorial-temporal-compatibility.md), [knowledge/kw-04/epidemiological-diagnostic.md](knowledge/kw-04/epidemiological-diagnostic.md)
+- Auditoria, Red-Team e checklist geral (KW-04): [evaluations/kw-04/quality-audit.md](evaluations/kw-04/quality-audit.md), [evaluations/kw-04/red-team-and-evaluation.md](evaluations/kw-04/red-team-and-evaluation.md), [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md)
 
 ## Checklist geral do laboratório
 
-- [x] **KW-01 — Reconhecimento inicial e diagnóstico** *(Evidências preservadas e auditadas em [evaluations/kw-01-baseline.md](evaluations/kw-01-baseline.md))*
-- [x] **KW-02 — Fundação do laboratório** *(Concluída com evidências V1–V6; commit `28ee5a7c76b87e13a5edd2c2579f76e739191b69`, árvore limpa)*
-- [ ] **KW-03 — Pesquisa científica/tecnológica e análise crítica** *(Em revisão pré-commit: levantamento exploratório estruturado, matriz de evidências, dossiê técnico, revisão adversarial e testes de integridade executados; aguardando autorização para commit)*
-- [ ] **KW-04 — Pipeline local de engenharia de dados e notebooks** *(Pendente)*
-- [ ] **KW-05 — Avaliação crítica de workflows e rigor de IA (Evals)** *(Pendente)*
-- [ ] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Pendente)*
+- [x] **KW-01 — Reconhecimento inicial e diagnóstico** *(Concluída; evidências preservadas e auditadas em [evaluations/kw-01-baseline.md](evaluations/kw-01-baseline.md))*
+- [x] **KW-02 — Fundação do laboratório** *(Concluída; commit `28ee5a7c76b87e13a5edd2c2579f76e739191b69`, árvore limpa)*
+- [x] **KW-03 — Pesquisa científica/tecnológica e análise crítica** *(Concluída; commit `5265445da87237ac5e89decd46b87ad167796bca`, Red-Team Rodada 2 `17/18`)*
+- [ ] **KW-04 — Diagnóstico empírico dos dados do IARA Data Hub** *(Blocos 1–4, Política Híbrida Opção C, correções `M1–M4`/`m1–m8`, suíte `pytest` [`12 passed` / `11 passed, 1 skipped` clone limpo] e Red-Team Rodada 3 `17/18` **`APROVADO PARA COMMIT`** concluídos; aguardando autorização explícita do responsável para `git add`/`git commit` — ver [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md))*
+- [ ] **KW-05 — Pipeline reproduzível, baselines estatísticos e avaliação de rigor (Evals)** *(Planejada)*
+- [ ] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Planejada)*

@@ -1,0 +1,13 @@
+[project]
+name = "iara-hub"
+version = "0.7.0"
+description = "Orquestrador operacional, consulta analitica, verificador de contratos e painel offline do IARA Data Hub (KW-07)"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+iara-hub = "iara_hub.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

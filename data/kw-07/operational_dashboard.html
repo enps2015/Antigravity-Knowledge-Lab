@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IARA Data Hub - Painel Operacional (KW-07)</title>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;background:#f4f6f8;color:#1b2631;margin:0;padding:24px;line-height:1.5;}
+.wrap{max-width:1120px;margin:0 auto;}
+header{background:#0f3d4c;color:#fff;padding:20px 24px;border-radius:10px;margin-bottom:20px;}
+header h1{margin:0 0 6px;font-size:1.45rem;}
+header p{margin:0;opacity:.9;font-size:.92rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:20px;}
+.card{background:#fff;border:1px solid #d9e1e7;border-radius:8px;padding:16px;}
+.kpi-label{font-size:.82rem;color:#526576;text-transform:uppercase;letter-spacing:.03em;}
+.kpi-val{font-size:1.5rem;font-weight:700;margin-top:4px;color:#0f3d4c;}
+section{background:#fff;border:1px solid #d9e1e7;border-radius:8px;padding:18px 20px;margin-bottom:18px;}
+h2{margin:0 0 12px;font-size:1.1rem;color:#0f3d4c;border-bottom:1px solid #edf1f4;padding-bottom:6px;}
+table{width:100%;border-collapse:collapse;font-size:.9rem;}
+th,td{padding:8px 10px;border-bottom:1px solid #edf1f4;text-align:left;}
+th{background:#f8fafb;color:#384958;font-weight:600;}
+.num{text-align:right;font-variant-numeric:tabular-nums;}
+.muted{color:#617485;font-size:.82rem;}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;background:#e1f3ec;color:#0b5d41;font-size:.78rem;font-weight:600;}
+.bar-bg{width:120px;height:10px;background:#e9eef2;border-radius:6px;overflow:hidden;}
+.bar{height:100%;background:#1e6f88;}
+.warn{background:#fff8e6;border-left:4px solid #c98300;padding:12px 14px;border-radius:4px;font-size:.88rem;}
+code{background:#f1f4f6;padding:1px 5px;border-radius:4px;font-size:.85em;}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>IARA Data Hub - Painel Operacional Local (KW-07)</h1>
+<p>Status do orquestrador: <strong>PASSED</strong> | Referencia: 2026-12-03T08:45:04-03:00 | Modo estritamente offline</p>
+</header>
+<div class="grid">
+<div class="card"><div class="kpi-label">Painel Gold (8x9 / 7x9)</div><div class="kpi-val">72 / 63</div></div>
+<div class="card"><div class="kpi-label">AIHs A00-A09 (2017-2025)</div><div class="kpi-val">28,982</div><div class="muted">16,385 em &lt; 5 anos</div></div>
+<div class="card"><div class="kpi-label">Serie Mensal Belem</div><div class="kpi-val">66 meses</div><div class="muted">Clima A201 OK: 58/60</div></div>
+<div class="card"><div class="kpi-label">Guardas &amp; Determinismo</div><div class="kpi-val">OK</div><div class="muted">IBGE 2023 nulo; SNIS!=SINISA</div></div>
+</div>
+<section>
+<h2>Estagios do Pipeline Orquestrado</h2>
+<table><thead><tr><th>Estagio</th><th>Status</th><th class="num">Duracao</th><th>Resumo</th></tr></thead>
+<tbody><tr><td><code>preflight</code></td><td><span class="badge">PASSED</span></td><td class="num">0.04 s</td><td>inmet=hydrated_complete (18/18); kw04_tracked=24; kw05_tracked=9</td></tr><tr><td><code>diagnostics_kw04</code></td><td><span class="badge">PASSED</span></td><td class="num">0.43 s</td><td>run_diagnostics executado (bytes_identicos=True, arquivos=4)</td></tr><tr><td><code>gold_panel_kw05</code></td><td><span class="badge">PASSED</span></td><td class="num">0.42 s</td><td>Gold reconstruido (deterministico=True, linhas={&#x27;iara_gold_panel_rmb_8x9.csv&#x27;: 72, &#x27;iara_gold_panel_rmb_7x9_pre2023.csv&#x27;: 63, &#x27;belem_monthly_modeling_series.csv&#x27;: 66})</td></tr><tr><td><code>baselines_kw05</code></td><td><span class="badge">PASSED</span></td><td class="num">7.64 s</td><td>Baselines executados (metricas_identicas=True, restaurado=True)</td></tr><tr><td><code>evals</code></td><td><span class="badge">PASSED</span></td><td class="num">6.72 s</td><td>KW-04: 12 passed, 0 failed, 0 skipped; KW-05: 10 passed, 0 failed</td></tr><tr><td><code>publish_artifacts</code></td><td><span class="badge">PASSED</span></td><td class="num">0.00 s</td><td>Manifesto e painel HTML gerados em data/kw-07</td></tr></tbody></table>
+</section>
+<section>
+<h2>Razao Padronizada de Internacoes / AIHs (SIR, Censo 2022)</h2>
+<div class="warn">AIHs representam eventos administrativos de internacao SUS, nao pessoas unicas ou incidencia populacional. CID-10 A00-A09 abrange multiplas vias de transmissao (hidrica, alimentar, fecal-oral e higiene). Padronizacao direta em 12 faixas etarias vetada; causalidade ecologica proibida.</div>
+<table><thead><tr><th>Municipio</th><th class="num">Obs (&lt;5 / &gt;=5)</th><th class="num">Taxa &lt;5 (/100k)</th><th class="num">Esperados</th><th class="num">SIR [IC 95% Byar]</th><th>Relativo</th></tr></thead>
+<tbody><tr><td>Ananindeua</td><td class="num">86 (13 / 73)</td><td class="num">45.0</td><td class="num">341.79</td><td class="num"><strong>0.252</strong> <span class="muted">[0.201; 0.311]</span></td><td><div class="bar-bg"><div class="bar" style="width:18.3%"></div></div></td></tr><tr><td>Barcarena</td><td class="num">89 (51 / 38)</td><td class="num">503.7</td><td class="num">109.95</td><td class="num"><strong>0.809</strong> <span class="muted">[0.650; 0.996]</span></td><td><div class="bar-bg"><div class="bar" style="width:58.9%"></div></div></td></tr><tr><td>Belém</td><td class="num">1186 (939 / 247)</td><td class="num">1329.6</td><td class="num">867.37</td><td class="num"><strong>1.367</strong> <span class="muted">[1.291; 1.448]</span></td><td><div class="bar-bg"><div class="bar" style="width:99.5%"></div></div></td></tr><tr><td>Benevides</td><td class="num">9 (5 / 4)</td><td class="num">109.9</td><td class="num">51.00</td><td class="num"><strong>0.176</strong> <span class="muted">[0.081; 0.335]</span></td><td><div class="bar-bg"><div class="bar" style="width:12.8%"></div></div></td></tr><tr><td>Castanhal</td><td class="num">207 (102 / 105)</td><td class="num">766.9</td><td class="num">150.62</td><td class="num"><strong>1.374</strong> <span class="muted">[1.194; 1.575]</span></td><td><div class="bar-bg"><div class="bar" style="width:100.0%"></div></div></td></tr><tr><td>Marituba</td><td class="num">43 (22 / 21)</td><td class="num">285.9</td><td class="num">87.28</td><td class="num"><strong>0.493</strong> <span class="muted">[0.356; 0.664]</span></td><td><div class="bar-bg"><div class="bar" style="width:35.9%"></div></div></td></tr><tr><td>Santa Bárbara do Pará</td><td class="num">3 (1 / 2)</td><td class="num">66.0</td><td class="num">16.97</td><td class="num"><strong>0.177</strong> <span class="muted">[0.035; 0.516]</span></td><td><div class="bar-bg"><div class="bar" style="width:12.9%"></div></div></td></tr><tr><td>Santa Izabel do Pará</td><td class="num">59 (16 / 43)</td><td class="num">318.1</td><td class="num">57.03</td><td class="num"><strong>1.035</strong> <span class="muted">[0.787; 1.335]</span></td><td><div class="bar-bg"><div class="bar" style="width:75.3%"></div></div></td></tr></tbody></table>
+</section>
+<section>
+<h2>Validacao Temporal Belem (Expanding 36m: 2023-01..2025-12, h=1)</h2>
+<table><thead><tr><th>Modelo</th><th class="num">MAE</th><th class="num">RMSE</th><th class="num">sMAPE</th></tr></thead>
+<tbody><tr><td>LastValueNaive (t-1)</td><td class="num">24.444</td><td class="num">31.900</td><td class="num">33.73%</td></tr><tr><td>SeasonalNB_Time (s/ clima)</td><td class="num">26.948</td><td class="num">35.320</td><td class="num">37.24%</td></tr><tr><td>SeasonalNB_Time (mesmo treino clima)</td><td class="num">26.760</td><td class="num">34.658</td><td class="num">36.96%</td></tr><tr><td>SeasonalNB_ClimaLag1 (A201)</td><td class="num">28.572</td><td class="num">36.902</td><td class="num">38.40%</td></tr><tr><td>SeasonalNaive (t-12)</td><td class="num">42.556</td><td class="num">50.917</td><td class="num">54.95%</td></tr></tbody></table>
+</section>
+<section>
+<h2>Artefatos Gold Verificados (SHA-256)</h2>
+<table><thead><tr><th>Arquivo</th><th class="num">Linhas</th><th>SHA-256</th></tr></thead>
+<tbody><tr><td><code>iara_gold_panel_rmb_8x9.csv</code></td><td class="num">72</td><td><code>f985241e82680a1874ff7d73ff01838dc3a74858b2734b3272387b36e1f60a81</code></td></tr><tr><td><code>iara_gold_panel_rmb_7x9_pre2023.csv</code></td><td class="num">63</td><td><code>4fda6db7012fee2615076e85098c37215a9f32e2deae9aca64f0ecf9506fd3ce</code></td></tr><tr><td><code>belem_monthly_modeling_series.csv</code></td><td class="num">66</td><td><code>646c65d03ccf896a91c2836876e4f3fe23e52222d464dbb1b568808c370e254c</code></td></tr></tbody></table>
+</section>
+</div>
+</body>
+</html>

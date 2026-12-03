@@ -1,0 +1,49 @@
+[pipeline]
+name = "iara-data-hub"
+version = "0.7.0"
+default_offline = true
+preserve_historical_outputs = true
+timeout_seconds = 180
+inmet_expected_files = 18
+stages = [
+    "preflight",
+    "diagnostics_kw04",
+    "gold_panel_kw05",
+    "baselines_kw05",
+    "evals",
+    "publish_artifacts",
+]
+
+[interpreters]
+kw04_python = "projects/kw-04/.venv/bin/python"
+kw05_python = "projects/kw-05/.venv/bin/python"
+
+[paths]
+kw04_manifest = "sources/kw-04/metadata-manifest.json"
+kw05_manifest = "sources/kw-05/metadata-manifest.json"
+collect_kw04_script = "projects/kw-04/scripts/collect_official_samples.py"
+diagnostics_kw04_script = "projects/kw-04/scripts/run_diagnostics.py"
+build_gold_script = "projects/kw-05/scripts/build_gold_panel.py"
+baselines_kw05_script = "projects/kw-05/scripts/run_statistical_baselines.py"
+test_kw04_path = "projects/kw-04/tests/test_kw04_integrity.py"
+test_kw05_path = "projects/kw-05/tests/test_kw05_evals.py"
+gold_8x9 = "data/kw-05/processed/iara_gold_panel_rmb_8x9.csv"
+gold_7x9 = "data/kw-05/processed/iara_gold_panel_rmb_7x9_pre2023.csv"
+belem_monthly = "data/kw-05/processed/belem_monthly_modeling_series.csv"
+baseline_summary = "data/kw-05/processed/baseline_results_summary.json"
+kw04_derived_dir = "data/kw-04/derived"
+legacy_iara_path = "data/iara/iara_municipios_rmb.csv"
+operational_output_dir = "data/kw-07"
+
+[expected_hashes]
+"iara_gold_panel_rmb_8x9.csv" = "f985241e82680a1874ff7d73ff01838dc3a74858b2734b3272387b36e1f60a81"
+"iara_gold_panel_rmb_7x9_pre2023.csv" = "4fda6db7012fee2615076e85098c37215a9f32e2deae9aca64f0ecf9506fd3ce"
+"belem_monthly_modeling_series.csv" = "646c65d03ccf896a91c2836876e4f3fe23e52222d464dbb1b568808c370e254c"
+
+[expected_counts]
+gold_8x9_rows = 72
+gold_7x9_rows = 63
+belem_monthly_rows = 66
+kw04_versioned_manifest = 24
+kw05_versioned_manifest = 9
+inmet_excluded_manifest = 18

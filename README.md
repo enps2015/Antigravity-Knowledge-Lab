@@ -24,17 +24,18 @@ Laboratório experimental de **Aprendizado Baseado em Projetos (Project-Based Le
 │   └── kw-06/                         # Documentação técnica consolidada do IARA Data Hub (KW-06)
 ├── sources/                           # Materiais de entrada, manifestos e sondas técnicas (kw-03-search-log.md, kw-04/, kw-05/)
 ├── knowledge/                         # Conhecimento sintetizado (kw-03-*, kw-04/, kw-05/)
-├── projects/                          # Projetos práticos isolados e reproduzíveis (kw-04/, kw-05/)
-├── data/                              # Política Híbrida (Opção C): snapshots leves/PDFs versionados e CSVs INMET no .gitignore (kw-04/, kw-05/)
+├── projects/                          # Projetos práticos isolados e reproduzíveis (kw-04/, kw-05/, kw-07/)
+├── data/                              # Política Híbrida (Opção C): snapshots leves/PDFs versionados e CSVs INMET no .gitignore (kw-04/, kw-05/, kw-07/)
 └── evaluations/
     ├── kw-01-baseline.md              # Baseline auditado do ambiente e evidências preservadas da KW-01
     ├── kw-03-adversarial-review.md    # Auditoria adversarial independente e escore da KW-03
     ├── kw-04/                         # Auditoria, Red-Team e checklist da KW-04
     ├── kw-05/                         # Auditoria de Evals e checklist da KW-05
-    └── kw-06/                         # Checklist e verificação da documentação consolidada (KW-06)
+    ├── kw-06/                         # Checklist e verificação da documentação consolidada (KW-06)
+    └── kw-07/                         # Checklist e evidências do orquestrador operacional (KW-07)
 ```
 
-> **Princípio YAGNI:** novos subdiretórios dentro de `docs/`, `sources/`, `knowledge/`, `projects/`, `data/` ou `evaluations/` só devem ser criados quando houver necessidade demonstrável em uma missão específica (subdiretórios `kw-04/`, `kw-05/` e `kw-06/` criados mediante autorização expressa das respectivas missões).
+> **Princípio YAGNI:** novos subdiretórios dentro de `docs/`, `sources/`, `knowledge/`, `projects/`, `data/` ou `evaluations/` só devem ser criados quando houver necessidade demonstrável em uma missão específica (subdiretórios `kw-04/`, `kw-05/`, `kw-06/` e `kw-07/` criados mediante autorização expressa das respectivas missões).
 
 ## Taxonomia epistêmica obrigatória (4 níveis)
 
@@ -70,6 +71,7 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - Inventário, protocolo, pipeline e Evals (KW-05): [sources/kw-05/source-inventory.md](sources/kw-05/source-inventory.md), [projects/kw-05/evaluation-protocol.md](projects/kw-05/evaluation-protocol.md), [evaluations/kw-05/evals-audit.md](evaluations/kw-05/evals-audit.md), [evaluations/kw-05/checklist-kw05.md](evaluations/kw-05/checklist-kw05.md)
 - Diagnósticos, dicionário e baselines estatísticos (KW-05): [knowledge/kw-05/data-dictionary.md](knowledge/kw-05/data-dictionary.md), [knowledge/kw-05/quality-and-demography-diagnostic.md](knowledge/kw-05/quality-and-demography-diagnostic.md), [knowledge/kw-05/statistical-baselines-report.md](knowledge/kw-05/statistical-baselines-report.md), [knowledge/kw-05/limitations-and-risks-matrix.md](knowledge/kw-05/limitations-and-risks-matrix.md)
 - Documentação consolidada do IARA Data Hub (KW-06): [docs/kw-06/iara-technical-dossier.md](docs/kw-06/iara-technical-dossier.md), [docs/kw-06/architecture-and-pipeline-guide.md](docs/kw-06/architecture-and-pipeline-guide.md), [docs/kw-06/data-and-provenance-guide.md](docs/kw-06/data-and-provenance-guide.md), [docs/kw-06/results-and-limitations-report.md](docs/kw-06/results-and-limitations-report.md), [docs/kw-06/reproducibility-and-evals-guide.md](docs/kw-06/reproducibility-and-evals-guide.md), [evaluations/kw-06/checklist-kw06.md](evaluations/kw-06/checklist-kw06.md)
+- Pacote operacional, configuração declarativa e checklist (KW-07): [projects/kw-07/README.md](projects/kw-07/README.md), [projects/kw-07/config/pipeline.toml](projects/kw-07/config/pipeline.toml), [evaluations/kw-07/checklist-kw07.md](evaluations/kw-07/checklist-kw07.md)
 
 ## Checklist geral do laboratório
 
@@ -78,4 +80,5 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - [x] **KW-03 — Pesquisa científica/tecnológica e análise crítica** *(Concluída; commit `5265445da87237ac5e89decd46b87ad167796bca`, Red-Team Rodada 2 `17/18`)*
 - [x] **KW-04 — Diagnóstico empírico dos dados do IARA Data Hub** *(Concluída; commit `a81131db71dbc744b85cc6adb102d249a16defb2`, Política Híbrida Opção C, suíte `12/12` e Red-Team Rodada 3 `17/18` — ver [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md))*
 - [x] **KW-05 — Pipeline reproduzível, baselines estatísticos e avaliação de rigor (Evals)** *(Concluída; commit `dfb123e180a9bd3818ecb23d67694a40c8554c0d`, Evals `10/10`, regressão KW-04 `12/12` e clone limpo `11 passed / 1 skipped` — ver [evaluations/kw-05/checklist-kw05.md](evaluations/kw-05/checklist-kw05.md))*
-- [ ] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Documentação consolidada produzida e verificada; aguardando inspeção e autorização de commit — ver [evaluations/kw-06/checklist-kw06.md](evaluations/kw-06/checklist-kw06.md))*
+- [x] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Concluída; commit `65b6d79a40e1b8e769e9a63bc5eab9b4ccf88984` — ver [evaluations/kw-06/checklist-kw06.md](evaluations/kw-06/checklist-kw06.md))*
+- [ ] **KW-07 — Implementação e operacionalização do IARA Data Hub** *(Orquestrador CLI, configuração declarativa, painel HTML offline e testes implementados e validados; aguardando inspeção e autorização de commit — ver [evaluations/kw-07/checklist-kw07.md](evaluations/kw-07/checklist-kw07.md))*

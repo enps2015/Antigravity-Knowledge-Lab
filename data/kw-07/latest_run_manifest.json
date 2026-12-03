@@ -1,0 +1,65 @@
+{
+  "pipeline": "iara-data-hub",
+  "version": "0.7.0",
+  "started_at": "2026-12-03T08:44:49-03:00",
+  "finished_at": "2026-12-03T08:45:04-03:00",
+  "dry_run": false,
+  "offline": true,
+  "simulate_clean_clone": false,
+  "preserve_historical": true,
+  "overall_status": "PASSED",
+  "stages": [
+    {
+      "stage": "preflight",
+      "status": "PASSED",
+      "summary": "inmet=hydrated_complete (18/18); kw04_tracked=24; kw05_tracked=9",
+      "duration_seconds": 0.042
+    },
+    {
+      "stage": "diagnostics_kw04",
+      "status": "PASSED",
+      "summary": "run_diagnostics executado (bytes_identicos=True, arquivos=4)",
+      "duration_seconds": 0.435
+    },
+    {
+      "stage": "gold_panel_kw05",
+      "status": "PASSED",
+      "summary": "Gold reconstruido (deterministico=True, linhas={'iara_gold_panel_rmb_8x9.csv': 72, 'iara_gold_panel_rmb_7x9_pre2023.csv': 63, 'belem_monthly_modeling_series.csv': 66})",
+      "duration_seconds": 0.418
+    },
+    {
+      "stage": "baselines_kw05",
+      "status": "PASSED",
+      "summary": "Baselines executados (metricas_identicas=True, restaurado=True)",
+      "duration_seconds": 7.641
+    },
+    {
+      "stage": "evals",
+      "status": "PASSED",
+      "summary": "KW-04: 12 passed, 0 failed, 0 skipped; KW-05: 10 passed, 0 failed",
+      "duration_seconds": 6.725
+    },
+    {
+      "stage": "publish_artifacts",
+      "status": "PASSED",
+      "duration_seconds": 0.004,
+      "summary": "Manifesto e painel HTML gerados em data/kw-07"
+    }
+  ],
+  "gold_verification": {
+    "ok": true,
+    "row_counts": {
+      "iara_gold_panel_rmb_8x9.csv": 72,
+      "iara_gold_panel_rmb_7x9_pre2023.csv": 63,
+      "belem_monthly_modeling_series.csv": 66
+    },
+    "hashes_observed": {
+      "iara_gold_panel_rmb_8x9.csv": "f985241e82680a1874ff7d73ff01838dc3a74858b2734b3272387b36e1f60a81",
+      "iara_gold_panel_rmb_7x9_pre2023.csv": "4fda6db7012fee2615076e85098c37215a9f32e2deae9aca64f0ecf9506fd3ce",
+      "belem_monthly_modeling_series.csv": "646c65d03ccf896a91c2836876e4f3fe23e52222d464dbb1b568808c370e254c"
+    },
+    "legacy_iara_absent": true,
+    "baseline_guardrails_ok": true,
+    "errors": []
+  }
+}

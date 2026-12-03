@@ -1,0 +1,69 @@
+{
+  "mission": "KW-08",
+  "block": "B6",
+  "checked_at": "2026-12-03T12:34:38+00:00",
+  "usable_data_obtained": false,
+  "conclusion": "Endpoints publicos ANA/SNIRH testados retornaram HTTP 401/403/404/500 ou apenas WSDL sem dados automatizaveis sem autenticacao; integracao hidrologica registrada como bloqueada/indisponivel nesta rodada sem fabricacao.",
+  "probes": [
+    {
+      "endpoint_id": "ANA-TELEMETRIA-WSDL",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx?WSDL",
+      "checked_at": "2026-12-03T12:34:24+00:00",
+      "curl_exit_code": 0,
+      "http_status": 200,
+      "content_type": "text/xml; charset=utf-8",
+      "body_bytes": 65116,
+      "usable_data": false,
+      "stderr": "",
+      "body_excerpt": "<?xml version=\"1.0\" encoding=\"utf-8\"?> <wsdl:definitions xmlns:tm=\"http://microsoft.com/wsdl/mime/textMatching/\" xmlns:soapenc=\"http://schemas.xmlsoap.org/soap/encoding/\" xmlns:mime=\"http://schemas.xmlsoap.org/wsdl/mime/\" xmlns:tns=\"http://MRCS/\" xmlns:soap=\"http://schemas.xmlsoap.org/wsdl/soap/\" xmlns:s=\"http://www.w3.org/2001/XMLSchema\" xmlns:soap12=\"http://schemas.xmlsoap.org/wsdl/soap12/\" xml"
+    },
+    {
+      "endpoint_id": "ANA-TELEMETRIA-INVENTARIO-PA",
+      "url": "https://telemetriaws1.ana.gov.br/ServiceANA.asmx/HidroInventario?codEstDE=&codEstATE=&tpEst=&nmEst=&nmRio=&codSubBacia=&codBacia=&tpMan=&codUF=15&nmUF=&codMun=&nmMun=&topoMapa=&dtInicio=&dtFim=",
+      "checked_at": "2026-12-03T12:34:25+00:00",
+      "curl_exit_code": 0,
+      "http_status": 500,
+      "content_type": "text/plain; charset=utf-8",
+      "body_bytes": 403,
+      "usable_data": false,
+      "stderr": "",
+      "body_excerpt": "System.InvalidOperationException: Missing parameter: nmMunicipio. at System.Web.Services.Protocols.ValueCollectionParameterReader.Read(NameValueCollection collection) at System.Web.Services.Protocols.UrlParameterReader.Read(HttpRequest request) at System.Web.Services.Protocols.HttpServerProtocol.ReadParameters() at System.Web.Services.Protocols.WebServiceHandler.CoreProcessRequest("
+    },
+    {
+      "endpoint_id": "SNIRH-HIDROWEB-REST-CONV",
+      "url": "https://www.snirh.gov.br/hidroweb/rest/api/documento/convencionais",
+      "checked_at": "2026-12-03T12:34:30+00:00",
+      "curl_exit_code": 0,
+      "http_status": 401,
+      "content_type": "application/json;charset=UTF-8",
+      "body_bytes": 216,
+      "usable_data": false,
+      "stderr": "",
+      "body_excerpt": "{\"timestamp\":\"2026-12-03T12:34:31.443+0000\",\"status\":401,\"error\":\"Unauthorized\",\"message\":\"Token de Autenticação da API Inexistente ou mal Formatado, Verifique!\",\"path\":\"/hidroweb/rest/api/documento/convencionais\"}"
+    },
+    {
+      "endpoint_id": "ANA-HIDROWEBSERVICE-V1",
+      "url": "https://www.ana.gov.br/hidrowebservice/EstacoesTelemetricas/HidroInventarioEstacoes/v1",
+      "checked_at": "2026-12-03T12:34:31+00:00",
+      "curl_exit_code": 0,
+      "http_status": 401,
+      "content_type": "application/json",
+      "body_bytes": 155,
+      "usable_data": false,
+      "stderr": "",
+      "body_excerpt": "{\"timestamp\":\"2026-12-03T12:34:37.391+00:00\",\"status\":401,\"error\":\"Unauthorized\",\"path\":\"/hidrowebservice/EstacoesTelemetricas/HidroInventarioEstacoes/v1\"}"
+    },
+    {
+      "endpoint_id": "ANA-DADOS-ABERTOS-CKAN",
+      "url": "https://dadosabertos.ana.gov.br/api/3/action/package_search?q=hidroweb",
+      "checked_at": "2026-12-03T12:34:37+00:00",
+      "curl_exit_code": 0,
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "body_bytes": 166,
+      "usable_data": false,
+      "stderr": "",
+      "body_excerpt": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <title>Error</title> </head> <body> <pre>Cannot GET /api/3/action/package_search</pre> </body> </html>"
+    }
+  ]
+}

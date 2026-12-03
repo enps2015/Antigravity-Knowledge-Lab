@@ -1,0 +1,351 @@
+{
+  "mission": "KW-08",
+  "sistema_fonte": "SINISA",
+  "ano_referencia": 2024,
+  "publicacao": "SINISA 2025",
+  "origin_zip_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/SINISA_Resultados_Ref2024.zip",
+  "upstream_entries": {
+    "SINISA_Resultados_Ref2024/├ügua - Base Municipal/SINISA_AGUA_Indicadores_Base Municipal_2024_Retifica├º├úo.xlsx": {
+      "bytes": 2323199,
+      "sha256": "262f74f515b6225b7c9c122576159ab45576ae15628ae67612d7cee6c333623d"
+    },
+    "SINISA_Resultados_Ref2024/├ügua - Base Municipal/SINISA_AGUA_Informa├º├╡es_Gest├úo Administrativa e Financeira_Base Municipal_2024.xlsx": {
+      "bytes": 3306948,
+      "sha256": "1a9fe9b6390988c6cefbaa63fb1f56e8d1a0d2af17b9358540ae67d449ed0d71"
+    },
+    "SINISA_Resultados_Ref2024/├ügua - Base Municipal/SINISA_AGUA_Informa├º├╡es_Gest├úo T├⌐cnica de ├ügua_Base Municipal_2024_Retifica├º├úo.xlsx": {
+      "bytes": 2649698,
+      "sha256": "7d82bb1c3875a89bcbdc91d31fb2e2c5f7e8bdc8559cbbf391d9c35252a926d0"
+    }
+  },
+  "indicadores_rmb": {
+    "sheets_headers": {
+      "Indicadores de Gestão": {
+        "IAG0001": "Percentual",
+        "IAG0002": "Percentual",
+        "IAG0003": "Percentual",
+        "IAG2001": "Percentual",
+        "IAG2013": "Percentual",
+        "IAG2014": "m³/km/dia",
+        "IAG3001": "economias/paralisação"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 42.87,
+          "IAG0002": 42.98,
+          "IAG0003": 0,
+          "IAG2001": 23.22,
+          "IAG2013": 68.48,
+          "IAG2014": 109.86,
+          "IAG3001": "Não calculado (divisão por zero)"
+        }
+      },
+      "1501402": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 88.18,
+          "IAG0002": 88.64,
+          "IAG0003": 0,
+          "IAG2001": 19.53,
+          "IAG2013": 58.96,
+          "IAG2014": 111.74,
+          "IAG3001": "Não calculado (divisão por zero)"
+        }
+      },
+      "1501501": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0003": "Local",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB",
+          "IAG0001": 89.91,
+          "IAG0002": 90.46,
+          "IAG0003": 79.6,
+          "IAG2001": 0,
+          "IAG2013": 28.23,
+          "IAG2014": 20.94,
+          "IAG3001": 47.4
+        }
+      },
+      "1506500": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0003": "Local",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE",
+          "IAG0001": 60.01,
+          "IAG0002": 55.62,
+          "IAG0003": 77.98,
+          "IAG2001": 62.7,
+          "IAG2013": 16.14,
+          "IAG2014": 1.59,
+          "IAG3001": 248.25
+        }
+      },
+      "1502400": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 25.53,
+          "IAG0002": 27.59,
+          "IAG0003": 0,
+          "IAG2001": 9.28,
+          "IAG2013": 72.54,
+          "IAG2014": 45.92,
+          "IAG3001": "Não calculado (divisão por zero)"
+        }
+      },
+      "1506351": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0003": "Local",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP",
+          "IAG0001": 72.92,
+          "IAG0002": 73.86,
+          "IAG0003": 71.15,
+          "IAG2001": 0,
+          "IAG2013": 59,
+          "IAG2014": 45.49,
+          "IAG3001": "Não calculado (divisão por zero)"
+        }
+      },
+      "1500800": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IAG0001": 39.39,
+          "IAG0002": 39.52,
+          "IAG0003": 0,
+          "IAG2001": 2.36,
+          "IAG2013": 26.4,
+          "IAG2014": 32.59,
+          "IAG3001": "Não calculado (divisão por zero)"
+        }
+      },
+      "1501303": {
+        "Indicadores de Gestão": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "IAG0001": 72.02,
+          "IAG0002": 87.29,
+          "IAG0003": 0,
+          "IAG2001": 29.04,
+          "IAG2013": 40.38,
+          "IAG2014": 25.72,
+          "IAG3001": 466.03
+        }
+      }
+    }
+  },
+  "gestao_tecnica_rmb": {
+    "sheets_headers": {
+      "Gestão Adm e Financeira": {
+        "DFE0001": "Habitantes",
+        "DFE0002": "Habitantes",
+        "DFE0003": "Habitantes"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 118998,
+          "DFE0002": 118677,
+          "DFE0003": 321,
+          "CAD2001": "Com delegação atendendo apenas Sede - DS",
+          "CAD2002": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": "Contrato de Programa",
+          "CAD2004A": null,
+          "CAD2005": "28/02/2012",
+          "CAD2006": "28/02/2042"
+        }
+      },
+      "1501402": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 1398531,
+          "DFE0002": 1391259,
+          "DFE0003": 7272,
+          "CAD2001": "Com delegação atendendo Sede e Localidades - DSL",
+          "CAD2002": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": "Contrato de Programa",
+          "CAD2004A": null,
+          "CAD2005": "28/12/2012",
+          "CAD2006": "28/12/2042"
+        }
+      },
+      "1501501": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1501501,
+          "Município": "Benevides",
+          "CAD0002": "Autarquia",
+          "CAD0003": "Local",
+          "CAD0005": "Prefeitura Municipal de Benevides",
+          "CAD0006": "PMB",
+          "DFE0001": 68191,
+          "DFE0002": 64686,
+          "DFE0003": 3505,
+          "CAD2001": "Sede e localidades",
+          "CAD2002": "Prestação direta por entidade da administração pública indireta",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": null,
+          "CAD2004A": null,
+          "CAD2005": "01/01/1977",
+          "CAD2006": null
+        }
+      },
+      "1506500": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1506500,
+          "Município": "Santa Izabel do Pará",
+          "CAD0002": "Autarquia",
+          "CAD0003": "Local",
+          "CAD0005": "Serviço Autônomo de Água e Esgotos",
+          "CAD0006": "SAAE",
+          "DFE0001": 78317,
+          "DFE0002": 62928,
+          "DFE0003": 15389,
+          "CAD2001": "Sede e localidades",
+          "CAD2002": "Prestação direta por entidade da administração pública indireta",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": null,
+          "CAD2004A": null,
+          "CAD2005": "24/07/2025",
+          "CAD2006": null
+        }
+      },
+      "1502400": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 207603,
+          "DFE0002": 192074,
+          "DFE0003": 15529,
+          "CAD2001": "Com delegação atendendo Sede e Localidades - DSL",
+          "CAD2002": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": "Contrato de Programa",
+          "CAD2004A": null,
+          "CAD2005": "28/02/2012",
+          "CAD2006": "28/02/2042"
+        }
+      },
+      "1506351": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1506351,
+          "Município": "Santa Bárbara do Pará",
+          "CAD0002": "Município",
+          "CAD0003": "Local",
+          "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+          "CAD0006": "PMSBP",
+          "DFE0001": 22288,
+          "DFE0002": 14547,
+          "DFE0003": 7741,
+          "CAD2001": "Sede e localidades",
+          "CAD2002": "Prestação direta por órgão da administração pública direta",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": null,
+          "CAD2004A": null,
+          "CAD2005": null,
+          "CAD2006": null
+        }
+      },
+      "1500800": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 507838,
+          "DFE0002": 506264,
+          "DFE0003": 1574,
+          "CAD2001": "Com delegação atendendo apenas Sede - DS",
+          "CAD2002": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": "Contrato de Programa",
+          "CAD2004A": null,
+          "CAD2005": "28/12/2012",
+          "CAD2006": "28/12/2042"
+        }
+      },
+      "1501303": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "DFE0001": 137331,
+          "DFE0002": 113298,
+          "DFE0003": 24033,
+          "CAD2001": "Com delegação atendendo apenas Sede - DS",
+          "CAD2002": "Prestação indireta delegada mediante concessão para empresa privada ou estatal",
+          "CAD2002A": null,
+          "CAD2003": "Integral",
+          "CAD2004": "Contrato de Concessão",
+          "CAD2004A": null,
+          "CAD2005": "05/02/2014",
+          "CAD2006": "04/02/2044"
+        }
+      }
+    }
+  }
+}

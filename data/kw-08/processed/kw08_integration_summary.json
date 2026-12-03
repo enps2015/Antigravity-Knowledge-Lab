@@ -1,0 +1,388 @@
+{
+  "mission": "KW-08",
+  "generated_at": "2026-12-03T12:35:49+00:00",
+  "panel_v2_shape": {
+    "rows": 80,
+    "columns": 76,
+    "municipalities": 8,
+    "years": "2017-2026"
+  },
+  "epistemic_guarantees": {
+    "ibge_2023_null_preserved": true,
+    "year_2026_flagged_incomplete": true,
+    "snis_sinisa_separated": true,
+    "sih_res_vs_mov_separated": true
+  },
+  "ibge_revisions_2024_2026_deltas_count": 0,
+  "sinisa_2024_rmb": [
+    {
+      "municipio": "Belém",
+      "iag0001": 88.18,
+      "iag2013": 58.96,
+      "ies0001": 25.27,
+      "gm_abas": 2,
+      "status": "COMPLETO_AGUA_ESG_GM"
+    },
+    {
+      "municipio": "Ananindeua",
+      "iag0001": 39.39,
+      "iag2013": 26.4,
+      "ies0001": 37.27,
+      "gm_abas": 2,
+      "status": "COMPLETO_AGUA_ESG_GM"
+    },
+    {
+      "municipio": "Marituba",
+      "iag0001": 42.87,
+      "iag2013": 68.48,
+      "ies0001": 12.98,
+      "gm_abas": 2,
+      "status": "COMPLETO_AGUA_ESG_GM"
+    },
+    {
+      "municipio": "Benevides",
+      "iag0001": 89.91,
+      "iag2013": 28.23,
+      "ies0001": null,
+      "gm_abas": 2,
+      "status": "ESGOTO_AUSENTE"
+    },
+    {
+      "municipio": "Santa Bárbara do Pará",
+      "iag0001": 72.92,
+      "iag2013": 59.0,
+      "ies0001": null,
+      "gm_abas": 2,
+      "status": "ESGOTO_AUSENTE"
+    },
+    {
+      "municipio": "Santa Izabel do Pará",
+      "iag0001": 60.01,
+      "iag2013": 16.14,
+      "ies0001": null,
+      "gm_abas": 2,
+      "status": "ESGOTO_AUSENTE"
+    },
+    {
+      "municipio": "Castanhal",
+      "iag0001": 25.53,
+      "iag2013": 72.54,
+      "ies0001": 0.72,
+      "gm_abas": 2,
+      "status": "COMPLETO_AGUA_ESG_GM"
+    },
+    {
+      "municipio": "Barcarena",
+      "iag0001": 72.02,
+      "iag2013": 40.38,
+      "ies0001": 27.13,
+      "gm_abas": 2,
+      "status": "COMPLETO_AGUA_ESG_GM"
+    }
+  ],
+  "sih_rd_2025_reconciliation_rmb": [
+    {
+      "municipio": "Belém",
+      "kw05_tabnet_atend_2025": 660,
+      "sih_rd_cmpt_2025": 818,
+      "diff_cmpt_vs_tabnet": 158,
+      "sih_rd_dt_inter_2025_em_2501_2609": 656,
+      "sih_rd_mov_cmpt_2025": 905
+    },
+    {
+      "municipio": "Ananindeua",
+      "kw05_tabnet_atend_2025": 136,
+      "sih_rd_cmpt_2025": 141,
+      "diff_cmpt_vs_tabnet": 5,
+      "sih_rd_dt_inter_2025_em_2501_2609": 136,
+      "sih_rd_mov_cmpt_2025": 114
+    },
+    {
+      "municipio": "Marituba",
+      "kw05_tabnet_atend_2025": 20,
+      "sih_rd_cmpt_2025": 20,
+      "diff_cmpt_vs_tabnet": 0,
+      "sih_rd_dt_inter_2025_em_2501_2609": 20,
+      "sih_rd_mov_cmpt_2025": 22
+    },
+    {
+      "municipio": "Benevides",
+      "kw05_tabnet_atend_2025": 9,
+      "sih_rd_cmpt_2025": 9,
+      "diff_cmpt_vs_tabnet": 0,
+      "sih_rd_dt_inter_2025_em_2501_2609": 9,
+      "sih_rd_mov_cmpt_2025": 0
+    },
+    {
+      "municipio": "Santa Bárbara do Pará",
+      "kw05_tabnet_atend_2025": 2,
+      "sih_rd_cmpt_2025": 2,
+      "diff_cmpt_vs_tabnet": 0,
+      "sih_rd_dt_inter_2025_em_2501_2609": 2,
+      "sih_rd_mov_cmpt_2025": 0
+    },
+    {
+      "municipio": "Santa Izabel do Pará",
+      "kw05_tabnet_atend_2025": 78,
+      "sih_rd_cmpt_2025": 78,
+      "diff_cmpt_vs_tabnet": 0,
+      "sih_rd_dt_inter_2025_em_2501_2609": 78,
+      "sih_rd_mov_cmpt_2025": 72
+    },
+    {
+      "municipio": "Castanhal",
+      "kw05_tabnet_atend_2025": 152,
+      "sih_rd_cmpt_2025": 161,
+      "diff_cmpt_vs_tabnet": 9,
+      "sih_rd_dt_inter_2025_em_2501_2609": 152,
+      "sih_rd_mov_cmpt_2025": 180
+    },
+    {
+      "municipio": "Barcarena",
+      "kw05_tabnet_atend_2025": 87,
+      "sih_rd_cmpt_2025": 89,
+      "diff_cmpt_vs_tabnet": 2,
+      "sih_rd_dt_inter_2025_em_2501_2609": 87,
+      "sih_rd_mov_cmpt_2025": 85
+    }
+  ],
+  "sih_rd_belem_cmpt_by_dt_inter_year": {
+    "CMPT_2025_DTINTER_2024": 188,
+    "CMPT_2025_DTINTER_2025": 630,
+    "CMPT_2026_DTINTER_2025": 26,
+    "CMPT_2026_DTINTER_2026": 536
+  },
+  "sih_rd_belem_monthly_vs_kw05_tabnet": [
+    {
+      "ano_mes": "2025-01",
+      "sih_rd_res": 124,
+      "kw05_tabnet": 106,
+      "diff": 18
+    },
+    {
+      "ano_mes": "2025-02",
+      "sih_rd_res": 123,
+      "kw05_tabnet": 97,
+      "diff": 26
+    },
+    {
+      "ano_mes": "2025-03",
+      "sih_rd_res": 74,
+      "kw05_tabnet": 58,
+      "diff": 16
+    },
+    {
+      "ano_mes": "2025-04",
+      "sih_rd_res": 84,
+      "kw05_tabnet": 43,
+      "diff": 41
+    },
+    {
+      "ano_mes": "2025-05",
+      "sih_rd_res": 63,
+      "kw05_tabnet": 58,
+      "diff": 5
+    },
+    {
+      "ano_mes": "2025-06",
+      "sih_rd_res": 38,
+      "kw05_tabnet": 28,
+      "diff": 10
+    },
+    {
+      "ano_mes": "2025-07",
+      "sih_rd_res": 32,
+      "kw05_tabnet": 43,
+      "diff": -11
+    },
+    {
+      "ano_mes": "2025-08",
+      "sih_rd_res": 60,
+      "kw05_tabnet": 58,
+      "diff": 2
+    },
+    {
+      "ano_mes": "2025-09",
+      "sih_rd_res": 37,
+      "kw05_tabnet": 45,
+      "diff": -8
+    },
+    {
+      "ano_mes": "2025-10",
+      "sih_rd_res": 54,
+      "kw05_tabnet": 36,
+      "diff": 18
+    },
+    {
+      "ano_mes": "2025-11",
+      "sih_rd_res": 62,
+      "kw05_tabnet": 42,
+      "diff": 20
+    },
+    {
+      "ano_mes": "2025-12",
+      "sih_rd_res": 67,
+      "kw05_tabnet": 46,
+      "diff": 21
+    },
+    {
+      "ano_mes": "2026-01",
+      "sih_rd_res": 59,
+      "kw05_tabnet": 65,
+      "diff": -6
+    },
+    {
+      "ano_mes": "2026-02",
+      "sih_rd_res": 66,
+      "kw05_tabnet": 58,
+      "diff": 8
+    },
+    {
+      "ano_mes": "2026-03",
+      "sih_rd_res": 45,
+      "kw05_tabnet": 39,
+      "diff": 6
+    },
+    {
+      "ano_mes": "2026-04",
+      "sih_rd_res": 31,
+      "kw05_tabnet": 34,
+      "diff": -3
+    },
+    {
+      "ano_mes": "2026-05",
+      "sih_rd_res": 33,
+      "kw05_tabnet": 44,
+      "diff": -11
+    },
+    {
+      "ano_mes": "2026-06",
+      "sih_rd_res": 32,
+      "kw05_tabnet": 56,
+      "diff": -24
+    }
+  ],
+  "inmet_key_stations": [
+    {
+      "ano": 2025,
+      "codigo_estacao": "A201",
+      "estacao": "BELEM",
+      "distancia_belem_km": 8.77,
+      "municipio_rmb_mais_proximo": "Belém",
+      "distancia_rmb_min_km": 8.77,
+      "periodo": "2025/01/01..2025/12/31",
+      "precip_completude_pct": 91.27,
+      "precip_total_mm": 3090.2,
+      "temp_media_c_limpa": 27.12
+    },
+    {
+      "ano": 2025,
+      "codigo_estacao": "A202",
+      "estacao": "CASTANHAL",
+      "distancia_belem_km": 64.2,
+      "municipio_rmb_mais_proximo": "Castanhal",
+      "distancia_rmb_min_km": 2.94,
+      "periodo": "2025/01/01..2025/12/31",
+      "precip_completude_pct": 99.92,
+      "precip_total_mm": 2777.6,
+      "temp_media_c_limpa": 26.73
+    },
+    {
+      "ano": 2025,
+      "codigo_estacao": "A227",
+      "estacao": "SOURE",
+      "distancia_belem_km": 80.96,
+      "municipio_rmb_mais_proximo": "Santa Bárbara do Pará",
+      "distancia_rmb_min_km": 60.46,
+      "periodo": "2025/01/01..2025/12/31",
+      "precip_completude_pct": 39.16,
+      "precip_total_mm": 1059.8,
+      "temp_media_c_limpa": 25.82
+    },
+    {
+      "ano": 2025,
+      "codigo_estacao": "A213",
+      "estacao": "TOME ACU",
+      "distancia_belem_km": 127.4,
+      "municipio_rmb_mais_proximo": "Barcarena",
+      "distancia_rmb_min_km": 124.38,
+      "periodo": "2025/01/01..2025/12/31",
+      "precip_completude_pct": 99.25,
+      "precip_total_mm": 2187.4,
+      "temp_media_c_limpa": 26.67
+    },
+    {
+      "ano": 2025,
+      "codigo_estacao": "A236",
+      "estacao": "CAMETA",
+      "distancia_belem_km": 140.83,
+      "municipio_rmb_mais_proximo": "Barcarena",
+      "distancia_rmb_min_km": 126.86,
+      "periodo": "2025/01/01..2025/12/31",
+      "precip_completude_pct": 0.0,
+      "precip_total_mm": 0.0,
+      "temp_media_c_limpa": null
+    },
+    {
+      "ano": 2026,
+      "codigo_estacao": "A201",
+      "estacao": "BELEM",
+      "distancia_belem_km": 8.77,
+      "municipio_rmb_mais_proximo": "Belém",
+      "distancia_rmb_min_km": 8.77,
+      "periodo": "2026/01/01..2026/10/31",
+      "precip_completude_pct": 99.52,
+      "precip_total_mm": 3263.2,
+      "temp_media_c_limpa": 27.26
+    },
+    {
+      "ano": 2026,
+      "codigo_estacao": "A202",
+      "estacao": "CASTANHAL",
+      "distancia_belem_km": 64.2,
+      "municipio_rmb_mais_proximo": "Castanhal",
+      "distancia_rmb_min_km": 2.94,
+      "periodo": "2026/01/01..2026/10/31",
+      "precip_completude_pct": 99.99,
+      "precip_total_mm": 2128.2,
+      "temp_media_c_limpa": 26.88
+    },
+    {
+      "ano": 2026,
+      "codigo_estacao": "A227",
+      "estacao": "SOURE",
+      "distancia_belem_km": 80.96,
+      "municipio_rmb_mais_proximo": "Santa Bárbara do Pará",
+      "distancia_rmb_min_km": 60.46,
+      "periodo": "2026/01/01..2026/10/31",
+      "precip_completude_pct": 0.0,
+      "precip_total_mm": 0.0,
+      "temp_media_c_limpa": null
+    },
+    {
+      "ano": 2026,
+      "codigo_estacao": "A213",
+      "estacao": "TOME ACU",
+      "distancia_belem_km": 127.4,
+      "municipio_rmb_mais_proximo": "Barcarena",
+      "distancia_rmb_min_km": 124.38,
+      "periodo": "2026/01/01..2026/10/31",
+      "precip_completude_pct": 99.95,
+      "precip_total_mm": 2363.0,
+      "temp_media_c_limpa": 26.9
+    },
+    {
+      "ano": 2026,
+      "codigo_estacao": "A236",
+      "estacao": "CAMETA",
+      "distancia_belem_km": 140.83,
+      "municipio_rmb_mais_proximo": "Barcarena",
+      "distancia_rmb_min_km": 126.86,
+      "periodo": "2026/01/01..2026/10/31",
+      "precip_completude_pct": 0.0,
+      "precip_total_mm": 0.0,
+      "temp_media_c_limpa": null
+    }
+  ],
+  "ana_usable_data_obtained": false
+}

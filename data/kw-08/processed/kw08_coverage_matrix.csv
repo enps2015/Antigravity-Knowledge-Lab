@@ -1,0 +1,10 @@
+variavel,descricao,y_2017,y_2018,y_2019,y_2020,y_2021,y_2022,y_2023,y_2024,y_2025,y_2026
+pop_ibge,Demografia IBGE Estimativas/Censo,8/8,8/8,8/8,8/8,8/8,8/8,0/8,8/8,8/8,8/8
+snis_in055,SNIS Agua (2017-2022),4/8,4/8,4/8,4/8,4/8,4/8,0/8,0/8,0/8,0/8
+sinisa_iag0001,SINISA Agua (2023-2024),0/8,0/8,0/8,0/8,0/8,0/8,8/8,8/8,0/8,0/8
+sinisa_iag2013,SINISA Perdas Distribuicao (2023-2024),0/8,0/8,0/8,0/8,0/8,0/8,7/8,8/8,0/8,0/8
+sinisa_ies0001,SINISA Esgoto Atendimento (2023-2024),0/8,0/8,0/8,0/8,0/8,0/8,5/8,5/8,0/8,0/8
+sih_res_atend_total,DATASUS TabNet AIH Res (2017-2025),8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8,0/8
+sih_rd_res_cmpt_a00_a09,DATASUS SIH-RD Microdados DBC Res (2025-2026p),0/8,0/8,0/8,0/8,0/8,0/8,0/8,0/8,8/8,8/8
+ans_cobertura_medica_pct,ANS Cobertura Suplementar (2017-2025),8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8,8/8,0/8
+inmet_precip_completude_pct,INMET Precipitacao A201/A202 (2017-2026p),2/8,2/8,2/8,2/8,2/8,2/8,2/8,2/8,2/8,2/8

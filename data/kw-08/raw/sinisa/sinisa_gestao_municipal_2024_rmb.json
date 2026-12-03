@@ -1,0 +1,281 @@
+{
+  "mission": "KW-08",
+  "sistema_fonte": "SINISA",
+  "ano_referencia": 2024,
+  "sheets_headers": {
+    "Detalhamento Prestadores Serv": {
+      "Cod_IBGE": "Dados do Município",
+      "Tipo de serviço prestado": "Prestação de Serviços"
+    },
+    "Detalhamento Reguladores": {
+      "Cod_IBGE": "Dados do Município",
+      "Tipo de serviço regulado no município": "Regulação dos Serviços"
+    }
+  },
+  "by_municipio_7": {
+    "1504422": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1504422,
+        "Município": "Marituba",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Marituba",
+        "CAD0001": "01.611.666/0001-49",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "01.611.666/0001-49",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Prefeitura Municipal de Marituba",
+        "Sigla do prestador de serviços no município": "PMM",
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1504422,
+        "Município": "Marituba",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Marituba",
+        "CAD0001": "01.611.666/0001-49",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Esgotamento Sanitário",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": null,
+        "Nome da entidade responsável pela regulação do no município": null,
+        "Sigla da entidade responsável pela regulação do serviço no município": null,
+        "Abrangência da entidade responsável pela regulação do serviço no município": null,
+        "Existe a regulação do serviço no município?": "Não"
+      }
+    },
+    "1501402": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1501402,
+        "Município": "Belém",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Belém",
+        "CAD0001": "05.055.009/0001-13",
+        "Capital": "Sim",
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "04.789.822/0001-54",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Secretaria Municipal de Saneamento - Sesan",
+        "Sigla do prestador de serviços no município": null,
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1501402,
+        "Município": "Belém",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Belém",
+        "CAD0001": "05.055.009/0001-13",
+        "Capital": "Sim",
+        "Tipo de serviço regulado no município": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": "04.945.341/0001-90",
+        "Nome da entidade responsável pela regulação do no município": "Agencia Reguladora Municipal de Belem",
+        "Sigla da entidade responsável pela regulação do serviço no município": "ARBEL",
+        "Abrangência da entidade responsável pela regulação do serviço no município": "Municipal",
+        "Existe a regulação do serviço no município?": "Sim"
+      }
+    },
+    "1501501": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1501501,
+        "Município": "Benevides",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Benevides",
+        "CAD0001": "05.058.466/0001-61",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "05.058.466/0001-61",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Secretaria Municipal de Obras, Viação e Infra-Estrutura (Semovi)",
+        "Sigla do prestador de serviços no município": null,
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1501501,
+        "Município": "Benevides",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Benevides",
+        "CAD0001": "05.058.466/0001-61",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Esgotamento Sanitário",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": null,
+        "Nome da entidade responsável pela regulação do no município": null,
+        "Sigla da entidade responsável pela regulação do serviço no município": null,
+        "Abrangência da entidade responsável pela regulação do serviço no município": null,
+        "Existe a regulação do serviço no município?": "Não"
+      }
+    },
+    "1506500": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1506500,
+        "Município": "Santa Izabel do Pará",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Santa Isabel do Pará",
+        "CAD0001": "05.171.699/0001-76",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "05.171.699/0001-76",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Prefeitura Municipal de Santa Isabel do Pará",
+        "Sigla do prestador de serviços no município": "PMSIP",
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1506500,
+        "Município": "Santa Izabel do Pará",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Santa Isabel do Pará",
+        "CAD0001": "05.171.699/0001-76",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": null,
+        "Nome da entidade responsável pela regulação do no município": null,
+        "Sigla da entidade responsável pela regulação do serviço no município": null,
+        "Abrangência da entidade responsável pela regulação do serviço no município": null,
+        "Existe a regulação do serviço no município?": "Não"
+      }
+    },
+    "1502400": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1502400,
+        "Município": "Castanhal",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Castanhal",
+        "CAD0001": "05.121.991/0001-84",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "05.121.991/0001-84",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Secretaria Municipal de Obras",
+        "Sigla do prestador de serviços no município": "SEMOB",
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1502400,
+        "Município": "Castanhal",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Castanhal",
+        "CAD0001": "05.121.991/0001-84",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Abastecimento de Água",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": "02.598.119/0001-33",
+        "Nome da entidade responsável pela regulação do no município": "Agência de Regulação e Controle de Serviços Públicos do Estado do Pará",
+        "Sigla da entidade responsável pela regulação do serviço no município": "ARCON",
+        "Abrangência da entidade responsável pela regulação do serviço no município": "Estadual (ou distrital)",
+        "Existe a regulação do serviço no município?": "Sim"
+      }
+    },
+    "1506351": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1506351,
+        "Município": "Santa Bárbara do Pará",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+        "CAD0001": "83.334.698/0001-09",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "83.334.698/0001-09",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Secretaria de Infraestrutura",
+        "Sigla do prestador de serviços no município": null,
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1506351,
+        "Município": "Santa Bárbara do Pará",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Santa Bárbara do Pará",
+        "CAD0001": "83.334.698/0001-09",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": null,
+        "Nome da entidade responsável pela regulação do no município": null,
+        "Sigla da entidade responsável pela regulação do serviço no município": null,
+        "Abrangência da entidade responsável pela regulação do serviço no município": null,
+        "Existe a regulação do serviço no município?": "Não"
+      }
+    },
+    "1500800": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1500800,
+        "Município": "Ananindeua",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Ananindeua",
+        "CAD0001": "05.058.441/0001-68",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "05.058.441/0001-68",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Secretaria Municipal de Saneamento e Infraestrutura",
+        "Sigla do prestador de serviços no município": null,
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas \n2-Detenção ou retenção de águas pluviais urbanas para amortecimento de vazões de cheias"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1500800,
+        "Município": "Ananindeua",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Ananindeua",
+        "CAD0001": "05.058.441/0001-68",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Abastecimento de Água",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": "02.598.119/0001-33",
+        "Nome da entidade responsável pela regulação do no município": "Agência de Regulação e Controle de Serviços Públicos do Estado do Pará",
+        "Sigla da entidade responsável pela regulação do serviço no município": "ARCON",
+        "Abrangência da entidade responsável pela regulação do serviço no município": "Estadual (ou distrital)",
+        "Existe a regulação do serviço no município?": "Sim"
+      }
+    },
+    "1501303": {
+      "Detalhamento Prestadores Serv": {
+        "Cod_IBGE": 1501303,
+        "Município": "Barcarena",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Barcarena",
+        "CAD0001": "05.058.458/0001-15",
+        "Capital": null,
+        "Tipo de serviço prestado": "Drenagem e Manejo das Águas Pluviais",
+        "Número do CNPJ do prestador de serviços no município": "05.058.458/0001-15",
+        "Natureza jurídica do prestador de serviços": "Município",
+        "Nome do prestador de serviços no município": "Secretaria Municipal de Infraestrutura e Desenvolvimento Urbano - Semdur",
+        "Sigla do prestador de serviços no município": null,
+        "Existe a prestação do serviço no município?": "Sim",
+        "Quais os serviços realizados pelo prestador de serviços": "1-Drenagem urbana e transporte de águas pluviais urbanas"
+      },
+      "Detalhamento Reguladores": {
+        "Cod_IBGE": 1501303,
+        "Município": "Barcarena",
+        "UF": "PA",
+        "Região": "Norte",
+        "CAD0005": "Prefeitura Municipal de Barcarena",
+        "CAD0001": "05.058.458/0001-15",
+        "Capital": null,
+        "Tipo de serviço regulado no município": "Abastecimento de Água",
+        "Número do CNPJ da entidade responsável pela regulação do serviço no município": "29.543.942/0001-06",
+        "Nome da entidade responsável pela regulação do no município": "Agência Reguladora de Serviços Públicos de Barcarena",
+        "Sigla da entidade responsável pela regulação do serviço no município": "ARSEP Barcarena",
+        "Abrangência da entidade responsável pela regulação do serviço no município": "Municipal",
+        "Existe a regulação do serviço no município?": "Sim"
+      }
+    }
+  }
+}

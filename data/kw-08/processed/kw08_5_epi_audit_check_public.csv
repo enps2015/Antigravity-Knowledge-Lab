@@ -1,0 +1,31 @@
+periodo_competencia,dimensao,categoria_ou_codigo,n_kw08_3,n_recomputado_dbc,pct_kw08_3,pct_recomputado_dbc,delta_n,delta_pct,status_auditoria,nota_epistemica_semantica,status_divulgacao,regra_sdc
+2025_CMPT_12M,faixa_etaria,1-4 anos,515,515,39.07,39.07,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,faixa_etaria,15-59 anos,238,238,18.06,18.06,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,faixa_etaria,5-14 anos,189,189,14.34,14.34,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,faixa_etaria,60+ anos,196,196,14.87,14.87,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,faixa_etaria,<1 ano,180,180,13.66,13.66,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,sexo,1,663,663,50.3,50.3,0,0.0,CONFERIDO_EXATO,"Codigos 1=Masculino, 3=Feminino; zero ignorados.",PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,sexo,3,655,655,49.7,49.7,0,0.0,CONFERIDO_EXATO,"Codigos 1=Masculino, 3=Feminino; zero ignorados.",PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,carater_atendimento,01,7,7,0.53,0.53,0,0.0,CONFERIDO_EXATO,"01=Eletivo, 02=Urgencia; predominio >99% urgencia.",PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,carater_atendimento,02,1311,1311,99.47,99.47,0,0.0,CONFERIDO_EXATO,"01=Eletivo, 02=Urgencia; predominio >99% urgencia.",PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,obito_hospitalar_morte,Nao,1295,1295,98.25,98.25,0,0.0,CONFERIDO_EXATO,SEMANTICA: proporcao de obitos registrados em AIHs (NAO letalidade epidemiologica da doenca).,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,obito_hospitalar_morte,Sim,23,23,1.75,1.75,0,0.0,CONFERIDO_EXATO,SEMANTICA: proporcao de obitos registrados em AIHs (NAO letalidade epidemiologica da doenca).,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,faixa_etaria,1-4 anos,311,311,33.44,33.44,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,faixa_etaria,15-59 anos,193,193,20.75,20.75,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,faixa_etaria,5-14 anos,134,134,14.41,14.41,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,faixa_etaria,60+ anos,154,154,16.56,16.56,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,faixa_etaria,<1 ano,138,138,14.84,14.84,0,0.0,CONFERIDO_EXATO,Denominador = total AIHs no periodo; zero idades ignoradas.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,sexo,1,446,446,47.96,47.96,0,0.0,CONFERIDO_EXATO,"Codigos 1=Masculino, 3=Feminino; zero ignorados.",PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,sexo,3,484,484,52.04,52.04,0,0.0,CONFERIDO_EXATO,"Codigos 1=Masculino, 3=Feminino; zero ignorados.",PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,carater_atendimento,01,,,,,0,0.0,CONFERIDO_EXATO,"01=Eletivo, 02=Urgencia; predominio >99% urgencia.",SUPRIMIDO_PRIMARIO (<5),Alinhado a kw08_5_sih_epi_characterization_public.csv (delta_n=0 preservado)
+2026_CMPT_9M_PARCIAL,carater_atendimento,02,,,,,0,0.0,CONFERIDO_EXATO,"01=Eletivo, 02=Urgencia; predominio >99% urgencia.",SUPRIMIDO_COMPLEMENTAR,Alinhado a kw08_5_sih_epi_characterization_public.csv (delta_n=0 preservado)
+2026_CMPT_9M_PARCIAL,obito_hospitalar_morte,Nao,915,915,98.39,98.39,0,0.0,CONFERIDO_EXATO,SEMANTICA: proporcao de obitos registrados em AIHs (NAO letalidade epidemiologica da doenca).,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,obito_hospitalar_morte,Sim,15,15,1.61,1.61,0,0.0,CONFERIDO_EXATO,SEMANTICA: proporcao de obitos registrados em AIHs (NAO letalidade epidemiologica da doenca).,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,subgrupo_cid10,A09,1063,1063,80.65,80.65,0,0.0,CONFERIDO_EXATO,A09 e inespecifica sem identificacao etiologica; subgrupos >=5 conferidos exatamente contra .dbc.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,subgrupo_cid10,A08,132,132,10.02,10.02,0,0.0,CONFERIDO_EXATO,A09 e inespecifica sem identificacao etiologica; subgrupos >=5 conferidos exatamente contra .dbc.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,subgrupo_cid10,A04,111,111,8.42,8.42,0,0.0,CONFERIDO_EXATO,A09 e inespecifica sem identificacao etiologica; subgrupos >=5 conferidos exatamente contra .dbc.,PUBLICADO_INTEGRAL,n >= 5
+2025_CMPT_12M,subgrupo_cid10,Outros_A00_A03_A05_A07,12,12,0.91,0.91,0,0.0,CONFERIDO_EXATO,"Subgrupo CID-10 agrupado (A00-A03, A05-A07) para controle de divulgacao k>=5; delta_n=0 contra .dbc.",REAGRUPADO_CID10_SDC,Reagrupamento CID-10 alinhado a kw08_5_sih_cid10_subgroups_public.csv
+2026_CMPT_9M_PARCIAL,subgrupo_cid10,A09,714,714,76.77,76.77,0,0.0,CONFERIDO_EXATO,A09 e inespecifica sem identificacao etiologica; subgrupos >=5 conferidos exatamente contra .dbc.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,subgrupo_cid10,A08,79,79,8.49,8.49,0,0.0,CONFERIDO_EXATO,A09 e inespecifica sem identificacao etiologica; subgrupos >=5 conferidos exatamente contra .dbc.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,subgrupo_cid10,A04,124,124,13.33,13.33,0,0.0,CONFERIDO_EXATO,A09 e inespecifica sem identificacao etiologica; subgrupos >=5 conferidos exatamente contra .dbc.,PUBLICADO_INTEGRAL,n >= 5
+2026_CMPT_9M_PARCIAL,subgrupo_cid10,Outros_A00_A03_A05_A07,13,13,1.4,1.4,0,0.0,CONFERIDO_EXATO,"Subgrupo CID-10 agrupado (A00-A03, A05-A07) para controle de divulgacao k>=5; delta_n=0 contra .dbc.",REAGRUPADO_CID10_SDC,Reagrupamento CID-10 alinhado a kw08_5_sih_cid10_subgroups_public.csv

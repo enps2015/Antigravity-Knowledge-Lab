@@ -1,0 +1,303 @@
+{
+  "mission": "KW-08.4",
+  "reference_date": "2026-12-03",
+  "source_file_local": "data/kw-08/processed/kw08_4_validation_summary.json",
+  "sdc_notes": "Marituba e Ananindeua reagrupados em excluded_by_mov_hospital_rmb para evitar exposicao de contagem <5.",
+  "bloco1_sih_bridge": {
+    "interim_total": 2425,
+    "res_rmb_total": 2248,
+    "res_rmb_2025": 1318,
+    "res_rmb_2026_parcial": 930,
+    "res_rmb_mov_rmb": 2204,
+    "res_rmb_mov_fora_rmb": 44,
+    "excluded_nonresidents_mov_rmb": 177,
+    "excluded_by_year": {
+      "2025": 84,
+      "2026": 93
+    },
+    "excluded_by_mov_hospital_rmb": {
+      "Belém": 118,
+      "Castanhal": 44,
+      "Barcarena": 6,
+      "Marituba + Ananindeua (reagrupado SDC)": 9
+    },
+    "excluded_top_origin_munic_res": [
+      [
+        "150740",
+        13
+      ],
+      [
+        "150010",
+        11
+      ],
+      [
+        "150796",
+        10
+      ],
+      [
+        "150020",
+        7
+      ],
+      [
+        "150280",
+        6
+      ],
+      [
+        "150340",
+        5
+      ],
+      [
+        "150490",
+        5
+      ],
+      [
+        "150460",
+        5
+      ]
+    ],
+    "diag_sec_only": 0
+  },
+  "bloco2_epi_audit": {
+    "total_checks": 36,
+    "all_exact_matches": true,
+    "missing_or_zero_fields": {
+      "2025_CMPT_12M": {
+        "dias_perm_zero": 46
+      },
+      "2026_CMPT_9M_PARCIAL": {
+        "dias_perm_zero": 59
+      }
+    }
+  },
+  "bloco3_nb2_stability": {
+    "total_models_evaluated": 72,
+    "irr_min": 0.9138,
+    "irr_max": 1.1349,
+    "min_p_valor_hac": 0.0005,
+    "count_p_lt_005_uncorrected": 2,
+    "top5_influential_months": [
+      {
+        "ano_mes": "2023-01",
+        "aih": 114,
+        "cooks_d": 0.9326,
+        "hat": 0.4523,
+        "resid_deviance": 1.955
+      },
+      {
+        "ano_mes": "2024-01",
+        "aih": 155,
+        "cooks_d": 0.1861,
+        "hat": 0.2211,
+        "resid_deviance": 1.802
+      },
+      {
+        "ano_mes": "2023-10",
+        "aih": 93,
+        "cooks_d": 0.1553,
+        "hat": 0.2268,
+        "resid_deviance": 1.637
+      },
+      {
+        "ano_mes": "2022-08",
+        "aih": 176,
+        "cooks_d": 0.1023,
+        "hat": 0.237,
+        "resid_deviance": 1.322
+      },
+      {
+        "ano_mes": "2024-10",
+        "aih": 104,
+        "cooks_d": 0.0801,
+        "hat": 0.154,
+        "resid_deviance": 1.571
+      }
+    ],
+    "note": "Em serie mensal curta (n=40..64), Ljung-Box >= 0.05 nao valida causalidade nem garante ausencia de vies de Nickell-Hurwicz na dinamica AR."
+  },
+  "bloco4_territorial_sensitivity": [
+    {
+      "cod_ibge_7": "1501402",
+      "municipio": "Belém",
+      "pos_A_minmax_eq": 8,
+      "pos_A_zscore_eq": 8,
+      "pos_A_rank_eq": 8,
+      "pos_A_pesos_20_40_40": 8,
+      "pos_A_pesos_50_25_25": 8,
+      "amplitude_intra_A": 0,
+      "pos_B_minmax_eq": 3,
+      "pos_B_zscore_eq": 3,
+      "pos_B_rank_eq": 3,
+      "pos_B_pesos_70_30": 3,
+      "pos_B_pesos_30_70": 2,
+      "amplitude_intra_B": 1,
+      "pos_C_minmax_eq": 1,
+      "pos_C_rank_eq": 1,
+      "pos_D_minmax_eq": 8,
+      "pos_D_pesos_50_25_25": 8,
+      "pos_SINISA_2024_subamostra_n5": 5,
+      "amplitude_entre_cenarios_A_D": 7,
+      "estabilidade_intra_cenarios": "ESTAVEL (amp<=1)"
+    },
+    {
+      "cod_ibge_7": "1500800",
+      "municipio": "Ananindeua",
+      "pos_A_minmax_eq": 6,
+      "pos_A_zscore_eq": 6,
+      "pos_A_rank_eq": 6,
+      "pos_A_pesos_20_40_40": 6,
+      "pos_A_pesos_50_25_25": 3,
+      "amplitude_intra_A": 3,
+      "pos_B_minmax_eq": 5,
+      "pos_B_zscore_eq": 5,
+      "pos_B_rank_eq": 5,
+      "pos_B_pesos_70_30": 5,
+      "pos_B_pesos_30_70": 5,
+      "amplitude_intra_B": 0,
+      "pos_C_minmax_eq": 2,
+      "pos_C_rank_eq": 2,
+      "pos_D_minmax_eq": 6,
+      "pos_D_pesos_50_25_25": 6,
+      "pos_SINISA_2024_subamostra_n5": 3,
+      "amplitude_entre_cenarios_A_D": 4,
+      "estabilidade_intra_cenarios": "SENSIVEL_A_PESOS_OU_ESCALA"
+    },
+    {
+      "cod_ibge_7": "1504422",
+      "municipio": "Marituba",
+      "pos_A_minmax_eq": 4,
+      "pos_A_zscore_eq": 4,
+      "pos_A_rank_eq": 5,
+      "pos_A_pesos_20_40_40": 4,
+      "pos_A_pesos_50_25_25": 4,
+      "amplitude_intra_A": 1,
+      "pos_B_minmax_eq": 6,
+      "pos_B_zscore_eq": 6,
+      "pos_B_rank_eq": 6,
+      "pos_B_pesos_70_30": 6,
+      "pos_B_pesos_30_70": 6,
+      "amplitude_intra_B": 0,
+      "pos_C_minmax_eq": 6,
+      "pos_C_rank_eq": 5,
+      "pos_D_minmax_eq": 5,
+      "pos_D_pesos_50_25_25": 5,
+      "pos_SINISA_2024_subamostra_n5": 2,
+      "amplitude_entre_cenarios_A_D": 2,
+      "estabilidade_intra_cenarios": "ESTAVEL (amp<=1)"
+    },
+    {
+      "cod_ibge_7": "1501501",
+      "municipio": "Benevides",
+      "pos_A_minmax_eq": 5,
+      "pos_A_zscore_eq": 5,
+      "pos_A_rank_eq": 2,
+      "pos_A_pesos_20_40_40": 3,
+      "pos_A_pesos_50_25_25": 6,
+      "amplitude_intra_A": 4,
+      "pos_B_minmax_eq": 7,
+      "pos_B_zscore_eq": 7,
+      "pos_B_rank_eq": 8,
+      "pos_B_pesos_70_30": 7,
+      "pos_B_pesos_30_70": 8,
+      "amplitude_intra_B": 1,
+      "pos_C_minmax_eq": 7,
+      "pos_C_rank_eq": 7,
+      "pos_D_minmax_eq": 1,
+      "pos_D_pesos_50_25_25": 1,
+      "pos_SINISA_2024_subamostra_n5": "EXCLUIDO_IES0001_AUSENTE",
+      "amplitude_entre_cenarios_A_D": 6,
+      "estabilidade_intra_cenarios": "SENSIVEL_A_PESOS_OU_ESCALA"
+    },
+    {
+      "cod_ibge_7": "1506351",
+      "municipio": "Santa Bárbara do Pará",
+      "pos_A_minmax_eq": 7,
+      "pos_A_zscore_eq": 7,
+      "pos_A_rank_eq": 7,
+      "pos_A_pesos_20_40_40": 7,
+      "pos_A_pesos_50_25_25": 7,
+      "amplitude_intra_A": 0,
+      "pos_B_minmax_eq": 8,
+      "pos_B_zscore_eq": 8,
+      "pos_B_rank_eq": 7,
+      "pos_B_pesos_70_30": 8,
+      "pos_B_pesos_30_70": 7,
+      "amplitude_intra_B": 1,
+      "pos_C_minmax_eq": 8,
+      "pos_C_rank_eq": 8,
+      "pos_D_minmax_eq": 2,
+      "pos_D_pesos_50_25_25": 2,
+      "pos_SINISA_2024_subamostra_n5": "EXCLUIDO_IES0001_AUSENTE",
+      "amplitude_entre_cenarios_A_D": 6,
+      "estabilidade_intra_cenarios": "ESTAVEL (amp<=1)"
+    },
+    {
+      "cod_ibge_7": "1506500",
+      "municipio": "Santa Izabel do Pará",
+      "pos_A_minmax_eq": 2,
+      "pos_A_zscore_eq": 2,
+      "pos_A_rank_eq": 3,
+      "pos_A_pesos_20_40_40": 2,
+      "pos_A_pesos_50_25_25": 5,
+      "amplitude_intra_A": 3,
+      "pos_B_minmax_eq": 1,
+      "pos_B_zscore_eq": 1,
+      "pos_B_rank_eq": 1,
+      "pos_B_pesos_70_30": 1,
+      "pos_B_pesos_30_70": 3,
+      "amplitude_intra_B": 2,
+      "pos_C_minmax_eq": 5,
+      "pos_C_rank_eq": 6,
+      "pos_D_minmax_eq": 3,
+      "pos_D_pesos_50_25_25": 3,
+      "pos_SINISA_2024_subamostra_n5": "EXCLUIDO_IES0001_AUSENTE",
+      "amplitude_entre_cenarios_A_D": 4,
+      "estabilidade_intra_cenarios": "SENSIVEL_A_PESOS_OU_ESCALA"
+    },
+    {
+      "cod_ibge_7": "1502400",
+      "municipio": "Castanhal",
+      "pos_A_minmax_eq": 3,
+      "pos_A_zscore_eq": 3,
+      "pos_A_rank_eq": 4,
+      "pos_A_pesos_20_40_40": 5,
+      "pos_A_pesos_50_25_25": 2,
+      "amplitude_intra_A": 3,
+      "pos_B_minmax_eq": 4,
+      "pos_B_zscore_eq": 4,
+      "pos_B_rank_eq": 4,
+      "pos_B_pesos_70_30": 4,
+      "pos_B_pesos_30_70": 4,
+      "amplitude_intra_B": 0,
+      "pos_C_minmax_eq": 3,
+      "pos_C_rank_eq": 3,
+      "pos_D_minmax_eq": 7,
+      "pos_D_pesos_50_25_25": 7,
+      "pos_SINISA_2024_subamostra_n5": 1,
+      "amplitude_entre_cenarios_A_D": 4,
+      "estabilidade_intra_cenarios": "SENSIVEL_A_PESOS_OU_ESCALA"
+    },
+    {
+      "cod_ibge_7": "1501303",
+      "municipio": "Barcarena",
+      "pos_A_minmax_eq": 1,
+      "pos_A_zscore_eq": 1,
+      "pos_A_rank_eq": 1,
+      "pos_A_pesos_20_40_40": 1,
+      "pos_A_pesos_50_25_25": 1,
+      "amplitude_intra_A": 0,
+      "pos_B_minmax_eq": 2,
+      "pos_B_zscore_eq": 2,
+      "pos_B_rank_eq": 2,
+      "pos_B_pesos_70_30": 2,
+      "pos_B_pesos_30_70": 1,
+      "amplitude_intra_B": 1,
+      "pos_C_minmax_eq": 4,
+      "pos_C_rank_eq": 4,
+      "pos_D_minmax_eq": 4,
+      "pos_D_pesos_50_25_25": 4,
+      "pos_SINISA_2024_subamostra_n5": 4,
+      "amplitude_entre_cenarios_A_D": 3,
+      "estabilidade_intra_cenarios": "ESTAVEL (amp<=1)"
+    }
+  ]
+}

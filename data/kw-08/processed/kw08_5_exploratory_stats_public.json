@@ -1,0 +1,489 @@
+{
+  "mission": "KW-08.1",
+  "reference_date": "2026-12-03",
+  "source_file_local": "data/kw-08/processed/kw08_1_exploratory_stats.json",
+  "sdc_notes": "belem_lag_by_diag e belem_lag_months_distribution reagrupados para k>=5.",
+  "bloco3_sih_reconciliation": {
+    "belem_2025_res_dt": 656,
+    "belem_2025_res_tabnet": 660,
+    "belem_2025_res_cmpt": 818,
+    "belem_2025_res_tabnet_proc": 822,
+    "loc_atend_exact_matches_2025": 8,
+    "belem_lag_2024_in_2025_count": 188,
+    "belem_lag_by_dt_month": {
+      "202410": 68,
+      "202411": 75,
+      "202412": 45
+    },
+    "belem_lag_by_cmpt_month": {
+      "2025-01": 81,
+      "2025-02": 72,
+      "2025-03": 35
+    },
+    "belem_lag_by_diag": {
+      "A09": 180,
+      "Outros_A00_A08_reagrupado": 8
+    },
+    "belem_lag_months_distribution": {
+      "1_a_2": 14,
+      "3": 174
+    }
+  },
+  "bloco4_sinisa_audit": {
+    "comparability_counts": {
+      "parcialmente equivalente": 5,
+      "nao equivalente": 1,
+      "indeterminado": 1
+    },
+    "depara_rows_total": 75,
+    "missing_ies0001_gm_2024": {
+      "1501501": [
+        {
+          "servico": "Esgotamento Sanitário",
+          "existe_prestacao": "Não",
+          "prestador": null
+        },
+        {
+          "servico": "Abastecimento de Água",
+          "existe_prestacao": "Sim",
+          "prestador": "Prefeitura Municipal de Benevides"
+        },
+        {
+          "servico": "Limpeza Urbana e Manejo de Resíduos Sólidos",
+          "existe_prestacao": "Sim",
+          "prestador": "Secretaria Municipal de Obras, Viação e Infraestrutura"
+        },
+        {
+          "servico": "Drenagem e Manejo das Águas Pluviais",
+          "existe_prestacao": "Sim",
+          "prestador": "Secretaria Municipal de Obras, Viação e Infra-Estrutura (Semovi)"
+        }
+      ],
+      "1506351": [
+        {
+          "servico": "Esgotamento Sanitário",
+          "existe_prestacao": "Não",
+          "prestador": null
+        },
+        {
+          "servico": "Abastecimento de Água",
+          "existe_prestacao": "Sim",
+          "prestador": "Prefeitura Municipal de Santa Bárbara do Pará"
+        },
+        {
+          "servico": "Limpeza Urbana e Manejo de Resíduos Sólidos",
+          "existe_prestacao": "Sim",
+          "prestador": "Secretaria de Infraestrutura"
+        },
+        {
+          "servico": "Drenagem e Manejo das Águas Pluviais",
+          "existe_prestacao": "Sim",
+          "prestador": "Secretaria de Infraestrutura"
+        }
+      ],
+      "1506500": [
+        {
+          "servico": "Esgotamento Sanitário",
+          "existe_prestacao": "Não",
+          "prestador": null
+        },
+        {
+          "servico": "Abastecimento de Água",
+          "existe_prestacao": "Sim",
+          "prestador": "Serviço Autônomo de Água e Esgotos"
+        },
+        {
+          "servico": "Limpeza Urbana e Manejo de Resíduos Sólidos",
+          "existe_prestacao": "Sim",
+          "prestador": "Prefeitura Municipal de Santa Isabel do Pará"
+        },
+        {
+          "servico": "Drenagem e Manejo das Águas Pluviais",
+          "existe_prestacao": "Sim",
+          "prestador": "Prefeitura Municipal de Santa Isabel do Pará"
+        }
+      ]
+    }
+  },
+  "bloco6_population_summary": [
+    {
+      "municipio": "Belém",
+      "pop_2017": 1452275,
+      "pop_2021": 1506420,
+      "censo_2022": 1303403,
+      "pop_2023": null,
+      "pop_2024": 1398531,
+      "pop_2026": 1396157,
+      "quebra_2021_vs_2022_pct": -13.48,
+      "var_2022_vs_2026_pct": 7.12
+    },
+    {
+      "municipio": "Ananindeua",
+      "pop_2017": 516057,
+      "pop_2021": 540410,
+      "censo_2022": 478778,
+      "pop_2023": null,
+      "pop_2024": 507838,
+      "pop_2026": 510563,
+      "quebra_2021_vs_2022_pct": -11.4,
+      "var_2022_vs_2026_pct": 6.64
+    },
+    {
+      "municipio": "Marituba",
+      "pop_2017": 127858,
+      "pop_2021": 135812,
+      "censo_2022": 111785,
+      "pop_2023": null,
+      "pop_2024": 118998,
+      "pop_2026": 119859,
+      "quebra_2021_vs_2022_pct": -17.69,
+      "var_2022_vs_2026_pct": 7.22
+    },
+    {
+      "municipio": "Benevides",
+      "pop_2017": 60990,
+      "pop_2021": 64780,
+      "censo_2022": 63567,
+      "pop_2023": null,
+      "pop_2024": 68191,
+      "pop_2026": 69703,
+      "quebra_2021_vs_2022_pct": -1.87,
+      "var_2022_vs_2026_pct": 9.65
+    },
+    {
+      "municipio": "Santa Bárbara do Pará",
+      "pop_2017": 20492,
+      "pop_2021": 21811,
+      "censo_2022": 21087,
+      "pop_2023": null,
+      "pop_2024": 22288,
+      "pop_2026": 22764,
+      "quebra_2021_vs_2022_pct": -3.32,
+      "var_2022_vs_2026_pct": 7.95
+    },
+    {
+      "municipio": "Santa Izabel do Pará",
+      "pop_2017": 68836,
+      "pop_2021": 72856,
+      "censo_2022": 73019,
+      "pop_2023": null,
+      "pop_2024": 78317,
+      "pop_2026": 80039,
+      "quebra_2021_vs_2022_pct": 0.22,
+      "var_2022_vs_2026_pct": 9.61
+    },
+    {
+      "municipio": "Castanhal",
+      "pop_2017": 195253,
+      "pop_2021": 205667,
+      "censo_2022": 192256,
+      "pop_2023": null,
+      "pop_2024": 207603,
+      "pop_2026": 210592,
+      "quebra_2021_vs_2022_pct": -6.52,
+      "var_2022_vs_2026_pct": 9.54
+    },
+    {
+      "municipio": "Barcarena",
+      "pop_2017": 121190,
+      "pop_2021": 129333,
+      "censo_2022": 126650,
+      "pop_2023": null,
+      "pop_2024": 137331,
+      "pop_2026": 140756,
+      "quebra_2021_vs_2022_pct": -2.07,
+      "var_2022_vs_2026_pct": 11.14
+    }
+  ],
+  "bloco6_sanitation_summary": [
+    {
+      "municipio": "Belém",
+      "snis_in055_2022": 95.52,
+      "sinisa_iag0001_2023": 94.62,
+      "sinisa_iag0001_2024": 88.18,
+      "sinisa_iag2013_2023": 99.96,
+      "sinisa_iag2013_2024": 58.96,
+      "snis_in056_2022": 19.88,
+      "sinisa_ies0001_2023": 19.34,
+      "sinisa_ies0001_2024": 25.27,
+      "censo2022_agua_pct": 67.13,
+      "censo2022_esgoto_rede_fossa_lig_pct": 59.91
+    },
+    {
+      "municipio": "Ananindeua",
+      "snis_in055_2022": 42.74,
+      "sinisa_iag0001_2023": 41.6,
+      "sinisa_iag0001_2024": 39.39,
+      "sinisa_iag2013_2023": 99.95,
+      "sinisa_iag2013_2024": 26.4,
+      "snis_in056_2022": 3.42,
+      "sinisa_ies0001_2023": 37.39,
+      "sinisa_ies0001_2024": 37.27,
+      "censo2022_agua_pct": 37.33,
+      "censo2022_esgoto_rede_fossa_lig_pct": 31.48
+    },
+    {
+      "municipio": "Marituba",
+      "snis_in055_2022": 48.99,
+      "sinisa_iag0001_2023": 45.24,
+      "sinisa_iag0001_2024": 42.87,
+      "sinisa_iag2013_2023": 99.98,
+      "sinisa_iag2013_2024": 68.48,
+      "snis_in056_2022": 13.83,
+      "sinisa_ies0001_2023": 13.68,
+      "sinisa_ies0001_2024": 12.98,
+      "censo2022_agua_pct": 51.07,
+      "censo2022_esgoto_rede_fossa_lig_pct": 22.2
+    },
+    {
+      "municipio": "Benevides",
+      "snis_in055_2022": null,
+      "sinisa_iag0001_2023": 95.14,
+      "sinisa_iag0001_2024": 89.91,
+      "sinisa_iag2013_2023": null,
+      "sinisa_iag2013_2024": 28.23,
+      "snis_in056_2022": null,
+      "sinisa_ies0001_2023": null,
+      "sinisa_ies0001_2024": null,
+      "censo2022_agua_pct": 70.65,
+      "censo2022_esgoto_rede_fossa_lig_pct": 7.17
+    },
+    {
+      "municipio": "Santa Bárbara do Pará",
+      "snis_in055_2022": null,
+      "sinisa_iag0001_2023": 56.89,
+      "sinisa_iag0001_2024": 72.92,
+      "sinisa_iag2013_2023": 82.9,
+      "sinisa_iag2013_2024": 59.0,
+      "snis_in056_2022": null,
+      "sinisa_ies0001_2023": null,
+      "sinisa_ies0001_2024": null,
+      "censo2022_agua_pct": 80.28,
+      "censo2022_esgoto_rede_fossa_lig_pct": 2.93
+    },
+    {
+      "municipio": "Santa Izabel do Pará",
+      "snis_in055_2022": null,
+      "sinisa_iag0001_2023": 63.72,
+      "sinisa_iag0001_2024": 60.01,
+      "sinisa_iag2013_2023": 16.14,
+      "sinisa_iag2013_2024": 16.14,
+      "snis_in056_2022": null,
+      "sinisa_ies0001_2023": null,
+      "sinisa_ies0001_2024": null,
+      "censo2022_agua_pct": 73.97,
+      "censo2022_esgoto_rede_fossa_lig_pct": 8.09
+    },
+    {
+      "municipio": "Castanhal",
+      "snis_in055_2022": 26.31,
+      "sinisa_iag0001_2023": 26.5,
+      "sinisa_iag0001_2024": 25.53,
+      "sinisa_iag2013_2023": 99.98,
+      "sinisa_iag2013_2024": 72.54,
+      "snis_in056_2022": 0.78,
+      "sinisa_ies0001_2023": 0.77,
+      "sinisa_ies0001_2024": 0.72,
+      "censo2022_agua_pct": 43.22,
+      "censo2022_esgoto_rede_fossa_lig_pct": 17.19
+    },
+    {
+      "municipio": "Barcarena",
+      "snis_in055_2022": null,
+      "sinisa_iag0001_2023": 36.35,
+      "sinisa_iag0001_2024": 72.02,
+      "sinisa_iag2013_2023": 38.83,
+      "sinisa_iag2013_2024": 40.38,
+      "snis_in056_2022": null,
+      "sinisa_ies0001_2023": 13.08,
+      "sinisa_ies0001_2024": 27.13,
+      "censo2022_agua_pct": 31.07,
+      "censo2022_esgoto_rede_fossa_lig_pct": 15.15
+    }
+  ],
+  "bloco6_sih_annual_rmb": {
+    "2017": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 5833,
+      "rmb_loc": 5948,
+      "belem_res": 3187
+    },
+    "2018": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 5375,
+      "rmb_loc": 5457,
+      "belem_res": 2898
+    },
+    "2019": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 5298,
+      "rmb_loc": 5426,
+      "belem_res": 2646
+    },
+    "2020": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 3634,
+      "rmb_loc": 3674,
+      "belem_res": 2279
+    },
+    "2021": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 2862,
+      "rmb_loc": 2883,
+      "belem_res": 2423
+    },
+    "2022": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 1682,
+      "rmb_loc": 1723,
+      "belem_res": 1186
+    },
+    "2023": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 1359,
+      "rmb_loc": 1404,
+      "belem_res": 906
+    },
+    "2024": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 1795,
+      "rmb_loc": 1839,
+      "belem_res": 1224
+    },
+    "2025": {
+      "fonte": "TabNet_12m",
+      "rmb_res": 1144,
+      "rmb_loc": 1202,
+      "belem_res": 660
+    },
+    "2026": {
+      "fonte": "SIH_RD_CMPT_9m_parcial",
+      "rmb_res": 930,
+      "rmb_loc": 1003,
+      "belem_res": 562
+    }
+  },
+  "bloco6_municipal_distribution_2025_2026": [
+    {
+      "municipio": "Belém",
+      "sih_res_2025": 660,
+      "sih_loc_2025": 747,
+      "razao_loc_res_2025": 1.132,
+      "taxa_bruta_100k_2025": 47.23,
+      "pct_lt5_2025": 61.06,
+      "sih_rd_res_cmpt_2026_9m": 562,
+      "sih_rd_mov_cmpt_2026_9m": 652
+    },
+    {
+      "municipio": "Ananindeua",
+      "sih_res_2025": 136,
+      "sih_loc_2025": 108,
+      "razao_loc_res_2025": 0.794,
+      "taxa_bruta_100k_2025": 26.71,
+      "pct_lt5_2025": 21.32,
+      "sih_rd_res_cmpt_2026_9m": 103,
+      "sih_rd_mov_cmpt_2026_9m": 77
+    },
+    {
+      "municipio": "Marituba",
+      "sih_res_2025": 20,
+      "sih_loc_2025": 22,
+      "razao_loc_res_2025": 1.1,
+      "taxa_bruta_100k_2025": 16.75,
+      "pct_lt5_2025": 25.0,
+      "sih_rd_res_cmpt_2026_9m": 13,
+      "sih_rd_mov_cmpt_2026_9m": 12
+    },
+    {
+      "municipio": "Benevides",
+      "sih_res_2025": 9,
+      "sih_loc_2025": 0,
+      "razao_loc_res_2025": 0.0,
+      "taxa_bruta_100k_2025": 13.05,
+      "pct_lt5_2025": 22.22,
+      "sih_rd_res_cmpt_2026_9m": 8,
+      "sih_rd_mov_cmpt_2026_9m": 0
+    },
+    {
+      "municipio": "Santa Bárbara do Pará",
+      "sih_res_2025": 2,
+      "sih_loc_2025": 0,
+      "razao_loc_res_2025": 0.0,
+      "taxa_bruta_100k_2025": 8.88,
+      "pct_lt5_2025": 50.0,
+      "sih_rd_res_cmpt_2026_9m": 1,
+      "sih_rd_mov_cmpt_2026_9m": 0
+    },
+    {
+      "municipio": "Santa Izabel do Pará",
+      "sih_res_2025": 78,
+      "sih_loc_2025": 72,
+      "razao_loc_res_2025": 0.923,
+      "taxa_bruta_100k_2025": 98.49,
+      "pct_lt5_2025": 28.21,
+      "sih_rd_res_cmpt_2026_9m": 79,
+      "sih_rd_mov_cmpt_2026_9m": 72
+    },
+    {
+      "municipio": "Castanhal",
+      "sih_res_2025": 152,
+      "sih_loc_2025": 170,
+      "razao_loc_res_2025": 1.118,
+      "taxa_bruta_100k_2025": 72.68,
+      "pct_lt5_2025": 26.97,
+      "sih_rd_res_cmpt_2026_9m": 123,
+      "sih_rd_mov_cmpt_2026_9m": 145
+    },
+    {
+      "municipio": "Barcarena",
+      "sih_res_2025": 87,
+      "sih_loc_2025": 83,
+      "razao_loc_res_2025": 0.954,
+      "taxa_bruta_100k_2025": 62.56,
+      "pct_lt5_2025": 63.22,
+      "sih_rd_res_cmpt_2026_9m": 41,
+      "sih_rd_mov_cmpt_2026_9m": 45
+    }
+  ],
+  "bloco6_exploratory_sanitation_associations": {
+    "censo2022_agua_vs_taxa_2025": {
+      "n": 8,
+      "rho": -0.3333,
+      "p_value": 0.4198
+    },
+    "censo2022_esgoto_ligado_vs_taxa_2025": {
+      "n": 8,
+      "rho": 0.2857,
+      "p_value": 0.4927
+    },
+    "censo2022_fossa_rudimentar_vs_taxa_2025": {
+      "n": 8,
+      "rho": 0.5238,
+      "p_value": 0.1827
+    },
+    "sinisa2024_iag0001_vs_taxa_2024": {
+      "n": 8,
+      "rho": -0.4048,
+      "p_value": 0.3199
+    },
+    "sinisa2024_ies0001_vs_taxa_2024_n5": {
+      "n": 5,
+      "rho": -0.4,
+      "p_value": 0.5046
+    },
+    "caveat": "Analise transversal ecologica com n=8 (ou n=5 em IES0001); suscetivel a vies de acesso hospitalar e subnotificacao. Nao causal."
+  },
+  "bloco6_exploratory_precip_associations": {
+    "belem_a201_mensal_lag0_2021_2026_06": {
+      "n": 58,
+      "rho": 0.348,
+      "p_value": 0.0074
+    },
+    "belem_a201_mensal_lag1_2021_2026_06": {
+      "n": 58,
+      "rho": 0.296,
+      "p_value": 0.0241
+    },
+    "cobertura_nota": "Restrito a Belem (A201) em 58/66 meses com completude horaria adequada; 6 municipios da RMB nao possuem estacao INMET."
+  }
+}

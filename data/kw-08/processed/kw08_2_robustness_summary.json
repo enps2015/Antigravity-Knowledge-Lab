@@ -1,0 +1,873 @@
+{
+  "mission": "KW-08.2",
+  "generated_at": "2026-12-03T13:09:39+00:00",
+  "bloco1_matrix_audit": {
+    "mission": "KW-08.2",
+    "block": "B1",
+    "audited_file": "data/kw-08/processed/kw08_1_municipal_scientific_matrix.csv",
+    "audited_file_sha256": "49c89ea4aa0d0f9b1ad58dd699c5250a306ee299d5c33513bac8f5be76926755",
+    "long_rows": 640,
+    "wide_rows": 80,
+    "unique_municipalities": 8,
+    "years_covered": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "variables_count": 8,
+    "duplicate_composite_keys": 0,
+    "independent_observations_warning": "As 640 linhas da matriz long NAO representam 640 observacoes independentes: sao 8 unidades municipais observadas longitudinalmente em 10 anos e 8 conceitos/variaveis.",
+    "missing_vs_zero_audit": {
+      "missing_cells_total": 211,
+      "explicit_zero_cells_total": 21,
+      "explicit_zero_variables": {
+        "internacoes_a00_a09_local_atendimento": 20,
+        "internacoes_a00_a09_residencia": 1
+      },
+      "strict_null_vs_zero_consistency": true
+    },
+    "variable_metadata": {
+      "abastecimento_agua": {
+        "total_rows": 80,
+        "observed_count": 40,
+        "missing_count": 40,
+        "explicit_zero_count": 0,
+        "units": [
+          "%"
+        ],
+        "systems": [
+          "NAO_PUBLICADO",
+          "SINISA",
+          "SNIS"
+        ],
+        "sources": [
+          "AUSENTE",
+          "SINISA_AGUA_IAG0001",
+          "SNIS_AE_IN055"
+        ],
+        "comparabilities": [
+          "equivalente_intra_snis",
+          "indeterminado",
+          "parcialmente equivalente vs IN055"
+        ]
+      },
+      "cobertura_variaveis_pct": {
+        "total_rows": 80,
+        "observed_count": 80,
+        "missing_count": 0,
+        "explicit_zero_count": 0,
+        "units": [
+          "% (de 7 variaveis)"
+        ],
+        "systems": [
+          "IARA_AUDIT"
+        ],
+        "sources": [
+          "KW08_1_AUDITORIA"
+        ],
+        "comparabilities": [
+          "equivalente"
+        ]
+      },
+      "coleta_esgoto": {
+        "total_rows": 80,
+        "observed_count": 30,
+        "missing_count": 50,
+        "explicit_zero_count": 0,
+        "units": [
+          "%"
+        ],
+        "systems": [
+          "NAO_PUBLICADO",
+          "SINISA",
+          "SNIS"
+        ],
+        "sources": [
+          "AUSENTE",
+          "SINISA_ESGOTO_IES0001",
+          "SNIS_AE_IN056"
+        ],
+        "comparabilities": [
+          "equivalente_intra_snis",
+          "indeterminado",
+          "nao equivalente vs IN056"
+        ]
+      },
+      "internacoes_a00_a09_local_atendimento": {
+        "total_rows": 80,
+        "observed_count": 80,
+        "missing_count": 0,
+        "explicit_zero_count": 20,
+        "units": [
+          "AIHs (internacoes)"
+        ],
+        "systems": [
+          "SIH_RD_DBC",
+          "SIH_TABNET"
+        ],
+        "sources": [
+          "DATASUS_SIH_RD_DBC_CMPT",
+          "DATASUS_TABNET_NIPA_ATEND"
+        ],
+        "comparabilities": [
+          "equivalente_intra_tabnet",
+          "parcialmente equivalente (competencia parcial 9 meses em RDPA)"
+        ]
+      },
+      "internacoes_a00_a09_residencia": {
+        "total_rows": 80,
+        "observed_count": 80,
+        "missing_count": 0,
+        "explicit_zero_count": 1,
+        "units": [
+          "AIHs (internacoes)"
+        ],
+        "systems": [
+          "SIH_RD_DBC",
+          "SIH_TABNET"
+        ],
+        "sources": [
+          "DATASUS_SIH_RD_DBC_CMPT",
+          "DATASUS_TABNET_NRPA_ATEND"
+        ],
+        "comparabilities": [
+          "equivalente_intra_tabnet",
+          "parcialmente equivalente (competencia parcial 9 meses em RDPA)"
+        ]
+      },
+      "populacao": {
+        "total_rows": 80,
+        "observed_count": 72,
+        "missing_count": 8,
+        "explicit_zero_count": 0,
+        "units": [
+          "habitantes"
+        ],
+        "systems": [
+          "AUSENTE_IBGE_2023",
+          "CENSO_2022",
+          "POS_CENSO_2022",
+          "PRE_CENSO_2022"
+        ],
+        "sources": [
+          "AUSENTE_IBGE_2023_NAO_PUBLICADO",
+          "IBGE_EST_POP2026_20261029",
+          "IBGE_SIDRA_4714_CENSO_2022",
+          "IBGE_SIDRA_6579_POS_CENSO",
+          "IBGE_SIDRA_6579_PRE_CENSO"
+        ],
+        "comparabilities": [
+          "ausente_sem_imputacao",
+          "censo_demografico",
+          "estimativa_pos_censo",
+          "estimativa_pre_censo_quebra_2022"
+        ]
+      },
+      "precipitacao": {
+        "total_rows": 80,
+        "observed_count": 17,
+        "missing_count": 63,
+        "explicit_zero_count": 0,
+        "units": [
+          "mm"
+        ],
+        "systems": [
+          "INMET"
+        ],
+        "sources": [
+          "INMET_A201",
+          "INMET_A202",
+          "INMET_AUSENTE"
+        ],
+        "comparabilities": [
+          "parcial_nao_comparavel_com_total_anual",
+          "sem_estacao_no_municipio",
+          "valido_>=80pct"
+        ]
+      },
+      "tratamento_esgoto": {
+        "total_rows": 80,
+        "observed_count": 30,
+        "missing_count": 50,
+        "explicit_zero_count": 0,
+        "units": [
+          "%"
+        ],
+        "systems": [
+          "NAO_PUBLICADO",
+          "SINISA",
+          "SNIS"
+        ],
+        "sources": [
+          "AUSENTE",
+          "SINISA_ESGOTO_IES2003",
+          "SNIS_AE_IN046"
+        ],
+        "comparabilities": [
+          "equivalente_intra_snis",
+          "indeterminado",
+          "parcialmente equivalente vs IN046"
+        ]
+      }
+    }
+  },
+  "bloco2_belem_time_series": {
+    "n_total_aih_months": 66,
+    "n_climate_kw05": 58,
+    "n_climate_kw08_ext": 64,
+    "missing_climate_months_kw05": [
+      "2022-06",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06"
+    ],
+    "ols_trend_seasonality_log_r2": 0.5852,
+    "trend_slope_log_per_month": -0.0141,
+    "pos2022_step_log": -0.5521,
+    "adf_log_orig_stat": -1.7686,
+    "adf_log_orig_p": 0.3962,
+    "adf_log_resid_stat": -2.6372,
+    "adf_log_resid_p": 0.0855,
+    "ljungbox_log_orig_lag6_p": 0.0,
+    "ljungbox_log_orig_lag12_p": 0.0,
+    "ljungbox_log_resid_lag6_p": 0.000205,
+    "ljungbox_log_resid_lag12_p": 9.4e-05,
+    "acf_orig": [
+      1.0,
+      0.7258,
+      0.5756,
+      0.4997,
+      0.3452,
+      0.3206,
+      0.4121,
+      0.3086,
+      0.2293,
+      0.2788,
+      0.1303,
+      0.0606,
+      0.1208,
+      -0.0056,
+      -0.0736,
+      -0.0281,
+      -0.128,
+      -0.1434,
+      -0.0397
+    ],
+    "pacf_orig": [
+      1.0,
+      0.7258,
+      0.1031,
+      0.1072,
+      -0.1548,
+      0.1514,
+      0.2897,
+      -0.2091,
+      -0.1101,
+      0.2115,
+      -0.2102,
+      -0.0689,
+      0.1065,
+      -0.1889,
+      -0.0545,
+      0.0209,
+      -0.0825,
+      0.0962,
+      0.0325
+    ],
+    "acf_resid": [
+      1.0,
+      0.4551,
+      0.2445,
+      0.219,
+      -0.098,
+      -0.1073,
+      0.1914,
+      0.0504,
+      -0.0479,
+      0.1396,
+      -0.1723,
+      -0.3254,
+      -0.0459,
+      -0.2482,
+      -0.3087,
+      -0.112,
+      -0.2983,
+      -0.3416,
+      -0.0496
+    ],
+    "pacf_resid": [
+      1.0,
+      0.4551,
+      0.0472,
+      0.1157,
+      -0.3123,
+      0.0287,
+      0.3594,
+      -0.1138,
+      -0.211,
+      0.1543,
+      -0.2244,
+      -0.1841,
+      0.1805,
+      -0.2324,
+      -0.1635,
+      -0.0936,
+      -0.1511,
+      0.0416,
+      -0.001
+    ],
+    "lags_kw05_58m": [
+      {
+        "serie_clima": "KW05_A201_58m_2021_2025",
+        "lag_meses": 0,
+        "n_observacoes": 58,
+        "spearman_orig_rho": 0.348,
+        "spearman_orig_p_ingenuo": 0.0074,
+        "mbb_orig_ci95": "[-0.0987, 0.489]",
+        "mbb_orig_block_p": 0.0435,
+        "spearman_ajustado_rho": -0.0429,
+        "spearman_ajustado_p_ingenuo": 0.7491,
+        "mbb_ajustado_ci95": "[-0.2794, 0.2002]",
+        "mbb_ajustado_block_p": 0.7746,
+        "hac_pct_por_100mm": -2.62,
+        "hac_ci95_pct": "[-12.08, 7.85]",
+        "hac_p_valor": 0.6099,
+        "glsar2_pct_por_100mm": -5.05,
+        "glsar2_ci95_pct": "[-16.42, 7.85]",
+        "glsar2_p_valor": 0.4173,
+        "glsar2_ar_coefs": "(0.416, 0.112)",
+        "glsar2_ljungbox_lag6_p": 0.0098,
+        "pos2022_n": 46,
+        "pos2022_adj_rho": -0.0806,
+        "pos2022_adj_p_ingenuo": 0.5944,
+        "precip_resid_acf1": 0.1341
+      },
+      {
+        "serie_clima": "KW05_A201_58m_2021_2025",
+        "lag_meses": 1,
+        "n_observacoes": 58,
+        "spearman_orig_rho": 0.296,
+        "spearman_orig_p_ingenuo": 0.0241,
+        "mbb_orig_ci95": "[-0.0682, 0.4206]",
+        "mbb_orig_block_p": 0.081,
+        "spearman_ajustado_rho": -0.0918,
+        "spearman_ajustado_p_ingenuo": 0.493,
+        "mbb_ajustado_ci95": "[-0.3118, 0.1656]",
+        "mbb_ajustado_block_p": 0.4618,
+        "hac_pct_por_100mm": -5.31,
+        "hac_ci95_pct": "[-17.35, 8.5]",
+        "hac_p_valor": 0.4322,
+        "glsar2_pct_por_100mm": -3.42,
+        "glsar2_ci95_pct": "[-15.03, 9.77]",
+        "glsar2_p_valor": 0.5874,
+        "glsar2_ar_coefs": "(0.389, 0.104)",
+        "glsar2_ljungbox_lag6_p": 0.0047,
+        "pos2022_n": 47,
+        "pos2022_adj_rho": -0.023,
+        "pos2022_adj_p_ingenuo": 0.878,
+        "precip_resid_acf1": 0.1341
+      },
+      {
+        "serie_clima": "KW05_A201_58m_2021_2025",
+        "lag_meses": 2,
+        "n_observacoes": 58,
+        "spearman_orig_rho": 0.2205,
+        "spearman_orig_p_ingenuo": 0.0963,
+        "mbb_orig_ci95": "[-0.1816, 0.4188]",
+        "mbb_orig_block_p": 0.2304,
+        "spearman_ajustado_rho": -0.1032,
+        "spearman_ajustado_p_ingenuo": 0.4408,
+        "mbb_ajustado_ci95": "[-0.284, 0.1409]",
+        "mbb_ajustado_block_p": 0.4983,
+        "hac_pct_por_100mm": -1.99,
+        "hac_ci95_pct": "[-12.83, 10.2]",
+        "hac_p_valor": 0.7365,
+        "glsar2_pct_por_100mm": 6.37,
+        "glsar2_ci95_pct": "[-5.96, 20.31]",
+        "glsar2_p_valor": 0.3185,
+        "glsar2_ar_coefs": "(0.433, 0.097)",
+        "glsar2_ljungbox_lag6_p": 0.0061,
+        "pos2022_n": 48,
+        "pos2022_adj_rho": -0.084,
+        "pos2022_adj_p_ingenuo": 0.5702,
+        "precip_resid_acf1": 0.1341
+      },
+      {
+        "serie_clima": "KW05_A201_58m_2021_2025",
+        "lag_meses": 3,
+        "n_observacoes": 58,
+        "spearman_orig_rho": 0.0683,
+        "spearman_orig_p_ingenuo": 0.6103,
+        "mbb_orig_ci95": "[-0.4441, 0.3245]",
+        "mbb_orig_block_p": 0.7156,
+        "spearman_ajustado_rho": -0.1752,
+        "spearman_ajustado_p_ingenuo": 0.1884,
+        "mbb_ajustado_ci95": "[-0.4639, 0.0677]",
+        "mbb_ajustado_block_p": 0.2069,
+        "hac_pct_por_100mm": -10.07,
+        "hac_ci95_pct": "[-20.53, 1.76]",
+        "hac_p_valor": 0.0923,
+        "glsar2_pct_por_100mm": -9.35,
+        "glsar2_ci95_pct": "[-19.8, 2.46]",
+        "glsar2_p_valor": 0.1137,
+        "glsar2_ar_coefs": "(0.422, 0.08)",
+        "glsar2_ljungbox_lag6_p": 0.0757,
+        "pos2022_n": 49,
+        "pos2022_adj_rho": -0.2603,
+        "pos2022_adj_p_ingenuo": 0.0709,
+        "precip_resid_acf1": 0.1341
+      }
+    ],
+    "lags_kw08_64m": [
+      {
+        "serie_clima": "KW08_A201_64m_2021_2026_06",
+        "lag_meses": 0,
+        "n_observacoes": 64,
+        "spearman_orig_rho": 0.1931,
+        "spearman_orig_p_ingenuo": 0.1263,
+        "mbb_orig_ci95": "[-0.1607, 0.4577]",
+        "mbb_orig_block_p": 0.2744,
+        "spearman_ajustado_rho": -0.0563,
+        "spearman_ajustado_p_ingenuo": 0.6585,
+        "mbb_ajustado_ci95": "[-0.2776, 0.147]",
+        "mbb_ajustado_block_p": 0.6667,
+        "hac_pct_por_100mm": -3.88,
+        "hac_ci95_pct": "[-12.36, 5.43]",
+        "hac_p_valor": 0.4018,
+        "glsar2_pct_por_100mm": -4.97,
+        "glsar2_ci95_pct": "[-14.94, 6.16]",
+        "glsar2_p_valor": 0.3601,
+        "glsar2_ar_coefs": "(0.433, 0.088)",
+        "glsar2_ljungbox_lag6_p": 0.0245,
+        "pos2022_n": 52,
+        "pos2022_adj_rho": -0.1328,
+        "pos2022_adj_p_ingenuo": 0.3481,
+        "precip_resid_acf1": 0.186
+      },
+      {
+        "serie_clima": "KW08_A201_64m_2021_2026_06",
+        "lag_meses": 1,
+        "n_observacoes": 63,
+        "spearman_orig_rho": 0.1401,
+        "spearman_orig_p_ingenuo": 0.2735,
+        "mbb_orig_ci95": "[-0.1326, 0.402]",
+        "mbb_orig_block_p": 0.4183,
+        "spearman_ajustado_rho": -0.0754,
+        "spearman_ajustado_p_ingenuo": 0.5572,
+        "mbb_ajustado_ci95": "[-0.3114, 0.137]",
+        "mbb_ajustado_block_p": 0.5352,
+        "hac_pct_por_100mm": -4.09,
+        "hac_ci95_pct": "[-15.44, 8.79]",
+        "hac_p_valor": 0.5163,
+        "glsar2_pct_por_100mm": -2.41,
+        "glsar2_ci95_pct": "[-12.89, 9.34]",
+        "glsar2_p_valor": 0.6689,
+        "glsar2_ar_coefs": "(0.409, 0.088)",
+        "glsar2_ljungbox_lag6_p": 0.0131,
+        "pos2022_n": 52,
+        "pos2022_adj_rho": -0.0159,
+        "pos2022_adj_p_ingenuo": 0.911,
+        "precip_resid_acf1": 0.186
+      },
+      {
+        "serie_clima": "KW08_A201_64m_2021_2026_06",
+        "lag_meses": 2,
+        "n_observacoes": 62,
+        "spearman_orig_rho": 0.1162,
+        "spearman_orig_p_ingenuo": 0.3682,
+        "mbb_orig_ci95": "[-0.1676, 0.3798]",
+        "mbb_orig_block_p": 0.4933,
+        "spearman_ajustado_rho": -0.1024,
+        "spearman_ajustado_p_ingenuo": 0.4285,
+        "mbb_ajustado_ci95": "[-0.3257, 0.156]",
+        "mbb_ajustado_block_p": 0.5207,
+        "hac_pct_por_100mm": -1.12,
+        "hac_ci95_pct": "[-11.48, 10.46]",
+        "hac_p_valor": 0.8426,
+        "glsar2_pct_por_100mm": 7.4,
+        "glsar2_ci95_pct": "[-4.31, 20.53]",
+        "glsar2_p_valor": 0.2201,
+        "glsar2_ar_coefs": "(0.452, 0.079)",
+        "glsar2_ljungbox_lag6_p": 0.0169,
+        "pos2022_n": 52,
+        "pos2022_adj_rho": -0.0487,
+        "pos2022_adj_p_ingenuo": 0.7315,
+        "precip_resid_acf1": 0.186
+      },
+      {
+        "serie_clima": "KW08_A201_64m_2021_2026_06",
+        "lag_meses": 3,
+        "n_observacoes": 61,
+        "spearman_orig_rho": 0.0096,
+        "spearman_orig_p_ingenuo": 0.9415,
+        "mbb_orig_ci95": "[-0.4393, 0.3211]",
+        "mbb_orig_block_p": 0.9675,
+        "spearman_ajustado_rho": -0.1441,
+        "spearman_ajustado_p_ingenuo": 0.2679,
+        "mbb_ajustado_ci95": "[-0.4137, 0.0613]",
+        "mbb_ajustado_block_p": 0.3668,
+        "hac_pct_por_100mm": -7.81,
+        "hac_ci95_pct": "[-18.08, 3.73]",
+        "hac_p_valor": 0.1766,
+        "glsar2_pct_por_100mm": -6.56,
+        "glsar2_ci95_pct": "[-16.86, 5.02]",
+        "glsar2_p_valor": 0.2493,
+        "glsar2_ar_coefs": "(0.44, 0.042)",
+        "glsar2_ljungbox_lag6_p": 0.1056,
+        "pos2022_n": 52,
+        "pos2022_adj_rho": -0.169,
+        "pos2022_adj_p_ingenuo": 0.2309,
+        "precip_resid_acf1": 0.186
+      }
+    ]
+  },
+  "bloco3_sanitation_sensitivity": {
+    "power_diagnostics": {
+      "n8_alpha05": {
+        "min_abs_spearman_p05": 0.738,
+        "power_at_rho_0.30": 0.107,
+        "power_at_rho_0.50": 0.221,
+        "power_at_rho_0.70": 0.449
+      },
+      "n5_alpha05": {
+        "min_abs_spearman_p05": 0.9,
+        "power_at_rho_0.30": 0.109,
+        "power_at_rho_0.50": 0.179,
+        "power_at_rho_0.70": 0.303
+      }
+    },
+    "pair_summaries": [
+      {
+        "indicador": "Censo2022_Agua_Rede",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa Bruta 100k",
+        "n": 8,
+        "spearman_rho": -0.3333,
+        "spearman_p": 0.4198,
+        "pearson_r": -0.1564,
+        "loo_rho_min": -0.75,
+        "loo_rho_max": 0.0,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Santa Izabel do Pará",
+        "max_abs_delta_rho": 0.4167
+      },
+      {
+        "indicador": "Censo2022_Agua_Rede",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa SUS-Dep 100k",
+        "n": 8,
+        "spearman_rho": -0.381,
+        "spearman_p": 0.3518,
+        "pearson_r": -0.2178,
+        "loo_rho_min": -0.8214,
+        "loo_rho_max": -0.0714,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Santa Izabel do Pará",
+        "max_abs_delta_rho": 0.4405
+      },
+      {
+        "indicador": "Censo2022_Agua_Rede",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa Pediatrica <5 (Censo 2022)",
+        "n": 8,
+        "spearman_rho": -0.2857,
+        "spearman_p": 0.4927,
+        "pearson_r": -0.1709,
+        "loo_rho_min": -0.4643,
+        "loo_rho_max": -0.0714,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Barcarena",
+        "max_abs_delta_rho": 0.2143
+      },
+      {
+        "indicador": "Censo2022_Esgoto_Ligado",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa Bruta 100k",
+        "n": 8,
+        "spearman_rho": 0.2857,
+        "spearman_p": 0.4927,
+        "pearson_r": 0.0121,
+        "loo_rho_min": -0.0714,
+        "loo_rho_max": 0.4643,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Benevides",
+        "max_abs_delta_rho": 0.3571
+      },
+      {
+        "indicador": "Censo2022_Esgoto_Ligado",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa SUS-Dep 100k",
+        "n": 8,
+        "spearman_rho": 0.2619,
+        "spearman_p": 0.5309,
+        "pearson_r": 0.1544,
+        "loo_rho_min": -0.1071,
+        "loo_rho_max": 0.4286,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Benevides",
+        "max_abs_delta_rho": 0.369
+      },
+      {
+        "indicador": "Censo2022_Esgoto_Ligado",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa Pediatrica <5 (Censo 2022)",
+        "n": 8,
+        "spearman_rho": 0.4286,
+        "spearman_p": 0.2894,
+        "pearson_r": 0.4327,
+        "loo_rho_min": 0.1429,
+        "loo_rho_max": 0.6429,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Belém",
+        "max_abs_delta_rho": 0.2857
+      },
+      {
+        "indicador": "Censo2022_Fossa_Rudimentar",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa Bruta 100k",
+        "n": 8,
+        "spearman_rho": 0.5238,
+        "spearman_p": 0.1827,
+        "pearson_r": 0.5738,
+        "loo_rho_min": 0.2857,
+        "loo_rho_max": 0.6786,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Santa Bárbara do Pará",
+        "max_abs_delta_rho": 0.2381
+      },
+      {
+        "indicador": "Censo2022_Fossa_Rudimentar",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa SUS-Dep 100k",
+        "n": 8,
+        "spearman_rho": 0.5952,
+        "spearman_p": 0.1195,
+        "pearson_r": 0.5292,
+        "loo_rho_min": 0.3929,
+        "loo_rho_max": 0.75,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Santa Bárbara do Pará",
+        "max_abs_delta_rho": 0.2024
+      },
+      {
+        "indicador": "Censo2022_Fossa_Rudimentar",
+        "ano_taxa": 2025,
+        "tipo_taxa": "Taxa Pediatrica <5 (Censo 2022)",
+        "n": 8,
+        "spearman_rho": 0.0476,
+        "spearman_p": 0.9108,
+        "pearson_r": 0.3526,
+        "loo_rho_min": -0.1786,
+        "loo_rho_max": 0.3929,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Belém",
+        "max_abs_delta_rho": 0.3452
+      },
+      {
+        "indicador": "SINISA2024_IAG0001",
+        "ano_taxa": 2024,
+        "tipo_taxa": "Taxa Bruta 100k",
+        "n": 8,
+        "spearman_rho": -0.4048,
+        "spearman_p": 0.3199,
+        "pearson_r": -0.1608,
+        "loo_rho_min": -0.5714,
+        "loo_rho_max": -0.1786,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Benevides",
+        "max_abs_delta_rho": 0.2262
+      },
+      {
+        "indicador": "SINISA2024_IAG0001",
+        "ano_taxa": 2024,
+        "tipo_taxa": "Taxa SUS-Dep 100k",
+        "n": 8,
+        "spearman_rho": -0.2619,
+        "spearman_p": 0.5309,
+        "pearson_r": -0.0879,
+        "loo_rho_min": -0.5714,
+        "loo_rho_max": 0.0357,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Belém",
+        "max_abs_delta_rho": 0.3095
+      },
+      {
+        "indicador": "SINISA2024_IAG0001",
+        "ano_taxa": 2024,
+        "tipo_taxa": "Taxa Pediatrica <5 (Censo 2022)",
+        "n": 8,
+        "spearman_rho": -0.2381,
+        "spearman_p": 0.5702,
+        "pearson_r": 0.2591,
+        "loo_rho_min": -0.6429,
+        "loo_rho_max": 0.0714,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Belém",
+        "max_abs_delta_rho": 0.4048
+      },
+      {
+        "indicador": "SINISA2024_IES0001_n5",
+        "ano_taxa": 2024,
+        "tipo_taxa": "Taxa Bruta 100k",
+        "n": 5,
+        "spearman_rho": -0.4,
+        "spearman_p": 0.5046,
+        "pearson_r": -0.4659,
+        "loo_rho_min": -1.0,
+        "loo_rho_max": 0.2,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Marituba",
+        "max_abs_delta_rho": 0.6
+      },
+      {
+        "indicador": "SINISA2024_IES0001_n5",
+        "ano_taxa": 2024,
+        "tipo_taxa": "Taxa SUS-Dep 100k",
+        "n": 5,
+        "spearman_rho": -0.2,
+        "spearman_p": 0.7471,
+        "pearson_r": -0.3015,
+        "loo_rho_min": -0.8,
+        "loo_rho_max": 0.2,
+        "loo_sign_flip": true,
+        "most_influential_municipality": "Marituba",
+        "max_abs_delta_rho": 0.6
+      },
+      {
+        "indicador": "SINISA2024_IES0001_n5",
+        "ano_taxa": 2024,
+        "tipo_taxa": "Taxa Pediatrica <5 (Censo 2022)",
+        "n": 5,
+        "spearman_rho": -0.5,
+        "spearman_p": 0.391,
+        "pearson_r": -0.0381,
+        "loo_rho_min": -0.8,
+        "loo_rho_max": 0.0,
+        "loo_sign_flip": false,
+        "most_influential_municipality": "Ananindeua",
+        "max_abs_delta_rho": 0.5
+      }
+    ]
+  },
+  "bloco4_missing_taxonomy_and_inmet": {
+    "counts_by_mechanism": {
+      "ausencia_estrutural": 112,
+      "indisponibilidade_de_estacao": 63,
+      "ausencia_de_declaracao": 44,
+      "falha_de_coleta": 2
+    },
+    "counts_by_municipality_missing_annual_cells": {
+      "Belém": 7,
+      "Ananindeua": 17,
+      "Marituba": 19,
+      "Benevides": 39,
+      "Santa Bárbara do Pará": 39,
+      "Santa Izabel do Pará": 39,
+      "Castanhal": 16,
+      "Barcarena": 35
+    },
+    "inmet_rmb_coverage_2025": {
+      "municipalities_with_station": "2/8 (25.0%: Belém A201, Castanhal A202)",
+      "population_covered_pct": 63.12,
+      "aih_res_covered_pct": 70.98,
+      "population_unmonitored_pct": 36.88,
+      "external_pa_top3_2026_status": [
+        {
+          "codigo": "A227",
+          "estacao": "SOURE",
+          "distancia_belem_km": 80.96,
+          "precip_completude_pct_2026": 0.0
+        },
+        {
+          "codigo": "A213",
+          "estacao": "TOME ACU",
+          "distancia_belem_km": 127.4,
+          "precip_completude_pct_2026": 99.95
+        },
+        {
+          "codigo": "A236",
+          "estacao": "CAMETA",
+          "distancia_belem_km": 140.83,
+          "precip_completude_pct_2026": 0.0
+        }
+      ]
+    }
+  },
+  "evidence_matrix": [
+    {
+      "eixo_analitico": "SIH-RD vs TabNet 2025 (fluxo hospitalar e lag 2024->2025)",
+      "escopo": "8 municipios RMB (RDPA2501..2609)",
+      "resultado_kw08_1": "8/8 MUNIC_MOV exatos; 7/8 MUNIC_RES exatos; 188 AIHs 2024->2025 em Belem",
+      "resultado_robustez_kw08_2": "Consistencia estrutural confirmada; diferenca de -4 AIHs em Belem isolada fora de MUNIC_MOV PA.",
+      "classificacao": "robusta",
+      "justificativa_metodologica": "Conferencia deterministica integral sobre 21 arquivos .dbc decodificados e conciliacao exata por DT_INTER."
+    },
+    {
+      "eixo_analitico": "Ruptura metodologica SNIS (IN056) -> SINISA (IES0001)",
+      "escopo": "RMB (especialmente Ananindeua e 3 municipios sem IES0001)",
+      "resultado_kw08_1": "Ananindeua 3.42% -> 37.39%; 3 municipios sem prestador declarado em GM 2024",
+      "resultado_robustez_kw08_2": "Formulas ACERTAR/Glossarios 2024 e GM 2024 confirmam que nao equivalencia e ausencia institucional sao estruturais.",
+      "classificacao": "robusta",
+      "justificativa_metodologica": "Evidencia documental primaria (Glossarios + GM 2024) e descontinuidade numerica observada sem imputacao."
+    },
+    {
+      "eixo_analitico": "Sazonalidade e tendencia secular de AIHs A00-A09 em Belem",
+      "escopo": "Belem mensal (n=66 meses, 2021-01..2026-06)",
+      "resultado_kw08_1": "Queda 2021->2025 e oscilacao sazonal",
+      "resultado_robustez_kw08_2": "Ljung-Box original p=0.0 (forte dependencia serial); STL+harmonicos+nivel explicam R2=0.5852.",
+      "classificacao": "robusta",
+      "justificativa_metodologica": "Decomposicao STL e testes ADF/Ljung-Box demonstram estrutura temporal forte nos dados de AIH de Belem."
+    },
+    {
+      "eixo_analitico": "Precipitacao A201 vs AIHs A00-A09 em Belem — Lag 0",
+      "escopo": "Belem mensal (n=58m KW-05 / n=64m KW-08)",
+      "resultado_kw08_1": "Spearman orig rho=0.348 (p=0.0074)",
+      "resultado_robustez_kw08_2": "Ajustado por tendencia+sazonalidade: rho=-0.0429 (MBB p=0.7746, CI=[-0.2794, 0.2002]); HAC=-2.62%/100mm (p=0.6099); GLSAR(2)=-5.05% (p=0.4173); 64m HAC=-3.88% (p=0.4018).",
+      "classificacao": "inconclusiva",
+      "justificativa_metodologica": "Avalia se a co-variacao sobrevive a tendencia secular, sazonalidade anual e erros autocorrelacionados (HAC/GLSAR/MBB), restrita a Belem."
+    },
+    {
+      "eixo_analitico": "Precipitacao A201 vs AIHs A00-A09 em Belem — Lag 1 (e Lags 2-3)",
+      "escopo": "Belem mensal (n=57..55m)",
+      "resultado_kw08_1": "Lag 1 orig rho=0.296 (p=0.0241)",
+      "resultado_robustez_kw08_2": "Lag 1 ajustado: rho=-0.0918 (MBB p=0.4618), HAC=-5.31% (p=0.4322), GLSAR(2) p=0.5874.",
+      "classificacao": "inconclusiva",
+      "justificativa_metodologica": "Sinal nao ajustado depende majoritariamente da sazonalidade comum e autocorrelacao; perda de forca apos ajuste."
+    },
+    {
+      "eixo_analitico": "Saneamento transversal vs Taxa AIH municipal (Censo 2022 e SINISA 2024)",
+      "escopo": "8 municipios RMB (ou n=5 em IES0001)",
+      "resultado_kw08_1": "Esgoto Censo22 rho=0.2857 (p=0.4927); Fossa rud. rho=0.5238",
+      "resultado_robustez_kw08_2": "LOO esgoto Censo22 oscila [-0.0714, 0.4643] (flip=True, influente=Benevides); SINISA IES0001 n=5 oscila [-1.0, 0.2] (flip=True); potencia n=8 para rho=0.50 e apenas 0.221.",
+      "classificacao": "inconclusiva",
+      "justificativa_metodologica": "Potencia estatistica muito baixa, alta sensibilidade a retirada de 1 municipio (inversao de sinal em LOO) e confundimento por acesso hospitalar."
+    },
+    {
+      "eixo_analitico": "Efeito climatico espacializado nos 6 municipios sem estacao INMET",
+      "escopo": "Ananindeua, Marituba, Benevides, Sta Barbara, Sta Izabel, Barcarena",
+      "resultado_kw08_1": "6/8 municipios sem dados INMET locais",
+      "resultado_robustez_kw08_2": "36.88% da populacao fora de Belem/Castanhal; A227 e A236 falharam (0% em 2026).",
+      "classificacao": "nao avaliavel",
+      "justificativa_metodologica": "Indisponibilidade fisica de estacoes locais (proibida extrapolacao espacial de A201/A202)."
+    },
+    {
+      "eixo_analitico": "Associacao hidrologica (vazao/cota fluvial ANA HydroWeb) vs AIHs",
+      "escopo": "8/8 municipios RMB",
+      "resultado_kw08_1": "Endpoints publicos ANA retornaram HTTP 401/404/500",
+      "resultado_robustez_kw08_2": "Zero observacoes hidrologicas adquiridas sem credenciais.",
+      "classificacao": "nao avaliavel",
+      "justificativa_metodologica": "Ausencia total de serie observada (bloqueio de acesso documentado em ana_availability_probe.json)."
+    }
+  ]
+}

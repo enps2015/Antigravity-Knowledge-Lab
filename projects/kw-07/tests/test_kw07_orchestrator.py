@@ -287,18 +287,25 @@ def test_10_clean_clone_first_use_without_data_kw07(tmp_path: Path) -> None:
         capture_output=True,
     )
 
-    # Replica alterações ainda não commitadas da KW-07 (código, docs, checklist), SEM data/kw-07/
-    shutil.copy2(root / "README.md", clone_dir / "README.md")
-    shutil.copytree(
-        root / "projects" / "kw-07",
-        clone_dir / "projects" / "kw-07",
-        ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", ".venv"),
-    )
-    shutil.copytree(root / "evaluations" / "kw-07", clone_dir / "evaluations" / "kw-07")
+    # Prepara cenário de primeiro uso sem sobrescrever diretórios já rastreados no HEAD
+    if not (clone_dir / "projects" / "kw-07").exists():
+        shutil.copytree(
+            root / "projects" / "kw-07",
+            clone_dir / "projects" / "kw-07",
+            ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", ".venv"),
+        )
+    if not (clone_dir / "evaluations" / "kw-07").exists():
+        shutil.copytree(root / "evaluations" / "kw-07", clone_dir / "evaluations" / "kw-07")
+    if (clone_dir / "data" / "kw-07").exists():
+        shutil.rmtree(clone_dir / "data" / "kw-07")
 
     # Prepara .venv symlinks locais e os 18 CSVs INMET (simulando ambiente pós-sync + pós-reidratação)
-    (clone_dir / "projects" / "kw-04" / ".venv").symlink_to(root / "projects" / "kw-04" / ".venv")
-    (clone_dir / "projects" / "kw-05" / ".venv").symlink_to(root / "projects" / "kw-05" / ".venv")
+    kw04_venv = clone_dir / "projects" / "kw-04" / ".venv"
+    kw05_venv = clone_dir / "projects" / "kw-05" / ".venv"
+    if not kw04_venv.exists():
+        kw04_venv.symlink_to(root / "projects" / "kw-04" / ".venv")
+    if not kw05_venv.exists():
+        kw05_venv.symlink_to(root / "projects" / "kw-05" / ".venv")
     for csv_path in sorted((root / "data" / "kw-04" / "raw").glob("inmet_A20*.csv")):
         shutil.copy2(csv_path, clone_dir / "data" / "kw-04" / "raw" / csv_path.name)
 

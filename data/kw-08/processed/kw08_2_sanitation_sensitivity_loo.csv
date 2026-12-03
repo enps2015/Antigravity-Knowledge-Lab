@@ -1,0 +1,112 @@
+indicador_saneamento,ano_desfecho,tipo_taxa,n_total,municipio_removido,cod_ibge_7_removido,rho_amostra_completa,p_amostra_completa,rho_sem_municipio,p_sem_municipio,delta_rho_loo,inversao_sinal
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Belém,1501402,-0.3333,0.4198,-0.3571,0.4316,-0.0238,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Ananindeua,1500800,-0.3333,0.4198,-0.3929,0.3833,-0.0595,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Marituba,1504422,-0.3333,0.4198,-0.2857,0.5345,0.0476,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Benevides,1501501,-0.3333,0.4198,-0.2143,0.6445,0.119,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Santa Bárbara do Pará,1506351,-0.3333,0.4198,0.0,1.0,0.3333,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Santa Izabel do Pará,1506500,-0.3333,0.4198,-0.75,0.0522,-0.4167,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Castanhal,1502400,-0.3333,0.4198,-0.3571,0.4316,-0.0238,False
+Censo2022_Agua_Rede,2025,Taxa Bruta 100k,8,Barcarena,1501303,-0.3333,0.4198,-0.2857,0.5345,0.0476,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Belém,1501402,-0.381,0.3518,-0.4286,0.3374,-0.0476,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Ananindeua,1500800,-0.381,0.3518,-0.4286,0.3374,-0.0476,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Marituba,1504422,-0.381,0.3518,-0.3571,0.4316,0.0238,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Benevides,1501501,-0.381,0.3518,-0.2857,0.5345,0.0952,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Santa Bárbara do Pará,1506351,-0.381,0.3518,-0.0714,0.879,0.3095,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Santa Izabel do Pará,1506500,-0.381,0.3518,-0.8214,0.0234,-0.4405,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Castanhal,1502400,-0.381,0.3518,-0.3571,0.4316,0.0238,False
+Censo2022_Agua_Rede,2025,Taxa SUS-Dep 100k,8,Barcarena,1501303,-0.381,0.3518,-0.2857,0.5345,0.0952,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Belém,1501402,-0.2857,0.4927,-0.4286,0.3374,-0.1429,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Ananindeua,1500800,-0.2857,0.4927,-0.2857,0.5345,0.0,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Marituba,1504422,-0.2857,0.4927,-0.3929,0.3833,-0.1071,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Benevides,1501501,-0.2857,0.4927,-0.1786,0.7017,0.1071,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Santa Bárbara do Pará,1506351,-0.2857,0.4927,-0.1429,0.7599,0.1429,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Santa Izabel do Pará,1506500,-0.2857,0.4927,-0.4643,0.2939,-0.1786,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Castanhal,1502400,-0.2857,0.4927,-0.2857,0.5345,0.0,False
+Censo2022_Agua_Rede,2025,Taxa Pediatrica <5 (Censo 2022),8,Barcarena,1501303,-0.2857,0.4927,-0.0714,0.879,0.2143,False
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Belém,1501402,0.2857,0.4927,0.3571,0.4316,0.0714,False
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Ananindeua,1500800,0.2857,0.4927,0.3571,0.4316,0.0714,False
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Marituba,1504422,0.2857,0.4927,0.3571,0.4316,0.0714,False
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Benevides,1501501,0.2857,0.4927,-0.0714,0.879,-0.3571,True
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Santa Bárbara do Pará,1506351,0.2857,0.4927,-0.0714,0.879,-0.3571,True
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Santa Izabel do Pará,1506500,0.2857,0.4927,0.4643,0.2939,0.1786,False
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Castanhal,1502400,0.2857,0.4927,0.4286,0.3374,0.1429,False
+Censo2022_Esgoto_Ligado,2025,Taxa Bruta 100k,8,Barcarena,1501303,0.2857,0.4927,0.4286,0.3374,0.1429,False
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Belém,1501402,0.2619,0.5309,0.3214,0.4821,0.0595,False
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Ananindeua,1500800,0.2619,0.5309,0.3214,0.4821,0.0595,False
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Marituba,1504422,0.2619,0.5309,0.3214,0.4821,0.0595,False
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Benevides,1501501,0.2619,0.5309,-0.1071,0.8192,-0.369,True
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Santa Bárbara do Pará,1506351,0.2619,0.5309,-0.1071,0.8192,-0.369,True
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Santa Izabel do Pará,1506500,0.2619,0.5309,0.4286,0.3374,0.1667,False
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Castanhal,1502400,0.2619,0.5309,0.4286,0.3374,0.1667,False
+Censo2022_Esgoto_Ligado,2025,Taxa SUS-Dep 100k,8,Barcarena,1501303,0.2619,0.5309,0.4286,0.3374,0.1667,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Belém,1501402,0.4286,0.2894,0.1429,0.7599,-0.2857,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Ananindeua,1500800,0.4286,0.2894,0.4643,0.2939,0.0357,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Marituba,1504422,0.4286,0.2894,0.6429,0.1194,0.2143,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Benevides,1501501,0.4286,0.2894,0.2143,0.6445,-0.2143,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Santa Bárbara do Pará,1506351,0.4286,0.2894,0.3571,0.4316,-0.0714,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Santa Izabel do Pará,1506500,0.4286,0.2894,0.5,0.2532,0.0714,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Castanhal,1502400,0.4286,0.2894,0.5357,0.2152,0.1071,False
+Censo2022_Esgoto_Ligado,2025,Taxa Pediatrica <5 (Censo 2022),8,Barcarena,1501303,0.4286,0.2894,0.5,0.2532,0.0714,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Belém,1501402,0.5238,0.1827,0.5714,0.1802,0.0476,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Ananindeua,1500800,0.5238,0.1827,0.5714,0.1802,0.0476,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Marituba,1504422,0.5238,0.1827,0.6786,0.0938,0.1548,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Benevides,1501501,0.5238,0.1827,0.6786,0.0938,0.1548,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Santa Bárbara do Pará,1506351,0.5238,0.1827,0.2857,0.5345,-0.2381,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Santa Izabel do Pará,1506500,0.5238,0.1827,0.2857,0.5345,-0.2381,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Castanhal,1502400,0.5238,0.1827,0.6429,0.1194,0.119,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Bruta 100k,8,Barcarena,1501303,0.5238,0.1827,0.3929,0.3833,-0.131,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Belém,1501402,0.5952,0.1195,0.6786,0.0938,0.0833,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Ananindeua,1500800,0.5952,0.1195,0.6786,0.0938,0.0833,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Marituba,1504422,0.5952,0.1195,0.75,0.0522,0.1548,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Benevides,1501501,0.5952,0.1195,0.75,0.0522,0.1548,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Santa Bárbara do Pará,1506351,0.5952,0.1195,0.3929,0.3833,-0.2024,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Santa Izabel do Pará,1506500,0.5952,0.1195,0.3929,0.3833,-0.2024,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Castanhal,1502400,0.5952,0.1195,0.6429,0.1194,0.0476,False
+Censo2022_Fossa_Rudimentar,2025,Taxa SUS-Dep 100k,8,Barcarena,1501303,0.5952,0.1195,0.3929,0.3833,-0.2024,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Belém,1501402,0.0476,0.9108,0.3929,0.3833,0.3452,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Ananindeua,1500800,0.0476,0.9108,0.0357,0.9394,-0.0119,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Marituba,1504422,0.0476,0.9108,0.1786,0.7017,0.131,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Benevides,1501501,0.0476,0.9108,0.1786,0.7017,0.131,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Santa Bárbara do Pará,1506351,0.0476,0.9108,-0.1071,0.8192,-0.1548,True
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Santa Izabel do Pará,1506500,0.0476,0.9108,-0.1786,0.7017,-0.2262,True
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Castanhal,1502400,0.0476,0.9108,0.0357,0.9394,-0.0119,False
+Censo2022_Fossa_Rudimentar,2025,Taxa Pediatrica <5 (Censo 2022),8,Barcarena,1501303,0.0476,0.9108,-0.1786,0.7017,-0.2262,True
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Belém,1501402,-0.4048,0.3199,-0.5714,0.1802,-0.1667,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Ananindeua,1500800,-0.4048,0.3199,-0.5,0.2532,-0.0952,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Marituba,1504422,-0.4048,0.3199,-0.5,0.2532,-0.0952,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Benevides,1501501,-0.4048,0.3199,-0.1786,0.7017,0.2262,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Santa Bárbara do Pará,1506351,-0.4048,0.3199,-0.3214,0.4821,0.0833,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Santa Izabel do Pará,1506500,-0.4048,0.3199,-0.4643,0.2939,-0.0595,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Castanhal,1502400,-0.4048,0.3199,-0.2143,0.6445,0.1905,False
+SINISA2024_IAG0001,2024,Taxa Bruta 100k,8,Barcarena,1501303,-0.4048,0.3199,-0.4286,0.3374,-0.0238,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Belém,1501402,-0.2619,0.5309,-0.5714,0.1802,-0.3095,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Ananindeua,1500800,-0.2619,0.5309,-0.3214,0.4821,-0.0595,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Marituba,1504422,-0.2619,0.5309,-0.3214,0.4821,-0.0595,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Benevides,1501501,-0.2619,0.5309,0.0357,0.9394,0.2976,True
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Santa Bárbara do Pará,1506351,-0.2619,0.5309,-0.1429,0.7599,0.119,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Santa Izabel do Pará,1506500,-0.2619,0.5309,-0.2857,0.5345,-0.0238,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Castanhal,1502400,-0.2619,0.5309,-0.2143,0.6445,0.0476,False
+SINISA2024_IAG0001,2024,Taxa SUS-Dep 100k,8,Barcarena,1501303,-0.2619,0.5309,-0.25,0.5887,0.0119,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Belém,1501402,-0.2381,0.5702,-0.6429,0.1194,-0.4048,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Ananindeua,1500800,-0.2381,0.5702,-0.2857,0.5345,-0.0476,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Marituba,1504422,-0.2381,0.5702,-0.2857,0.5345,-0.0476,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Benevides,1501501,-0.2381,0.5702,0.0714,0.879,0.3095,True
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Santa Bárbara do Pará,1506351,-0.2381,0.5702,-0.1429,0.7599,0.0952,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Santa Izabel do Pará,1506500,-0.2381,0.5702,-0.25,0.5887,-0.0119,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Castanhal,1502400,-0.2381,0.5702,-0.0714,0.879,0.1667,False
+SINISA2024_IAG0001,2024,Taxa Pediatrica <5 (Censo 2022),8,Barcarena,1501303,-0.2381,0.5702,-0.25,0.5887,-0.0119,False
+SINISA2024_IES0001_n5,2024,Taxa Bruta 100k,5,Belém,1501402,-0.4,0.5046,-0.4,0.6,0.0,False
+SINISA2024_IES0001_n5,2024,Taxa Bruta 100k,5,Ananindeua,1500800,-0.4,0.5046,-0.4,0.6,0.0,False
+SINISA2024_IES0001_n5,2024,Taxa Bruta 100k,5,Marituba,1504422,-0.4,0.5046,-1.0,0.0,-0.6,False
+SINISA2024_IES0001_n5,2024,Taxa Bruta 100k,5,Castanhal,1502400,-0.4,0.5046,0.2,0.8,0.6,True
+SINISA2024_IES0001_n5,2024,Taxa Bruta 100k,5,Barcarena,1501303,-0.4,0.5046,-0.4,0.6,0.0,False
+SINISA2024_IES0001_n5,2024,Taxa SUS-Dep 100k,5,Belém,1501402,-0.2,0.7471,-0.4,0.6,-0.2,False
+SINISA2024_IES0001_n5,2024,Taxa SUS-Dep 100k,5,Ananindeua,1500800,-0.2,0.7471,0.0,1.0,0.2,False
+SINISA2024_IES0001_n5,2024,Taxa SUS-Dep 100k,5,Marituba,1504422,-0.2,0.7471,-0.8,0.2,-0.6,False
+SINISA2024_IES0001_n5,2024,Taxa SUS-Dep 100k,5,Castanhal,1502400,-0.2,0.7471,0.2,0.8,0.4,True
+SINISA2024_IES0001_n5,2024,Taxa SUS-Dep 100k,5,Barcarena,1501303,-0.2,0.7471,0.0,1.0,0.2,False
+SINISA2024_IES0001_n5,2024,Taxa Pediatrica <5 (Censo 2022),5,Belém,1501402,-0.5,0.391,-0.8,0.2,-0.3,False
+SINISA2024_IES0001_n5,2024,Taxa Pediatrica <5 (Censo 2022),5,Ananindeua,1500800,-0.5,0.391,0.0,1.0,0.5,False
+SINISA2024_IES0001_n5,2024,Taxa Pediatrica <5 (Censo 2022),5,Marituba,1504422,-0.5,0.391,-0.8,0.2,-0.3,False
+SINISA2024_IES0001_n5,2024,Taxa Pediatrica <5 (Censo 2022),5,Castanhal,1502400,-0.5,0.391,-0.4,0.6,0.1,False
+SINISA2024_IES0001_n5,2024,Taxa Pediatrica <5 (Censo 2022),5,Barcarena,1501303,-0.5,0.391,-0.4,0.6,0.1,False

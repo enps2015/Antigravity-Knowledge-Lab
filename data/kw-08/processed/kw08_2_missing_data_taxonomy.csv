@@ -1,0 +1,222 @@
+cod_ibge_7,municipio,variavel,fonte,ano,periodo,tipo_ausencia,detalhe
+1501402,Belém,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1501402,Belém,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501402,Belém,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501402,Belém,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501402,Belém,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501402,Belém,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501402,Belém,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2017,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2018,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2019,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2020,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2024,2024 (SINISA Ref2024),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1500800,Ananindeua,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1500800,Ananindeua,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2025,2025 (Completo),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1500800,Ananindeua,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1500800,Ananindeua,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1500800,Ananindeua,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1500800,Ananindeua,precipitacao,INMET_AUSENTE,2026,2026 (Parcial),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial propria; estacoes PA mais proximas externas avaliadas apenas em sensibilidade
+1504422,Marituba,coleta_esgoto,SNIS_AE_IN056,2017,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1504422,Marituba,tratamento_esgoto,SNIS_AE_IN046,2017,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1504422,Marituba,precipitacao,INMET_AUSENTE,2017,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2018,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2019,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2020,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,precipitacao,INMET_AUSENTE,2024,2024 (SINISA Ref2024),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1504422,Marituba,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1504422,Marituba,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1504422,Marituba,precipitacao,INMET_AUSENTE,2025,2025 (Completo),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1504422,Marituba,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1504422,Marituba,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1504422,Marituba,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1504422,Marituba,precipitacao,INMET_AUSENTE,2026,2026 (Parcial),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial propria; estacoes PA mais proximas externas avaliadas apenas em sensibilidade
+1501501,Benevides,abastecimento_agua,SNIS_AE_IN055,2017,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501501,Benevides,coleta_esgoto,SNIS_AE_IN056,2017,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501501,Benevides,tratamento_esgoto,SNIS_AE_IN046,2017,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501501,Benevides,precipitacao,INMET_AUSENTE,2017,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,SNIS_AE_IN055,2018,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS)
+1501501,Benevides,coleta_esgoto,SNIS_AE_IN056,2018,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1501501,Benevides,tratamento_esgoto,SNIS_AE_IN046,2018,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501501,Benevides,precipitacao,INMET_AUSENTE,2018,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,SNIS_AE_IN055,2019,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501501,Benevides,coleta_esgoto,SNIS_AE_IN056,2019,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501501,Benevides,tratamento_esgoto,SNIS_AE_IN046,2019,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501501,Benevides,precipitacao,INMET_AUSENTE,2019,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,SNIS_AE_IN055,2020,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_SIMPLIFICADA)
+1501501,Benevides,coleta_esgoto,SNIS_AE_IN056,2020,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_SIMPLIFICADA)
+1501501,Benevides,tratamento_esgoto,SNIS_AE_IN046,2020,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501501,Benevides,precipitacao,INMET_AUSENTE,2020,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,SNIS_AE_IN055,2021,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS)
+1501501,Benevides,coleta_esgoto,SNIS_AE_IN056,2021,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1501501,Benevides,tratamento_esgoto,SNIS_AE_IN046,2021,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501501,Benevides,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,SNIS_AE_IN055,2022,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_SIMPLIFICADA)
+1501501,Benevides,coleta_esgoto,SNIS_AE_IN056,2022,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_SIMPLIFICADA)
+1501501,Benevides,tratamento_esgoto,SNIS_AE_IN046,2022,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501501,Benevides,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1501501,Benevides,coleta_esgoto,SINISA_ESGOTO_IES0001,2023,2023 (Transicao SINISA),ausencia_de_declaracao,GM 2024 declara inexistencia de prestador de esgotamento sanitario (nao imputar 0%)
+1501501,Benevides,tratamento_esgoto,SINISA_ESGOTO_IES2003,2023,2023 (Transicao SINISA),ausencia_estrutural,Municipio sem modulo de esgoto declarado no SINISA
+1501501,Benevides,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,coleta_esgoto,SINISA_ESGOTO_IES0001,2024,2024 (SINISA Ref2024),ausencia_de_declaracao,GM 2024 declara inexistencia de prestador de esgotamento sanitario (nao imputar 0%)
+1501501,Benevides,tratamento_esgoto,SINISA_ESGOTO_IES2003,2024,2024 (SINISA Ref2024),ausencia_estrutural,Municipio sem modulo de esgoto declarado no SINISA
+1501501,Benevides,precipitacao,INMET_AUSENTE,2024,2024 (SINISA Ref2024),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501501,Benevides,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501501,Benevides,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501501,Benevides,precipitacao,INMET_AUSENTE,2025,2025 (Completo),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501501,Benevides,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501501,Benevides,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501501,Benevides,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501501,Benevides,precipitacao,INMET_AUSENTE,2026,2026 (Parcial),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial propria; estacoes PA mais proximas externas avaliadas apenas em sensibilidade
+1506351,Santa Bárbara do Pará,abastecimento_agua,SNIS_AE_IN055,2017,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SNIS_AE_IN056,2017,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SNIS_AE_IN046,2017,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2017,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,SNIS_AE_IN055,2018,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SNIS_AE_IN056,2018,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SNIS_AE_IN046,2018,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2018,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,SNIS_AE_IN055,2019,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SNIS_AE_IN056,2019,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SNIS_AE_IN046,2019,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2019,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,SNIS_AE_IN055,2020,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SNIS_AE_IN056,2020,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SNIS_AE_IN046,2020,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2020,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,SNIS_AE_IN055,2021,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SNIS_AE_IN056,2021,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SNIS_AE_IN046,2021,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,SNIS_AE_IN055,2022,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SNIS_AE_IN056,2022,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SNIS_AE_IN046,2022,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SINISA_ESGOTO_IES0001,2023,2023 (Transicao SINISA),ausencia_de_declaracao,GM 2024 declara inexistencia de prestador de esgotamento sanitario (nao imputar 0%)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SINISA_ESGOTO_IES2003,2023,2023 (Transicao SINISA),ausencia_estrutural,Municipio sem modulo de esgoto declarado no SINISA
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,coleta_esgoto,SINISA_ESGOTO_IES0001,2024,2024 (SINISA Ref2024),ausencia_de_declaracao,GM 2024 declara inexistencia de prestador de esgotamento sanitario (nao imputar 0%)
+1506351,Santa Bárbara do Pará,tratamento_esgoto,SINISA_ESGOTO_IES2003,2024,2024 (SINISA Ref2024),ausencia_estrutural,Municipio sem modulo de esgoto declarado no SINISA
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2024,2024 (SINISA Ref2024),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1506351,Santa Bárbara do Pará,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1506351,Santa Bárbara do Pará,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2025,2025 (Completo),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506351,Santa Bárbara do Pará,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1506351,Santa Bárbara do Pará,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1506351,Santa Bárbara do Pará,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1506351,Santa Bárbara do Pará,precipitacao,INMET_AUSENTE,2026,2026 (Parcial),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial propria; estacoes PA mais proximas externas avaliadas apenas em sensibilidade
+1506500,Santa Izabel do Pará,abastecimento_agua,SNIS_AE_IN055,2017,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506500,Santa Izabel do Pará,coleta_esgoto,SNIS_AE_IN056,2017,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SNIS_AE_IN046,2017,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2017,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,SNIS_AE_IN055,2018,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS)
+1506500,Santa Izabel do Pará,coleta_esgoto,SNIS_AE_IN056,2018,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SNIS_AE_IN046,2018,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2018,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,SNIS_AE_IN055,2019,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS)
+1506500,Santa Izabel do Pará,coleta_esgoto,SNIS_AE_IN056,2019,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SNIS_AE_IN046,2019,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2019,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,SNIS_AE_IN055,2020,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_SIMPLIFICADA)
+1506500,Santa Izabel do Pará,coleta_esgoto,SNIS_AE_IN056,2020,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_SIMPLIFICADA)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SNIS_AE_IN046,2020,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2020,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,SNIS_AE_IN055,2021,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS)
+1506500,Santa Izabel do Pará,coleta_esgoto,SNIS_AE_IN056,2021,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SNIS_AE_IN046,2021,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,SNIS_AE_IN055,2022,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_SIMPLIFICADA)
+1506500,Santa Izabel do Pará,coleta_esgoto,SNIS_AE_IN056,2022,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_SIMPLIFICADA)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SNIS_AE_IN046,2022,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1506500,Santa Izabel do Pará,coleta_esgoto,SINISA_ESGOTO_IES0001,2023,2023 (Transicao SINISA),ausencia_de_declaracao,GM 2024 declara inexistencia de prestador de esgotamento sanitario (nao imputar 0%)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SINISA_ESGOTO_IES2003,2023,2023 (Transicao SINISA),ausencia_estrutural,Municipio sem modulo de esgoto declarado no SINISA
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,coleta_esgoto,SINISA_ESGOTO_IES0001,2024,2024 (SINISA Ref2024),ausencia_de_declaracao,GM 2024 declara inexistencia de prestador de esgotamento sanitario (nao imputar 0%)
+1506500,Santa Izabel do Pará,tratamento_esgoto,SINISA_ESGOTO_IES2003,2024,2024 (SINISA Ref2024),ausencia_estrutural,Municipio sem modulo de esgoto declarado no SINISA
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2024,2024 (SINISA Ref2024),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1506500,Santa Izabel do Pará,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1506500,Santa Izabel do Pará,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2025,2025 (Completo),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1506500,Santa Izabel do Pará,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1506500,Santa Izabel do Pará,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1506500,Santa Izabel do Pará,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1506500,Santa Izabel do Pará,precipitacao,INMET_AUSENTE,2026,2026 (Parcial),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial propria; estacoes PA mais proximas externas avaliadas apenas em sensibilidade
+1502400,Castanhal,coleta_esgoto,SNIS_AE_IN056,2017,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1502400,Castanhal,tratamento_esgoto,SNIS_AE_IN046,2017,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1502400,Castanhal,coleta_esgoto,SNIS_AE_IN056,2018,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1502400,Castanhal,tratamento_esgoto,SNIS_AE_IN046,2018,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1502400,Castanhal,coleta_esgoto,SNIS_AE_IN056,2019,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1502400,Castanhal,tratamento_esgoto,SNIS_AE_IN046,2019,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1502400,Castanhal,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1502400,Castanhal,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1502400,Castanhal,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1502400,Castanhal,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1502400,Castanhal,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1502400,Castanhal,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1502400,Castanhal,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1502400,Castanhal,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1502400,Castanhal,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1502400,Castanhal,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501303,Barcarena,abastecimento_agua,SNIS_AE_IN055,2017,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,coleta_esgoto,SNIS_AE_IN056,2017,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,tratamento_esgoto,SNIS_AE_IN046,2017,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2017,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,SNIS_AE_IN055,2018,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS)
+1501303,Barcarena,coleta_esgoto,SNIS_AE_IN056,2018,2017-2022 (SNIS),ausencia_estrutural,Sem prestacao declarada ou sem IN056 no SNIS (SNIS)
+1501303,Barcarena,tratamento_esgoto,SNIS_AE_IN046,2018,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2018,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,SNIS_AE_IN055,2019,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,coleta_esgoto,SNIS_AE_IN056,2019,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,tratamento_esgoto,SNIS_AE_IN046,2019,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2019,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,SNIS_AE_IN055,2020,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,coleta_esgoto,SNIS_AE_IN056,2020,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,tratamento_esgoto,SNIS_AE_IN046,2020,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2020,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,SNIS_AE_IN055,2021,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,coleta_esgoto,SNIS_AE_IN056,2021,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,tratamento_esgoto,SNIS_AE_IN046,2021,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2021,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,SNIS_AE_IN055,2022,2017-2022 (SNIS),ausencia_de_declaracao,Municipio ausente ou simplificado sem IN055 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,coleta_esgoto,SNIS_AE_IN056,2022,2017-2022 (SNIS),ausencia_de_declaracao,Sem prestacao declarada ou sem IN056 no SNIS (SNIS_AUSENTE_MUNICIPIO)
+1501303,Barcarena,tratamento_esgoto,SNIS_AE_IN046,2022,2017-2022 (SNIS),ausencia_estrutural,Sem declaracao de esgoto tratado no SNIS
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2022,2017-2022 (SNIS),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,populacao,AUSENTE_IBGE_2023_NAO_PUBLICADO,2023,2023 (Transicao SINISA),ausencia_estrutural,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2023,2023 (Transicao SINISA),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2024,2024 (SINISA Ref2024),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501303,Barcarena,coleta_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501303,Barcarena,tratamento_esgoto,AUSENTE,2025,2025 (Completo),ausencia_estrutural,SINISA ano-ref 2025 ainda nao publicado
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2025,2025 (Completo),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)
+1501303,Barcarena,abastecimento_agua,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501303,Barcarena,coleta_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501303,Barcarena,tratamento_esgoto,AUSENTE,2026,2026 (Parcial),ausencia_estrutural,SINISA ano-ref 2026 ainda nao publicado
+1501303,Barcarena,precipitacao,INMET_AUSENTE,2026,2026 (Parcial),indisponibilidade_de_estacao,Municipio sem estacao INMET oficial propria; estacoes PA mais proximas externas avaliadas apenas em sensibilidade
+1501402,Belém,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1500800,Ananindeua,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1504422,Marituba,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1501501,Benevides,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1506351,Santa Bárbara do Pará,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1506500,Santa Izabel do Pará,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1502400,Castanhal,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1501303,Barcarena,ana_hidrologia_vazao_cota,ANA/SNIRH,2017-2026,Todo o painel,ausencia_estrutural,Endpoints publicos retornaram HTTP 401/404/500 sem autenticacao.
+1501402,Belém,precipitacao_mensal_a201,INMET_A201,2022-06,Mensal Belem 2021-2025,falha_de_coleta,Completude horaria < 80% no mes (portao de qualidade KW-04/KW-05).
+1501402,Belém,precipitacao_mensal_a201,INMET_A201,2025-12,Mensal Belem 2021-2025,falha_de_coleta,Completude horaria < 80% no mes (portao de qualidade KW-04/KW-05).

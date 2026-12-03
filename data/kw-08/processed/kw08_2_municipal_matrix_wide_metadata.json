@@ -1,0 +1,217 @@
+{
+  "mission": "KW-08.2",
+  "block": "B1",
+  "audited_file": "data/kw-08/processed/kw08_1_municipal_scientific_matrix.csv",
+  "audited_file_sha256": "49c89ea4aa0d0f9b1ad58dd699c5250a306ee299d5c33513bac8f5be76926755",
+  "long_rows": 640,
+  "wide_rows": 80,
+  "unique_municipalities": 8,
+  "years_covered": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "variables_count": 8,
+  "duplicate_composite_keys": 0,
+  "independent_observations_warning": "As 640 linhas da matriz long NAO representam 640 observacoes independentes: sao 8 unidades municipais observadas longitudinalmente em 10 anos e 8 conceitos/variaveis.",
+  "missing_vs_zero_audit": {
+    "missing_cells_total": 211,
+    "explicit_zero_cells_total": 21,
+    "explicit_zero_variables": {
+      "internacoes_a00_a09_local_atendimento": 20,
+      "internacoes_a00_a09_residencia": 1
+    },
+    "strict_null_vs_zero_consistency": true
+  },
+  "variable_metadata": {
+    "abastecimento_agua": {
+      "total_rows": 80,
+      "observed_count": 40,
+      "missing_count": 40,
+      "explicit_zero_count": 0,
+      "units": [
+        "%"
+      ],
+      "systems": [
+        "NAO_PUBLICADO",
+        "SINISA",
+        "SNIS"
+      ],
+      "sources": [
+        "AUSENTE",
+        "SINISA_AGUA_IAG0001",
+        "SNIS_AE_IN055"
+      ],
+      "comparabilities": [
+        "equivalente_intra_snis",
+        "indeterminado",
+        "parcialmente equivalente vs IN055"
+      ]
+    },
+    "cobertura_variaveis_pct": {
+      "total_rows": 80,
+      "observed_count": 80,
+      "missing_count": 0,
+      "explicit_zero_count": 0,
+      "units": [
+        "% (de 7 variaveis)"
+      ],
+      "systems": [
+        "IARA_AUDIT"
+      ],
+      "sources": [
+        "KW08_1_AUDITORIA"
+      ],
+      "comparabilities": [
+        "equivalente"
+      ]
+    },
+    "coleta_esgoto": {
+      "total_rows": 80,
+      "observed_count": 30,
+      "missing_count": 50,
+      "explicit_zero_count": 0,
+      "units": [
+        "%"
+      ],
+      "systems": [
+        "NAO_PUBLICADO",
+        "SINISA",
+        "SNIS"
+      ],
+      "sources": [
+        "AUSENTE",
+        "SINISA_ESGOTO_IES0001",
+        "SNIS_AE_IN056"
+      ],
+      "comparabilities": [
+        "equivalente_intra_snis",
+        "indeterminado",
+        "nao equivalente vs IN056"
+      ]
+    },
+    "internacoes_a00_a09_local_atendimento": {
+      "total_rows": 80,
+      "observed_count": 80,
+      "missing_count": 0,
+      "explicit_zero_count": 20,
+      "units": [
+        "AIHs (internacoes)"
+      ],
+      "systems": [
+        "SIH_RD_DBC",
+        "SIH_TABNET"
+      ],
+      "sources": [
+        "DATASUS_SIH_RD_DBC_CMPT",
+        "DATASUS_TABNET_NIPA_ATEND"
+      ],
+      "comparabilities": [
+        "equivalente_intra_tabnet",
+        "parcialmente equivalente (competencia parcial 9 meses em RDPA)"
+      ]
+    },
+    "internacoes_a00_a09_residencia": {
+      "total_rows": 80,
+      "observed_count": 80,
+      "missing_count": 0,
+      "explicit_zero_count": 1,
+      "units": [
+        "AIHs (internacoes)"
+      ],
+      "systems": [
+        "SIH_RD_DBC",
+        "SIH_TABNET"
+      ],
+      "sources": [
+        "DATASUS_SIH_RD_DBC_CMPT",
+        "DATASUS_TABNET_NRPA_ATEND"
+      ],
+      "comparabilities": [
+        "equivalente_intra_tabnet",
+        "parcialmente equivalente (competencia parcial 9 meses em RDPA)"
+      ]
+    },
+    "populacao": {
+      "total_rows": 80,
+      "observed_count": 72,
+      "missing_count": 8,
+      "explicit_zero_count": 0,
+      "units": [
+        "habitantes"
+      ],
+      "systems": [
+        "AUSENTE_IBGE_2023",
+        "CENSO_2022",
+        "POS_CENSO_2022",
+        "PRE_CENSO_2022"
+      ],
+      "sources": [
+        "AUSENTE_IBGE_2023_NAO_PUBLICADO",
+        "IBGE_EST_POP2026_20261029",
+        "IBGE_SIDRA_4714_CENSO_2022",
+        "IBGE_SIDRA_6579_POS_CENSO",
+        "IBGE_SIDRA_6579_PRE_CENSO"
+      ],
+      "comparabilities": [
+        "ausente_sem_imputacao",
+        "censo_demografico",
+        "estimativa_pos_censo",
+        "estimativa_pre_censo_quebra_2022"
+      ]
+    },
+    "precipitacao": {
+      "total_rows": 80,
+      "observed_count": 17,
+      "missing_count": 63,
+      "explicit_zero_count": 0,
+      "units": [
+        "mm"
+      ],
+      "systems": [
+        "INMET"
+      ],
+      "sources": [
+        "INMET_A201",
+        "INMET_A202",
+        "INMET_AUSENTE"
+      ],
+      "comparabilities": [
+        "parcial_nao_comparavel_com_total_anual",
+        "sem_estacao_no_municipio",
+        "valido_>=80pct"
+      ]
+    },
+    "tratamento_esgoto": {
+      "total_rows": 80,
+      "observed_count": 30,
+      "missing_count": 50,
+      "explicit_zero_count": 0,
+      "units": [
+        "%"
+      ],
+      "systems": [
+        "NAO_PUBLICADO",
+        "SINISA",
+        "SNIS"
+      ],
+      "sources": [
+        "AUSENTE",
+        "SINISA_ESGOTO_IES2003",
+        "SNIS_AE_IN046"
+      ],
+      "comparabilities": [
+        "equivalente_intra_snis",
+        "indeterminado",
+        "parcialmente equivalente vs IN046"
+      ]
+    }
+  }
+}

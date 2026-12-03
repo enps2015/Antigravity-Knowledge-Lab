@@ -1,0 +1,70 @@
+{
+  "mission": "KW-08.5/KW-08.6",
+  "reference_date": "2026-12-03",
+  "k_min_threshold": 5,
+  "local_only_excluded_from_git": {
+    "individual_sih_rd_csvs": [
+      "data/kw-08/interim/sih_rd_pa_rmb_a00_a09_2025_2026.csv",
+      "data/kw-08/processed/kw08_1_sih_2024_in_2025_lag.csv",
+      "data/kw-08/processed/kw08_4_sih_rd_excluded_177_nonresidents.csv"
+    ],
+    "detailed_aggregates_with_small_cells": [
+      "data/kw-08/processed/kw08_3_sih_epi_characterization.csv",
+      "data/kw-08/processed/kw08_3_sih_cid10_subgroups.csv",
+      "data/kw-08/processed/kw08_4_epi_audit_check.csv",
+      "knowledge/kw-08/figures/fig09_sih_epi_profile_cid10_age_sex.svg"
+    ],
+    "cross_artifact_risk_originals": [
+      "data/kw-08/processed/kw08_1_exploratory_stats.json",
+      "data/kw-08/processed/kw08_3_strategy_summary.json",
+      "data/kw-08/processed/kw08_4_validation_summary.json",
+      "data/kw-08/processed/kw08_4_sih_rd_reconciliation_bridge.csv"
+    ]
+  },
+  "public_safe_outputs": [
+    "data/kw-08/processed/kw08_5_sih_epi_characterization_public.csv",
+    "data/kw-08/processed/kw08_5_sih_cid10_subgroups_public.csv",
+    "data/kw-08/processed/kw08_5_epi_audit_check_public.csv",
+    "data/kw-08/processed/kw08_5_sih_2024_in_2025_lag_summary_public.csv",
+    "data/kw-08/processed/kw08_5_sih_rd_reconciliation_bridge_public.csv",
+    "data/kw-08/processed/kw08_5_exploratory_stats_public.json",
+    "data/kw-08/processed/kw08_5_strategy_summary_public.json",
+    "data/kw-08/processed/kw08_5_validation_summary_public.json",
+    "knowledge/kw-08/figures/fig09_sih_epi_profile_cid10_age_sex_public.svg",
+    "data/kw-08/processed/kw08_5_disclosure_control_log.json"
+  ],
+  "sdc_operations_summary": {
+    "epi_characterization_public": {
+      "primary": 1,
+      "complementary": 1,
+      "regrouped_rows": 4
+    },
+    "cid10_subgroups_public": {
+      "primary_obitos": 4,
+      "complementary_obitos": 2,
+      "regrouped_rows": 2,
+      "suppressed_proportions": 12
+    },
+    "epi_audit_check_public": {
+      "primary": 1,
+      "complementary": 1,
+      "regrouped": 2
+    },
+    "lag_summary_public_rows": 5,
+    "cross_artifact_sanitized": {
+      "bridge_public_rows": 25
+    },
+    "verified_public_row_counts": {
+      "kw08_5_sih_epi_characterization_public.csv": 87,
+      "kw08_5_sih_cid10_subgroups_public.csv": 8,
+      "kw08_5_epi_audit_check_public.csv": 30,
+      "kw08_5_sih_2024_in_2025_lag_summary_public.csv": 5,
+      "kw08_5_sih_rd_reconciliation_bridge_public.csv": 25
+    },
+    "cross_artifact_proportion_reconstruction_leaks": 0,
+    "reconstructible_small_cells_count": 0
+  },
+  "residual_cross_file_notes": [
+    "Series anuais/mensais municipais de iara_panel_v2_rmb_2017_2026.csv e sih_rd_pa_cobertura_competencia_municipio.csv permanecem preservadas por equivalerem diretamente aos tabulados publicos TABNET ja versionados em KW-04/KW-05 (sem sexo, idade detalhada, CID especifico ou datas diarias)."
+  ]
+}

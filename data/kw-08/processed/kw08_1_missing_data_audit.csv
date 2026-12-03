@@ -1,0 +1,72 @@
+variavel,ano_referencia,n_municipios_total,n_observados,n_ausentes,municipios_ausentes,ano_incompleto,mecanismo_vies_provavel
+abastecimento_agua,2017,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+abastecimento_agua,2018,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+abastecimento_agua,2019,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+abastecimento_agua,2020,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+abastecimento_agua,2021,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+abastecimento_agua,2022,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+abastecimento_agua,2023,8,8,0,NENHUM,False,Completo na RMB
+abastecimento_agua,2024,8,8,0,NENHUM,False,Completo na RMB
+abastecimento_agua,2025,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,SINISA ano-ref 2025 ainda nao publicado
+abastecimento_agua,2026,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,True,SINISA ano-ref 2026 ainda nao publicado
+coleta_esgoto,2017,8,2,6,Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+coleta_esgoto,2018,8,3,5,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+coleta_esgoto,2019,8,3,5,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+coleta_esgoto,2020,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+coleta_esgoto,2021,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+coleta_esgoto,2022,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+coleta_esgoto,2023,8,5,3,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará,False,NA
+coleta_esgoto,2024,8,5,3,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará,False,NA
+coleta_esgoto,2025,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,SINISA ano-ref 2025 ainda nao publicado
+coleta_esgoto,2026,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,True,SINISA ano-ref 2026 ainda nao publicado
+internacoes_a00_a09_local_atendimento,2017,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2018,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2019,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2020,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2021,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2022,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2023,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2024,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2025,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_local_atendimento,2026,8,8,0,NENHUM,True,Ano parcial em curso
+internacoes_a00_a09_residencia,2017,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2018,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2019,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2020,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2021,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2022,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2023,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2024,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2025,8,8,0,NENHUM,False,Completo na RMB
+internacoes_a00_a09_residencia,2026,8,8,0,NENHUM,True,Ano parcial em curso
+populacao,2017,8,8,0,NENHUM,False,Completo na RMB
+populacao,2018,8,8,0,NENHUM,False,Completo na RMB
+populacao,2019,8,8,0,NENHUM,False,Completo na RMB
+populacao,2020,8,8,0,NENHUM,False,Completo na RMB
+populacao,2021,8,8,0,NENHUM,False,Completo na RMB
+populacao,2022,8,8,0,NENHUM,False,Completo na RMB
+populacao,2023,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)
+populacao,2024,8,8,0,NENHUM,False,Completo na RMB
+populacao,2025,8,8,0,NENHUM,False,Completo na RMB
+populacao,2026,8,8,0,NENHUM,True,Ano parcial em curso
+precipitacao,2017,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+precipitacao,2018,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+precipitacao,2019,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+precipitacao,2020,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+precipitacao,2021,8,1,7,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+precipitacao,2022,8,1,7,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+precipitacao,2023,8,1,7,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+precipitacao,2024,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+precipitacao,2025,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+precipitacao,2026,8,2,6,Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,True,NA
+tratamento_esgoto,2017,8,2,6,Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+tratamento_esgoto,2018,8,3,5,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+tratamento_esgoto,2019,8,3,5,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,NA
+tratamento_esgoto,2020,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+tratamento_esgoto,2021,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+tratamento_esgoto,2022,8,4,4,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Barcarena,False,NA
+tratamento_esgoto,2023,8,5,3,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará,False,NA
+tratamento_esgoto,2024,8,5,3,Benevides|Santa Bárbara do Pará|Santa Izabel do Pará,False,NA
+tratamento_esgoto,2025,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,False,SINISA ano-ref 2025 ainda nao publicado
+tratamento_esgoto,2026,8,0,8,Belém|Ananindeua|Marituba|Benevides|Santa Bárbara do Pará|Santa Izabel do Pará|Castanhal|Barcarena,True,SINISA ano-ref 2026 ainda nao publicado
+ana_hidrologia_vazao_cota,2017-2026,8,0,8,TODOS_8_RMB,False,"Bloqueio de autenticacao/API (HTTP 401 REST SNIRH/ANA, HTTP 500 WSDL sem nmMunicipio); risco de omissao de cota fluvial em modelos hidro-climaticos."

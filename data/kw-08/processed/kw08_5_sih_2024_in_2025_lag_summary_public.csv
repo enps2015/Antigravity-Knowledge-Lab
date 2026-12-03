@@ -1,0 +1,6 @@
+eixo_agregacao,categoria,cod_ibge_7_residencia,municipio_residencia,n_aihs_total,n_aihs_lt5,n_aihs_ge5,pct_no_total_188,regra_sdc
+COMPETENCIA_MES_FAIXA_LT5,2025-01,1501402,Belém,81,57,24,43.09,Agregacao mensal sem datas diarias (min celula = 7 >= 5)
+COMPETENCIA_MES_FAIXA_LT5,2025-02,1501402,Belém,72,57,15,38.3,Agregacao mensal sem datas diarias (min celula = 7 >= 5)
+COMPETENCIA_MES_FAIXA_LT5,2025-03,1501402,Belém,35,28,7,18.62,Agregacao mensal sem datas diarias (min celula = 7 >= 5)
+FAIXA_LAG_MESES,lag_1_a_2_meses,1501402,Belém,14,,,7.45,Reagrupamento lag 1-2 meses (14 >= 5) elimina celulas <5 por competencia
+FAIXA_LAG_MESES,lag_3_meses,1501402,Belém,174,,,92.55,Reagrupamento lag 1-2 meses (14 >= 5) elimina celulas <5 por competencia

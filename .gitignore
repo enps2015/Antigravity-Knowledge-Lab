@@ -29,3 +29,25 @@ Thumbs.db
 # Excluídos do Git e reidratáveis via HTTP Range com verificação SHA-256 em sources/kw-04/metadata-manifest.json
 data/kw-04/raw/inmet_A201_*.csv
 data/kw-04/raw/inmet_A202_*.csv
+
+# Política Híbrida KW-08 (Opção C): microdados .dbc DATASUS SIH-RD e CSVs horários INMET 2026
+# Excluídos do Git e reidratáveis via FTP/HTTP Range com verificação SHA-256 em sources/kw-08/metadata-manifest.json
+data/kw-08/raw/datasus_sih_rd/*.dbc
+data/kw-08/raw/inmet/inmet_A20*.csv
+
+# Política Híbrida KW-08.5 (Opção C — Privacidade): CSVs individuais SIH-RD (3 arquivos)
+data/kw-08/interim/sih_rd_pa_rmb_a00_a09_2025_2026.csv
+data/kw-08/processed/kw08_1_sih_2024_in_2025_lag.csv
+data/kw-08/processed/kw08_4_sih_rd_excluded_177_nonresidents.csv
+
+# Política Híbrida KW-08.5 (Opção C — Controle de Divulgação): detalhados com células <5 (substituídos por *_public.*)
+data/kw-08/processed/kw08_3_sih_epi_characterization.csv
+data/kw-08/processed/kw08_3_sih_cid10_subgroups.csv
+data/kw-08/processed/kw08_4_epi_audit_check.csv
+knowledge/kw-08/figures/fig09_sih_epi_profile_cid10_age_sex.svg
+
+# Política Híbrida KW-08.6 (Opção C — Controle de Divulgação Cruzado): JSONs/ponte com reconstrução <5 (substituídos por *_public.*)
+data/kw-08/processed/kw08_1_exploratory_stats.json
+data/kw-08/processed/kw08_3_strategy_summary.json
+data/kw-08/processed/kw08_4_validation_summary.json
+data/kw-08/processed/kw08_4_sih_rd_reconciliation_bridge.csv

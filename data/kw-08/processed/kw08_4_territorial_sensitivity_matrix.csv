@@ -1,0 +1,9 @@
+cod_ibge_7,municipio,pos_A_minmax_eq,pos_A_zscore_eq,pos_A_rank_eq,pos_A_pesos_20_40_40,pos_A_pesos_50_25_25,amplitude_intra_A,pos_B_minmax_eq,pos_B_zscore_eq,pos_B_rank_eq,pos_B_pesos_70_30,pos_B_pesos_30_70,amplitude_intra_B,pos_C_minmax_eq,pos_C_rank_eq,pos_D_minmax_eq,pos_D_pesos_50_25_25,pos_SINISA_2024_subamostra_n5,amplitude_entre_cenarios_A_D,estabilidade_intra_cenarios
+1501402,Belém,8,8,8,8,8,0,3,3,3,3,2,1,1,1,8,8,5,7,ESTAVEL (amp<=1)
+1500800,Ananindeua,6,6,6,6,3,3,5,5,5,5,5,0,2,2,6,6,3,4,SENSIVEL_A_PESOS_OU_ESCALA
+1504422,Marituba,4,4,5,4,4,1,6,6,6,6,6,0,6,5,5,5,2,2,ESTAVEL (amp<=1)
+1501501,Benevides,5,5,2,3,6,4,7,7,8,7,8,1,7,7,1,1,EXCLUIDO_IES0001_AUSENTE,6,SENSIVEL_A_PESOS_OU_ESCALA
+1506351,Santa Bárbara do Pará,7,7,7,7,7,0,8,8,7,8,7,1,8,8,2,2,EXCLUIDO_IES0001_AUSENTE,6,ESTAVEL (amp<=1)
+1506500,Santa Izabel do Pará,2,2,3,2,5,3,1,1,1,1,3,2,5,6,3,3,EXCLUIDO_IES0001_AUSENTE,4,SENSIVEL_A_PESOS_OU_ESCALA
+1502400,Castanhal,3,3,4,5,2,3,4,4,4,4,4,0,3,3,7,7,1,4,SENSIVEL_A_PESOS_OU_ESCALA
+1501303,Barcarena,1,1,1,1,1,0,2,2,2,2,1,1,4,4,4,4,4,3,ESTAVEL (amp<=1)

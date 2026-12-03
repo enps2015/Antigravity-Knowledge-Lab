@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="450" viewBox="0 0 980 450">
+  <rect width="980" height="450" fill="#ffffff" />
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #1f2933; }
+    .title { font-size: 16px; font-weight: bold; }
+    .sub { font-size: 11px; fill: #52606d; }
+    .panel-t { font-size: 12.5px; font-weight: bold; fill: #102a43; }
+    .ax { font-size: 10px; fill: #334e68; }
+    .lbl { font-size: 9.5px; }
+    .foot { font-size: 9.5px; fill: #627d98; }
+  </style>
+  <text x="24" y="26" class="title">Fig. 5 — Relacoes Exploratorias Nao-Causais: Saneamento Censo 2022 e Precipitacao A201 vs AIHs A00-A09</text>
+  <text x="24" y="44" class="sub">Associacoes ecologicas descritivas; sujeitas a vies de oferta hospitalar, pequeno n (=8) e restricao espacial climatica.</text>
+  <text x="65" y="68" class="panel-t">A. Esgoto Censo 2022 (%) vs Taxa AIH 2025 (n=8; rho=0.2857, p=0.4927)</text>
+  <rect x="65" y="85" width="405" height="270" fill="#f8fafc" stroke="#cbd2d9" />
+  <line x1="65.0" y1="85" x2="65.0" y2="355" stroke="#e4e7eb" />
+  <text x="65.0" y="369" text-anchor="middle" class="ax">0%</text>
+  <line x1="180.7" y1="85" x2="180.7" y2="355" stroke="#e4e7eb" />
+  <text x="180.7" y="369" text-anchor="middle" class="ax">20%</text>
+  <line x1="296.4" y1="85" x2="296.4" y2="355" stroke="#e4e7eb" />
+  <text x="296.4" y="369" text-anchor="middle" class="ax">40%</text>
+  <line x1="412.1" y1="85" x2="412.1" y2="355" stroke="#e4e7eb" />
+  <text x="412.1" y="369" text-anchor="middle" class="ax">60%</text>
+  <line x1="65" y1="355.0" x2="470" y2="355.0" stroke="#e4e7eb" />
+  <text x="59" y="358.0" text-anchor="end" class="ax">0</text>
+  <line x1="65" y1="281.4" x2="470" y2="281.4" stroke="#e4e7eb" />
+  <text x="59" y="284.4" text-anchor="end" class="ax">30</text>
+  <line x1="65" y1="207.7" x2="470" y2="207.7" stroke="#e4e7eb" />
+  <text x="59" y="210.7" text-anchor="end" class="ax">60</text>
+  <line x1="65" y1="134.1" x2="470" y2="134.1" stroke="#e4e7eb" />
+  <text x="59" y="137.1" text-anchor="end" class="ax">90</text>
+  <circle cx="411.6" cy="239.1" r="5" fill="#1f4e78" />
+  <text x="417.6" y="234.1" class="lbl">Belém</text>
+  <circle cx="247.1" cy="289.4" r="5" fill="#d95f02" />
+  <text x="253.1" y="284.4" class="lbl">Ananindeua</text>
+  <circle cx="193.4" cy="313.9" r="5" fill="#1b9e77" />
+  <text x="199.4" y="308.9" class="lbl">Marituba</text>
+  <circle cx="106.5" cy="323.0" r="5" fill="#7570b3" />
+  <text x="112.5" y="318.0" class="lbl">Benevides</text>
+  <circle cx="82.0" cy="333.2" r="5" fill="#e7298a" />
+  <text x="88.0" y="343.2" class="lbl">Santa Bárbara</text>
+  <circle cx="111.8" cy="113.3" r="5" fill="#66a61e" />
+  <text x="117.8" y="108.3" class="lbl">Santa Izabel</text>
+  <circle cx="164.5" cy="176.6" r="5" fill="#e6ab02" />
+  <text x="170.5" y="171.6" class="lbl">Castanhal</text>
+  <circle cx="152.7" cy="201.4" r="5" fill="#a6761d" />
+  <text x="158.7" y="196.4" class="lbl">Barcarena</text>
+  <text x="267" y="382" text-anchor="middle" class="ax">Censo 2022: Rede coletora ou fossa ligada a rede (%)</text>
+  <text x="535" y="68" class="panel-t">B. Belem A201 (mm/mes) vs AIHs/mes (n=58; lag0 rho=0.348)</text>
+  <rect x="535" y="85" width="420" height="270" fill="#f8fafc" stroke="#cbd2d9" />
+  <line x1="535.0" y1="85" x2="535.0" y2="355" stroke="#e4e7eb" />
+  <text x="535.0" y="369" text-anchor="middle" class="ax">0</text>
+  <line x1="651.7" y1="85" x2="651.7" y2="355" stroke="#e4e7eb" />
+  <text x="651.7" y="369" text-anchor="middle" class="ax">200</text>
+  <line x1="768.3" y1="85" x2="768.3" y2="355" stroke="#e4e7eb" />
+  <text x="768.3" y="369" text-anchor="middle" class="ax">400</text>
+  <line x1="885.0" y1="85" x2="885.0" y2="355" stroke="#e4e7eb" />
+  <text x="885.0" y="369" text-anchor="middle" class="ax">600</text>
+  <line x1="535" y1="355.0" x2="955" y2="355.0" stroke="#e4e7eb" />
+  <text x="529" y="358.0" text-anchor="end" class="ax">0</text>
+  <line x1="535" y1="292.7" x2="955" y2="292.7" stroke="#e4e7eb" />
+  <text x="529" y="295.7" text-anchor="end" class="ax">60</text>
+  <line x1="535" y1="230.4" x2="955" y2="230.4" stroke="#e4e7eb" />
+  <text x="529" y="233.4" text-anchor="end" class="ax">120</text>
+  <line x1="535" y1="168.1" x2="955" y2="168.1" stroke="#e4e7eb" />
+  <text x="529" y="171.1" text-anchor="end" class="ax">180</text>
+  <line x1="535" y1="105.8" x2="955" y2="105.8" stroke="#e4e7eb" />
+  <text x="529" y="108.8" text-anchor="end" class="ax">240</text>
+  <circle cx="743.5" cy="85.0" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="905.5" cy="86.0" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="808.7" cy="141.1" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="814.4" cy="188.8" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="825.4" cy="163.9" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="646.4" cy="125.5" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="665.0" cy="96.4" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="694.5" cy="123.4" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="683.2" cy="201.3" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="709.3" cy="162.9" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="726.5" cy="212.7" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="706.1" cy="231.4" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="720.1" cy="241.8" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="702.9" cy="233.5" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="836.2" cy="255.3" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="834.0" cy="241.8" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="804.7" cy="264.7" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="602.3" cy="195.1" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="642.7" cy="172.2" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="657.5" cy="271.9" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="646.0" cy="269.8" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="750.6" cy="289.6" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="732.3" cy="332.2" r="3.4" fill="#c53030" fill-opacity="0.75" />
+  <circle cx="742.4" cy="236.6" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="763.4" cy="255.3" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="853.3" cy="238.7" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="705.1" cy="262.6" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="740.7" cy="294.8" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="659.1" cy="328.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="594.4" cy="317.6" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="550.2" cy="311.4" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="558.1" cy="317.6" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="547.0" cy="258.4" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="578.0" cy="223.1" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="663.1" cy="275.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="848.8" cy="194.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="756.1" cy="212.7" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="850.5" cy="246.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="805.0" cy="233.5" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="738.2" cy="231.4" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="660.3" cy="275.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="561.0" cy="268.8" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="569.4" cy="262.6" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="566.3" cy="291.7" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="560.2" cy="247.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="590.3" cy="246.0" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="771.4" cy="280.2" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="784.1" cy="244.9" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="804.3" cy="254.3" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="828.9" cy="294.8" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="749.5" cy="310.3" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="653.3" cy="294.8" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="687.7" cy="325.9" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="680.7" cy="310.3" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="626.7" cy="294.8" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="575.6" cy="308.3" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="624.7" cy="317.6" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <circle cx="672.1" cy="311.4" r="3.4" fill="#2b6cb0" fill-opacity="0.75" />
+  <text x="545" y="102" class="lbl" fill="#334e68">Lag-0: rho=0.348 (p=0.0074) | Lag-1: rho=0.296 (p=0.0241)</text>
+  <text x="745" y="382" text-anchor="middle" class="ax">Precipitacao mensal observada INMET A201 Belem (mm)</text>
+  <circle cx="550" cy="402" r="3.5" fill="#c53030" /><text x="558" y="405" class="lbl">2021-2022 (COVID/pos-COVID inicial)</text>
+  <circle cx="755" cy="402" r="3.5" fill="#2b6cb0" /><text x="763" y="405" class="lbl">2023-2026-06</text>
+  <text x="24" y="438" class="foot">Aviso: Correlacao exploratoria nao implica causalidade; modelos preditivos e hidrologia (ANA ausente) permanecem fora desta etapa.</text>
+</svg>

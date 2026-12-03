@@ -1,0 +1,231 @@
+{
+  "mission": "KW-08",
+  "sistema_fonte": "SINISA",
+  "ano_referencia": 2024,
+  "publicacao": "SINISA 2025",
+  "origin_zip_url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/SINISA_ESGOTO_Planilhas_2024.zip",
+  "upstream_entries": {
+    "Esgoto - Base Municipal/SINISA_ESGOTO_Indicadores_Base Municipal_2024.xlsx": {
+      "bytes": 931170,
+      "sha256": "8ff86088f3fccda8adddbf5e7df1fa5be8246dfad23f9b6fe3a52bdbd3445b7b"
+    },
+    "Esgoto - Base Municipal/SINISA_ESGOTO_Informa├º├╡es_Gest├úo Administrativa e Financeira_Base Municipal_2024.xlsx": {
+      "bytes": 1511562,
+      "sha256": "cd7a1b50838f5c36276065fd580659c5b6b495aa2a74b574c2b6277fedea9c97"
+    },
+    "Esgoto - Base Municipal/SINISA_ESGOTO_Informa├º├╡es_Gest├úo T├⌐cnica de Esgoto_Base Municipal_2024.xlsx": {
+      "bytes": 1346307,
+      "sha256": "f7a58ac73ebccae2a876aae837a5020dc2e36e99ace11d462e69b03bbfa5c8ff"
+    }
+  },
+  "indicadores_rmb": {
+    "sheets_headers": {
+      "Indicadores - Esgoto": {
+        "IES0001": "Percentual",
+        "IES0002": "Percentual",
+        "IES2003": "Percentual",
+        "IES2004": "Percentual",
+        "IES2005": "KWh/m³"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Indicadores - Esgoto": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES0001": 12.98,
+          "IES0002": 13.02,
+          "IES2003": 38.85,
+          "IES2004": 100,
+          "IES2005": 0.73
+        }
+      },
+      "1501402": {
+        "Indicadores - Esgoto": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES0001": 25.27,
+          "IES0002": 25.4,
+          "IES2003": 24.95,
+          "IES2004": 100,
+          "IES2005": 0.02
+        }
+      },
+      "1501501": {},
+      "1506500": {},
+      "1502400": {
+        "Indicadores - Esgoto": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "IES0001": 0.72,
+          "IES0002": 0.78,
+          "IES2003": 3.49,
+          "IES2004": 100,
+          "IES2005": 0.95
+        }
+      },
+      "1506351": {},
+      "1500800": {
+        "Indicadores - Esgoto": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Município | Sociedade de economia mista",
+          "CAD0003": "Local | Regional",
+          "CAD0005": "Prefeitura Municipal de Ananindeua | Companhia de Saneamento do Pará",
+          "CAD0006": "PMA | COSANPA",
+          "IES0001": 37.27,
+          "IES0002": 37.39,
+          "IES2003": 27.28,
+          "IES2004": 61.3,
+          "IES2005": 0.01
+        }
+      },
+      "1501303": {
+        "Indicadores - Esgoto": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "IES0001": 27.13,
+          "IES0002": 32.88,
+          "IES2003": 44.81,
+          "IES2004": 100,
+          "IES2005": 0.1
+        }
+      }
+    }
+  },
+  "gestao_tecnica_rmb": {
+    "sheets_headers": {
+      "Gestão Adm e Financeira": {
+        "DFE0001": "Habitantes",
+        "DFE0002": "Habitantes",
+        "DFE0003": "Habitantes"
+      }
+    },
+    "by_municipio_7": {
+      "1504422": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1504422,
+          "Município": "Marituba",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 118998,
+          "DFE0002": 118677,
+          "DFE0003": 321,
+          "CAD2101": "Com delegação atendendo apenas Sede - DS",
+          "CAD2102": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2102A": null,
+          "CAD2103": "Integral",
+          "CAD2104": "Contrato de Programa",
+          "CAD2104A": null,
+          "CAD2105": "2012-02-28 00:00:00",
+          "CAD2106": "2042-02-28 00:00:00"
+        }
+      },
+      "1501402": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1501402,
+          "Município": "Belém",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 1398531,
+          "DFE0002": 1391259,
+          "DFE0003": 7272,
+          "CAD2101": "Com delegação atendendo apenas Sede - DS",
+          "CAD2102": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2102A": null,
+          "CAD2103": "Integral",
+          "CAD2104": "Contrato de Programa",
+          "CAD2104A": null,
+          "CAD2105": "2012-12-28 00:00:00",
+          "CAD2106": "2042-12-28 00:00:00"
+        }
+      },
+      "1501501": {},
+      "1506500": {},
+      "1502400": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1502400,
+          "Município": "Castanhal",
+          "CAD0002": "Sociedade de economia mista",
+          "CAD0003": "Regional",
+          "CAD0005": "Companhia de Saneamento do Pará",
+          "CAD0006": "COSANPA",
+          "DFE0001": 207603,
+          "DFE0002": 192074,
+          "DFE0003": 15529,
+          "CAD2101": "Com delegação atendendo apenas Sede - DS",
+          "CAD2102": "Prestação indireta delegada mediante contrato de programa",
+          "CAD2102A": null,
+          "CAD2103": "Integral",
+          "CAD2104": "Contrato de Programa",
+          "CAD2104A": null,
+          "CAD2105": "2012-02-28 00:00:00",
+          "CAD2106": "2042-02-28 00:00:00"
+        }
+      },
+      "1506351": {},
+      "1500800": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1500800,
+          "Município": "Ananindeua",
+          "CAD0002": "Município | Sociedade de economia mista",
+          "CAD0003": "Local | Regional",
+          "CAD0005": "Prefeitura Municipal de Ananindeua | Companhia de Saneamento do Pará",
+          "CAD0006": "PMA | COSANPA",
+          "DFE0001": 507838,
+          "DFE0002": 506264,
+          "DFE0003": 1574,
+          "CAD2101": "Consultar dado por prestador de serviço",
+          "CAD2102": "Consultar dado por prestador de serviço",
+          "CAD2102A": "Consultar dado por prestador de serviço",
+          "CAD2103": "Consultar dado por prestador de serviço",
+          "CAD2104": "Consultar dado por prestador de serviço",
+          "CAD2104A": null,
+          "CAD2105": "Consultar dado por prestador de serviço",
+          "CAD2106": "Consultar dado por prestador de serviço"
+        }
+      },
+      "1501303": {
+        "Gestão Adm e Financeira": {
+          "cod_IBGE": 1501303,
+          "Município": "Barcarena",
+          "CAD0002": "Empresa privada",
+          "CAD0003": "Local",
+          "CAD0005": "Águas de São Francisco Concessionária de Saneamento S.A",
+          "CAD0006": "ASF",
+          "DFE0001": 137331,
+          "DFE0002": 113298,
+          "DFE0003": 24033,
+          "CAD2101": "Com delegação atendendo apenas Sede - DS",
+          "CAD2102": "Prestação Indireta delegada mediante concessão para empresa privada ou estatal",
+          "CAD2102A": null,
+          "CAD2103": "Integral",
+          "CAD2104": "Contrato de Concessão",
+          "CAD2104A": null,
+          "CAD2105": "2014-02-05 00:00:00",
+          "CAD2106": "2044-02-04 00:00:00"
+        }
+      }
+    }
+  }
+}

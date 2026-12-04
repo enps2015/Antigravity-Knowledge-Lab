@@ -1,75 +1,187 @@
-# Antigravity-Knowledge-Lab
+![Capa editorial do IARA Data Hub](docs/media/iara-readme-cover.svg)
 
-Laboratório experimental de **Aprendizado Baseado em Projetos (Project-Based Learning)** dedicado a investigar, exercitar e validar objetivamente capacidades de trabalho com conhecimento (*Knowledge Work*) no ambiente Antigravity.
+<div align="center">
 
-## Competências-alvo
+# IARA Data Hub
 
-- Pesquisa científica e tecnológica com rastreabilidade de fontes.
-- Engenharia de dados local e reprodutível.
-- Inteligência Artificial e avaliação empírica (*evals*).
-- Gestão do conhecimento (*Docs-as-Code*).
-- Produção de documentação técnica auditável.
-- Análise crítica de informações e controle epistêmico.
+### Água, Saneamento & Saúde na Amazônia
 
-## Estrutura simplificada do repositório
+**Um observatório territorial para explorar dados públicos, compreender desigualdades e examinar evidências sobre saneamento, saúde e clima na Região Metropolitana de Belém — PA.**
+
+[Aplicação e código](apps/web/) · [Arquitetura](product/architecture/) · [Identidade visual](product/design/) · [Evidências e métodos](product/) · [Relatório da release](evaluations/release/release-01-report.md)
+
+</div>
+
+---
+
+## Sobre o projeto
+
+O **IARA Data Hub** integra e apresenta informações públicas de diferentes sistemas para apoiar a leitura territorial de questões relacionadas à água, ao saneamento, à saúde e ao clima na Região Metropolitana de Belém (RMB).
+
+O projeto parte de um problema concreto: decisões territoriais frequentemente dependem de bases que possuem períodos, metodologias, unidades de análise e níveis de cobertura diferentes. O IARA organiza essas informações e torna explícito **o que os dados mostram, como cada resultado foi produzido e onde estão seus limites**.
+
+Mais do que reunir indicadores em um painel, o IARA busca oferecer uma experiência de exploração acompanhada de transparência metodológica, rastreabilidade e cautela na interpretação.
+
+> **Princípio central:** explorar os dados e compreender como cada resultado foi produzido — sem transformar ausência de informação em zero, associação em causalidade ou indicador administrativo em medida epidemiológica que ele não representa.
+
+## O que você encontra
+
+| Módulo | Conteúdo |
+|---|---|
+| **M1 — Visão Geral** | Apresentação do observatório, panorama territorial, indicadores integrados e percurso de exploração. |
+| **M2 — Inteligência Territorial** | Cenários comparativos para examinar desigualdades entre os municípios, sem impor um ranking universal. |
+| **M3 — Saúde** | Indicadores e séries do SIH/DATASUS, com distinção entre município de residência e município de atendimento. |
+| **M4 — Saneamento** | Informações do Censo 2022, SNIS e SINISA, preservando diferenças metodológicas e declarações negativas. |
+| **M5 — Clima** | Cobertura observacional do INMET e limitações espaciais das estações disponíveis. |
+| **M6 — Laboratório Científico** | Modelos, análises de sensibilidade, diagnósticos e protocolos científicos auditáveis. |
+| **M7 — Dados & Qualidade** | Cobertura, ausências, zeros reais, proveniência e controles de divulgação. |
+| **M8 — Evidências & Métodos** | Protocolos, glossário, referências, transparência e limites de interpretação. |
+
+A interface oferece dois modos complementares: **Editorial Guiada**, para percorrer os achados com contexto, e **Analítica Completa**, para examinar mais detalhes e escolhas metodológicas.
+
+## Prévia da aplicação
+
+As imagens abaixo são capturas reais da versão candidata pública, não mockups.
+
+### Visão geral e identidade visual
+
+<p align="center">
+  <img src="evaluations/pd-09/screenshots/final-mvp/f01-m1-light-desktop-1440x900.png" alt="IARA Data Hub — visão geral no tema claro" width="88%">
+</p>
+
+<p align="center">
+  <img src="evaluations/pd-09/screenshots/f03-m1-dark-desktop-1440x900.png" alt="IARA Data Hub — visão geral no tema escuro" width="88%">
+</p>
+
+### Inteligência territorial e cartografia
+
+<p align="center">
+  <img src="evaluations/pd-09/screenshots/f06-m2-light-desktop-full.png" alt="Módulo de inteligência territorial com cartografia oficial" width="78%">
+</p>
+
+A cartografia municipal utiliza a malha do IBGE, com os oito municípios considerados na composição atual da RMB, incluindo Barcarena. A paisagem de satélite exibida na abertura tem finalidade ilustrativa; a camada cartográfica oficial é identificada separadamente na aplicação.
+
+### Saúde, saneamento e qualidade dos dados
+
+<p align="center">
+  <img src="evaluations/pd-09/screenshots/f14-m3-light-desktop-1440x900.png" alt="Módulo M3 — Saúde" width="88%">
+</p>
+
+<p align="center">
+  <img src="evaluations/pd-09/screenshots/f18-m4-light-desktop-1440x900.png" alt="Módulo M4 — Saneamento" width="88%">
+</p>
+
+<p align="center">
+  <img src="evaluations/pd-09/screenshots/f23-m7-light-desktop-1440x900.png" alt="Módulo M7 — Dados e Qualidade" width="88%">
+</p>
+
+O conjunto completo de **27 capturas**, com temas claro e escuro, páginas completas e estados específicos, está no [índice de evidências visuais](evaluations/pd-09/screenshots/final-mvp/INDEX.md).
+
+## Território e fontes de dados
+
+A versão atual concentra-se na Região Metropolitana de Belém, composta por oito municípios:
+
+- Belém
+- Ananindeua
+- Marituba
+- Benevides
+- Santa Bárbara do Pará
+- Santa Izabel do Pará
+- Castanhal
+- Barcarena
+
+O produto trabalha com fontes públicas e suas respectivas limitações, incluindo:
+
+- **IBGE:** Censo Demográfico e malhas territoriais.
+- **DATASUS / SIH:** registros administrativos de internações.
+- **SNIS e SINISA:** informações de saneamento, respeitando a descontinuidade metodológica entre sistemas.
+- **INMET:** observações meteorológicas nas estações com cobertura disponível.
+- **ANA / SNIRH:** fontes hidrológicas cuja disponibilidade e integração são registradas como limitações quando não utilizáveis.
+
+A cobertura não é uniforme entre municípios, fontes e períodos. A aplicação apresenta essas lacunas em vez de preencher silenciosamente valores ausentes ou extrapolar observações locais para todo o território.
+
+## Rigor científico e limites de interpretação
+
+O IARA foi concebido para apoiar exploração e formulação de perguntas, não para produzir conclusões causais ou diagnósticos individuais.
+
+Algumas salvaguardas importantes:
+
+- Registros do SIH representam **AIHs aprovadas**, não pessoas únicas nem incidência populacional.
+- Os códigos CID-10 A00–A09 não devem ser tratados automaticamente como confirmação de transmissão hídrica.
+- Município de residência e município de atendimento são dimensões distintas.
+- Valores ausentes, declarações negativas, supressões e zeros reais são tratados separadamente.
+- SNIS e SINISA não são concatenados como se fossem uma série metodologicamente homogênea.
+- Cobertura limitada de estações meteorológicas não autoriza extrapolação climática para municípios sem estação.
+- Correlações e modelos exploratórios não demonstram causalidade.
+- Resultados públicos passam por controles de divulgação e proteção de dados; arquivos locais restritos (Option C) não fazem parte do bundle público.
+
+Cada indicador deve ser interpretado à luz de sua fonte, período, território, unidade, denominador, fórmula, cobertura, transformações e limitações. A aplicação incorpora uma ficha de transparência para apoiar essa leitura.
+
+## Arquitetura e tecnologias
+
+A aplicação Web é estática e somente de leitura. Ela consome um **Public Release Bundle** previamente produzido e aprovado pelo portão de controle de divulgação (SDC Gate). Não possui conexão ativa com microdados locais ou banco operacional no navegador.
+
+| Camada | Tecnologias / responsabilidade |
+|---|---|
+| Interface | React 18, TypeScript e Vite |
+| Visualização | Apache ECharts em SVG, com recursos de acessibilidade |
+| Cartografia | TopoJSON e malhas municipais oficiais do IBGE |
+| Contratos | JSON Schema compartilhado em `packages/iara-contracts/` |
+| Processamento e bundle | Python, `iara-hub`, DuckDB e Parquet no fluxo local |
+| Governança | Portão SDC, manifesto de release, hashes e testes automatizados |
+| Publicação Web | Arquivos estáticos, somente leitura |
+
+### Fluxo de publicação de dados
 
 ```text
-.
-├── README.md                          # Visão geral, regras de contorno e checklist do laboratório
-├── AGENTS.md                          # Fonte única de verdade (SSOT) de rigor epistêmico e governança
-├── .gitignore                         # Exclusões para ambientes efêmeros, caches e segredos
-├── docs/
-│   ├── adr-0001-lab-architecture.md   # Registro de decisões arquiteturais iniciais (ADR-0001)
-│   ├── rubric-v1.md                   # Rubrica objetiva v1 de avaliação dos entregáveis
-│   └── kw-06/                         # Documentação técnica consolidada do IARA Data Hub (KW-06)
-├── sources/                           # Materiais de entrada, manifestos, sondas e malhas IBGE (kw-03..kw-08, pd-06/)
-├── knowledge/                         # Conhecimento sintetizado e sínteses científicas (kw-03..kw-08)
-├── projects/                          # Projetos reproduzíveis, orquestrador e Portão SDC (kw-04/, kw-05/, kw-07/)
-├── packages/                          # Contratos JSON Schema compartilhados do IARA Data Hub (iara-contracts/)
-├── apps/                              # Aplicação Web estática IARA Data Hub em React + TypeScript + Vite (apps/web/)
-├── product/                           # Discovery, UX/UI, arquitetura, auditoria, design/identidade e homologação (PD-01..PD-09, H-01..H-02)
-├── data/                              # Política Híbrida (Opção C): agregados públicos versionados e microdados/brutos excluídos no .gitignore
-└── evaluations/
-    ├── kw-01-baseline.md              # Baseline auditado do ambiente e evidências preservadas da KW-01
-    ├── kw-03-adversarial-review.md    # Auditoria adversarial independente e escore da KW-03
-    ├── kw-04/                         # Auditoria, Red-Team e checklist da KW-04
-    ├── kw-05/                         # Auditoria de Evals e checklist da KW-05
-    ├── kw-06/                         # Checklist e verificação da documentação consolidada (KW-06)
-    ├── kw-07/                         # Checklist e evidências do orquestrador operacional (KW-07)
-    ├── kw-08/                         # Auditoria de aquisição, reconciliação SIH-RD e privacidade (KW-08)
-    ├── pd-01/ .. pd-09/               # Registros de discovery, UX/UI, arquitetura, implantação e redesign final
-    └── homologation/                  # Checklists e relatórios de preparação de homologação controlada (H-01 / H-02)
+Fontes públicas
+     │
+     ▼
+Aquisição, validação e transformação local
+     │
+     ▼
+Contratos + verificações de qualidade
+     │
+     ▼
+SDC Gate — barreiras de divulgação
+     │
+     ▼
+Public Release Bundle aprovado
+     │
+     ▼
+Aplicação Web estática (somente leitura)
 ```
 
-> **Princípio YAGNI:** os subdiretórios técnicos (`kw-04`..`kw-08`, `pd-01`..`pd-09`, `apps/`, `packages/`, `product/`, `evaluations/homologation/`) foram estruturados apenas mediante escopo formal aprovado em cada fase.
+O bundle público atualmente documentado utiliza o identificador `2026-12-kw08-6`. Sua aprovação no SDC Gate não significa que todas as fontes possuam cobertura completa ou que os resultados tenham validação epidemiológica externa; significa que o conjunto passou pelas barreiras de divulgação implementadas e documentadas para essa release.
 
-## Taxonomia epistêmica obrigatória (4 níveis)
+## Executar localmente
 
-Toda ferramenta, funcionalidade ou afirmação técnica neste laboratório é classificada estritamente em quatro níveis independentes (regras completas em [AGENTS.md](AGENTS.md)):
+### Requisitos
 
-1. **Disponível:** ferramenta ou recurso identificado no ambiente local ou declarado na interface da sessão.
-2. **Documentado:** funcionalidade descrita em documentação técnica inspecionada.
-3. **Exercitado:** funcionalidade efetivamente executada em ambiente real durante uma missão.
-4. **Validado:** resultado conferido por evidência independente (reexecução, asserção programática ou verificação cruzada).
+- Node.js compatível com o lockfile do projeto e npm.
+- Python e [uv](https://docs.astral.sh/uv/) para executar o pipeline de dados.
+- Git.
 
-Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existir em definição, documentação ou declaração anterior.
-
-## Restrições operacionais do laboratório
-
-- Alterações restritas ao diretório raiz deste repositório (`<workspace-root>`).
-- Nenhuma modificação em configurações globais do agente, `~/.gitconfig`, pacotes Python globais, plugins ou MCPs.
-- Nenhuma operação externa (rede, downloads, web, `git remote`, `git push`) sem autorização explícita por escopo.
-- Preservação integral de evidências anteriores e bloqueio pré-commit contra vazamento de segredos, credenciais ou dados pessoais.
-
-## Execução local rápida (IARA Data Hub Web & Bundle)
-
-As instruções detalhadas da aplicação web estão em [apps/web/README.md](apps/web/README.md). Resumo executivo a partir da raiz do repositório:
+### 1. Obter o repositório
 
 ```bash
-# 1. Reconstruir e auditar o Public Release Bundle pelo Portão SDC (somente dados públicos, zero Option C)
-uv run --project projects/kw-07 --no-sync python -m iara_hub build-release --json
+git clone https://github.com/enps2015/Antigravity-Knowledge-Lab.git
+cd Antigravity-Knowledge-Lab
+```
 
-# 2. Instalar dependências (primeira execução) e verificar TypeScript, testes e build em apps/web/
+### 2. Reconstruir e auditar o bundle público
+
+A partir da raiz do repositório:
+
+```bash
+uv run --project projects/kw-07 --no-sync python -m iara_hub build-release --json
+```
+
+Esse comando executa o fluxo local de geração do release bundle. Consulte a documentação do orquestrador antes de alterar fontes ou parâmetros.
+
+### 3. Instalar dependências e executar a aplicação
+
+```bash
 cd apps/web
 npm ci
 npm run typecheck
@@ -78,36 +190,77 @@ npm run build
 npm run preview
 ```
 
-## Documentos de referência
+Para desenvolvimento com recarga automática:
 
-- Regras operacionais e rigor epistêmico: [AGENTS.md](AGENTS.md)
-- Decisões arquiteturais iniciais: [docs/adr-0001-lab-architecture.md](docs/adr-0001-lab-architecture.md)
-- Rubrica de avaliação v1: [docs/rubric-v1.md](docs/rubric-v1.md)
-- Baseline inicial auditado (KW-01 / KW-02): [evaluations/kw-01-baseline.md](evaluations/kw-01-baseline.md)
-- Log de buscas controlado (KW-03): [sources/kw-03-search-log.md](sources/kw-03-search-log.md)
-- Matriz de evidências e fluxo de seleção exploratório (KW-03): [knowledge/kw-03-evidence-matrix.md](knowledge/kw-03-evidence-matrix.md)
-- Dossiê técnico-científico RMB (KW-03): [knowledge/kw-03-research-dossier.md](knowledge/kw-03-research-dossier.md)
-- Revisão adversarial e avaliação v1 (KW-03): [evaluations/kw-03-adversarial-review.md](evaluations/kw-03-adversarial-review.md)
-- Inventário, arquitetura e viabilidade IARA (KW-04): [sources/kw-04/source-inventory.md](sources/kw-04/source-inventory.md), [projects/kw-04/ingestion-architecture.md](projects/kw-04/ingestion-architecture.md), [projects/kw-04/processing-plan.md](projects/kw-04/processing-plan.md), [projects/kw-04/feasibility-matrix.md](projects/kw-04/feasibility-matrix.md)
-- Diagnósticos de qualidade, compatibilidade e epidemiologia (KW-04): [knowledge/kw-04/data-dictionary.md](knowledge/kw-04/data-dictionary.md), [knowledge/kw-04/quality-diagnostic.md](knowledge/kw-04/quality-diagnostic.md), [knowledge/kw-04/territorial-temporal-compatibility.md](knowledge/kw-04/territorial-temporal-compatibility.md), [knowledge/kw-04/epidemiological-diagnostic.md](knowledge/kw-04/epidemiological-diagnostic.md)
-- Auditoria, Red-Team e checklist geral (KW-04): [evaluations/kw-04/quality-audit.md](evaluations/kw-04/quality-audit.md), [evaluations/kw-04/red-team-and-evaluation.md](evaluations/kw-04/red-team-and-evaluation.md), [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md)
-- Inventário, protocolo, pipeline e Evals (KW-05): [sources/kw-05/source-inventory.md](sources/kw-05/source-inventory.md), [projects/kw-05/evaluation-protocol.md](projects/kw-05/evaluation-protocol.md), [evaluations/kw-05/evals-audit.md](evaluations/kw-05/evals-audit.md), [evaluations/kw-05/checklist-kw05.md](evaluations/kw-05/checklist-kw05.md)
-- Diagnósticos, dicionário e baselines estatísticos (KW-05): [knowledge/kw-05/data-dictionary.md](knowledge/kw-05/data-dictionary.md), [knowledge/kw-05/quality-and-demography-diagnostic.md](knowledge/kw-05/quality-and-demography-diagnostic.md), [knowledge/kw-05/statistical-baselines-report.md](knowledge/kw-05/statistical-baselines-report.md), [knowledge/kw-05/limitations-and-risks-matrix.md](knowledge/kw-05/limitations-and-risks-matrix.md)
-- Documentação consolidada do IARA Data Hub (KW-06): [docs/kw-06/iara-technical-dossier.md](docs/kw-06/iara-technical-dossier.md), [docs/kw-06/architecture-and-pipeline-guide.md](docs/kw-06/architecture-and-pipeline-guide.md), [docs/kw-06/data-and-provenance-guide.md](docs/kw-06/data-and-provenance-guide.md), [docs/kw-06/results-and-limitations-report.md](docs/kw-06/results-and-limitations-report.md), [docs/kw-06/reproducibility-and-evals-guide.md](docs/kw-06/reproducibility-and-evals-guide.md), [evaluations/kw-06/checklist-kw06.md](evaluations/kw-06/checklist-kw06.md)
-- Pacote operacional, configuração declarativa e checklist (KW-07): [projects/kw-07/README.md](projects/kw-07/README.md), [projects/kw-07/config/pipeline.toml](projects/kw-07/config/pipeline.toml), [evaluations/kw-07/checklist-kw07.md](evaluations/kw-07/checklist-kw07.md)
-- Aquisição, reconciliação SIH-RD e privacidade (KW-08): [evaluations/kw-08/checklist-kw08.md](evaluations/kw-08/checklist-kw08.md), [knowledge/kw-08/kw08-7-commit-and-closure-report.md](knowledge/kw-08/kw08-7-commit-and-closure-report.md)
-- Produto IARA Data Hub & Redesign Público (`PD-01`–`PD-09` / `RC-MVP`): [apps/web/README.md](apps/web/README.md), [product/homologation/rc-mvp-manifest.md](product/homologation/rc-mvp-manifest.md), [evaluations/pd-09/pd09-final-report.md](evaluations/pd-09/pd09-final-report.md)
-- Fechamento, Versionamento e Publicação (`RELEASE-01`): [evaluations/release/release-01-report.md](evaluations/release/release-01-report.md), [evaluations/release/checklist-release-01.md](evaluations/release/checklist-release-01.md)
+```bash
+npm run dev
+```
 
-## Checklist geral do laboratório
+A aplicação de produção gerada fica em `apps/web/dist/`.
 
-- [x] **KW-01 — Reconhecimento inicial e diagnóstico** *(Concluída; evidências preservadas e auditadas em [evaluations/kw-01-baseline.md](evaluations/kw-01-baseline.md))*
-- [x] **KW-02 — Fundação do laboratório** *(Concluída; commit `28ee5a7c76b87e13a5edd2c2579f76e739191b69`, árvore limpa)*
-- [x] **KW-03 — Pesquisa científica/tecnológica e análise crítica** *(Concluída; commit `5265445da87237ac5e89decd46b87ad167796bca`, Red-Team Rodada 2 `17/18`)*
-- [x] **KW-04 — Diagnóstico empírico dos dados do IARA Data Hub** *(Concluída; commit `a81131db71dbc744b85cc6adb102d249a16defb2`, Política Híbrida Opção C, suíte `12/12` e Red-Team Rodada 3 `17/18` — ver [evaluations/kw-04/checklist-laboratorio.md](evaluations/kw-04/checklist-laboratorio.md))*
-- [x] **KW-05 — Pipeline reproduzível, baselines estatísticos e avaliação de rigor (Evals)** *(Concluída; commit `dfb123e180a9bd3818ecb23d67694a40c8554c0d`, Evals `10/10`, regressão KW-04 `12/12` e clone limpo `11 passed / 1 skipped` — ver [evaluations/kw-05/checklist-kw05.md](evaluations/kw-05/checklist-kw05.md))*
-- [x] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Concluída; commit `65b6d79a40e1b8e769e9a63bc5eab9b4ccf88984` — ver [evaluations/kw-06/checklist-kw06.md](evaluations/kw-06/checklist-kw06.md))*
-- [x] **KW-07 — Implementação e operacionalização do IARA Data Hub** *(Concluída; commit `862a2db`, orquestrador CLI e testes validados)*
-- [x] **KW-08 — Aquisição, robustez estatística e controles SDC/Option C** *(Concluída; commit `f03302f`, fechamento em [evaluations/kw-08/checklist-kw08.md](evaluations/kw-08/checklist-kw08.md))*
-- [x] **PD-01 a PD-09 — Construção Web, Portão SDC, Auditoria, Redesign & MVP Público (`RC-MVP`)** *(Concluída e consolidada no histórico da branch `main` — ver [evaluations/pd-09/pd09-final-report.md](evaluations/pd-09/pd09-final-report.md))*
-- [x] **RELEASE-01 — Fechamento, Acentuação UI, Capturas Complementares (`M3`/`M4`/`M7`) e Push (`origin/main`)** *(Repositório oficial: https://github.com/enps2015/Antigravity-Knowledge-Lab — ver [evaluations/release/release-01-report.md](evaluations/release/release-01-report.md))*
+## Estrutura do repositório
+
+```text
+.
+├── AGENTS.md                 # Governança, rigor epistêmico e regras operacionais
+├── apps/
+│   └── web/                  # Aplicação IARA Data Hub (React + TypeScript + Vite)
+├── packages/
+│   └── iara-contracts/       # Contratos e schemas compartilhados
+├── projects/
+│   ├── kw-04/                # Diagnóstico e integridade
+│   ├── kw-05/                # Evals científicas
+│   └── kw-07/                # Orquestrador iara-hub e SDC Gate
+├── product/
+│   ├── architecture/         # Arquitetura técnica
+│   ├── design/               # Identidade visual e sistema de design
+│   ├── discovery/            # Discovery e requisitos
+│   ├── homologation/         # Manifestos e critérios de release
+│   └── ux-ui/                # Fluxos e especificações de experiência
+├── sources/                  # Fontes, proveniência e materiais de referência
+├── knowledge/                # Sínteses e conhecimento estruturado
+└── evaluations/              # Evidências, testes, auditorias e relatórios
+```
+
+## Estado atual e próximos passos
+
+**Release-01 publicada no GitHub.** O código, a documentação e as evidências da versão candidata estão versionados na branch `main`.
+
+| Frente | Estado |
+|---|---|
+| Oito módulos da aplicação | Implementados |
+| Temas claro e escuro | Implementados |
+| Cartografia oficial IBGE | Integrada |
+| Bundle público e SDC Gate | Aprovado para a release documentada |
+| Testes automatizados e build | Aprovados na RELEASE-01 |
+| Capturas e documentação visual | 27 capturas indexadas |
+| Homologação empírica com participantes | Pendente |
+| Testes com leitores de tela reais | Pendente |
+| Deploy público permanente | Próxima etapa |
+
+A publicação do código no GitHub **não equivale ao deploy da aplicação nem à homologação com usuários**. A próxima etapa é configurar hospedagem estática, validar os cabeçalhos de segurança e abrir uma rodada comunitária de avaliação do MVP.
+
+## Governança, privacidade e uso responsável
+
+Este repositório mantém documentação de proveniência, testes, manifestos e controles para evitar a publicação acidental de microdados ou arquivos locais restritos. Não adicione credenciais, dados pessoais, microdados individuais ou arquivos classificados como Option C.
+
+A aprovação de um bundle é específica à versão e aos controles documentados. Antes de produzir uma nova release, execute novamente o pipeline, o SDC Gate e as verificações de integridade.
+
+Consulte [AGENTS.md](AGENTS.md), [o manifesto RC-MVP](product/homologation/rc-mvp-manifest.md) e [o relatório RELEASE-01](evaluations/release/release-01-report.md) para os detalhes operacionais.
+
+## Autoria
+
+**Eric Pimentel**  
+Embaixador Estudantil Google Brasil 2026 · Belém–PA
+
+Projeto independente de caráter informacional, acadêmico e exploratório. A menção à participação no programa de embaixadores identifica a autoria e não implica patrocínio, endosso ou manutenção do projeto pelo Google.
+
+---
+
+<div align="center">
+
+**IARA Data Hub — observar o território, compreender os dados e explicitar os limites da evidência.**
+
+[Repositório](https://github.com/enps2015/Antigravity-Knowledge-Lab) · [Relatório RELEASE-01](evaluations/release/release-01-report.md) · [Capturas da aplicação](evaluations/pd-09/screenshots/final-mvp/INDEX.md)
+
+</div>

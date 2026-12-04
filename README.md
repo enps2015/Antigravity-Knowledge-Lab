@@ -1,6 +1,6 @@
 <div align="center">
 
-![IARA Data Hub — capa editorial]( https://raw.githubusercontent.com/enps2015/Antigravity-Knowledge-Lab/main/docs/media/iara-readme-cover.svg )
+![IARA Data Hub — capa editorial](https://raw.githubusercontent.com/enps2015/Antigravity-Knowledge-Lab/main/docs/media/iara-readme-cover.svg)
 
 # IARA DATA HUB
 

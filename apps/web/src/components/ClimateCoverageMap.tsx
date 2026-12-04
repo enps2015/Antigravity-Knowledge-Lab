@@ -70,7 +70,7 @@ export function ClimateCoverageMap({
           textStyle: { color: textColor },
           formatter: (params: unknown) => {
             const p = params as { name?: string; data?: { station?: string } };
-            const st = p?.data?.station === "SEM_ESTACAO" ? "Sem estacao INMET local (proibida extrapolacao)" : `Estacao local ${p?.data?.station}`;
+            const st = p?.data?.station === "SEM_ESTACAO" ? "Sem estação INMET local (proibida extrapolação)" : `Estação local ${p?.data?.station}`;
             return `${p?.name ?? ""}: ${st}`;
           },
         },
@@ -129,7 +129,7 @@ export function ClimateCoverageMap({
     <section className="card" aria-label="Mapa de cobertura real INMET na RMB">
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-start", gap: "8px" }}>
         <div>
-          <h2 style={{ margin: 0, fontSize: "1.125rem" }}>Mapa de Cobertura Real INMET RMB (2/8 com estacao local)</h2>
+          <h2 style={{ margin: 0, fontSize: "1.125rem" }}>Mapa de Cobertura Real INMET RMB (2/8 com estação local)</h2>
           <p style={{ margin: "4px 0", fontSize: "0.8125rem", color: "var(--text-secondary)" }}>
             <strong>Proveniência da geometria:</strong> {provenance}
           </p>
@@ -141,22 +141,22 @@ export function ClimateCoverageMap({
           aria-controls={tableId}
           onClick={() => setShowTable((prev) => !prev)}
         >
-          {showTable ? "Ocultar tabela do mapa" : "Ver tabela acessivel"}
+          {showTable ? "Ocultar tabela do mapa" : "Ver tabela acessível"}
         </button>
       </div>
 
       <p className="badge badge-missing" style={{ marginBottom: "8px" }}>
-        Hachura = MISSING_NO_STATION (6/8 municipios sem estacao — 36,88% pop.; extrapolacao proibida)
+        Hachura = MISSING_NO_STATION (6/8 municípios sem estação — 36,88% pop.; extrapolação proibida)
       </p>
 
       <div
         ref={mapRef}
         role="img"
-        aria-label="Mapa dos 8 municipios da RMB mostrando cobertura INMET apenas em Belem A201 e Castanhal A202"
+        aria-label="Mapa dos 8 municípios da RMB mostrando cobertura INMET apenas em Belém A201 e Castanhal A202"
         style={{ width: "100%", height: "360px" }}
       />
 
-      <div style={{ marginTop: "8px", display: "flex", flexWrap: "wrap", gap: "6px" }} aria-label="Selecao rapida de cobertura climatica">
+      <div style={{ marginTop: "8px", display: "flex", flexWrap: "wrap", gap: "6px" }} aria-label="Seleção rápida de cobertura climática">
         {municipalities.map((m) => (
           <button
             key={m.cod_ibge_7}
@@ -164,7 +164,7 @@ export function ClimateCoverageMap({
             className={`btn ${selectedCod === m.cod_ibge_7 ? "btn-primary" : ""}`}
             onClick={() => onSelectMunicipality(m.cod_ibge_7)}
           >
-            {m.municipio} ({m.has_local_station ? m.station_code : "SEM ESTACAO"})
+            {m.municipio} ({m.has_local_station ? m.station_code : "SEM ESTAÇÃO"})
           </button>
         ))}
       </div>
@@ -174,12 +174,12 @@ export function ClimateCoverageMap({
           <table className="sci-table">
             <thead>
               <tr>
-                <th scope="col">Codigo IBGE</th>
-                <th scope="col">Municipio</th>
-                <th scope="col">Estacao Local</th>
+                <th scope="col">Código IBGE</th>
+                <th scope="col">Município</th>
+                <th scope="col">Estação Local</th>
                 <th scope="col">Estado</th>
-                <th scope="col" className="num">Dist. estacao mais prox. (km)</th>
-                <th scope="col">Politica Epistemica</th>
+                <th scope="col" className="num">Dist. estação mais próx. (km)</th>
+                <th scope="col">Política Epistêmica</th>
               </tr>
             </thead>
             <tbody>

@@ -61,6 +61,23 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - Nenhuma operação externa (rede, downloads, web, `git remote`, `git push`) sem autorização explícita por escopo.
 - Preservação integral de evidências anteriores e bloqueio pré-commit contra vazamento de segredos, credenciais ou dados pessoais.
 
+## Execução local rápida (IARA Data Hub Web & Bundle)
+
+As instruções detalhadas da aplicação web estão em [apps/web/README.md](apps/web/README.md). Resumo executivo a partir da raiz do repositório:
+
+```bash
+# 1. Reconstruir e auditar o Public Release Bundle pelo Portão SDC (somente dados públicos, zero Option C)
+uv run --project projects/kw-07 --no-sync python -m iara_hub build-release --json
+
+# 2. Instalar dependências (primeira execução) e verificar TypeScript, testes e build em apps/web/
+cd apps/web
+npm ci
+npm run typecheck
+npm test
+npm run build
+npm run preview
+```
+
 ## Documentos de referência
 
 - Regras operacionais e rigor epistêmico: [AGENTS.md](AGENTS.md)
@@ -80,6 +97,7 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - Pacote operacional, configuração declarativa e checklist (KW-07): [projects/kw-07/README.md](projects/kw-07/README.md), [projects/kw-07/config/pipeline.toml](projects/kw-07/config/pipeline.toml), [evaluations/kw-07/checklist-kw07.md](evaluations/kw-07/checklist-kw07.md)
 - Aquisição, reconciliação SIH-RD e privacidade (KW-08): [evaluations/kw-08/checklist-kw08.md](evaluations/kw-08/checklist-kw08.md), [knowledge/kw-08/kw08-7-commit-and-closure-report.md](knowledge/kw-08/kw08-7-commit-and-closure-report.md)
 - Produto IARA Data Hub & Redesign Público (`PD-01`–`PD-09` / `RC-MVP`): [apps/web/README.md](apps/web/README.md), [product/homologation/rc-mvp-manifest.md](product/homologation/rc-mvp-manifest.md), [evaluations/pd-09/pd09-final-report.md](evaluations/pd-09/pd09-final-report.md)
+- Fechamento, Versionamento e Publicação (`RELEASE-01`): [evaluations/release/release-01-report.md](evaluations/release/release-01-report.md), [evaluations/release/checklist-release-01.md](evaluations/release/checklist-release-01.md)
 
 ## Checklist geral do laboratório
 
@@ -91,4 +109,5 @@ Nenhuma funcionalidade deve ser classificada como **Validado** apenas por existi
 - [x] **KW-06 — Produção e publicação de documentação técnica consolidada** *(Concluída; commit `65b6d79a40e1b8e769e9a63bc5eab9b4ccf88984` — ver [evaluations/kw-06/checklist-kw06.md](evaluations/kw-06/checklist-kw06.md))*
 - [x] **KW-07 — Implementação e operacionalização do IARA Data Hub** *(Concluída; commit `862a2db`, orquestrador CLI e testes validados)*
 - [x] **KW-08 — Aquisição, robustez estatística e controles SDC/Option C** *(Concluída; commit `f03302f`, fechamento em [evaluations/kw-08/checklist-kw08.md](evaluations/kw-08/checklist-kw08.md))*
-- [x] **PD-01 a PD-09 — Construção Web, Portão SDC, Auditoria, Redesign & MVP Público (`RC-MVP`)** *(Concluída no workspace e verificada com capturas Claro/Escuro e suítes integrais — ver [evaluations/pd-09/pd09-final-report.md](evaluations/pd-09/pd09-final-report.md); aguardando revisão de autoria/remoto e commit final autorizado)*
+- [x] **PD-01 a PD-09 — Construção Web, Portão SDC, Auditoria, Redesign & MVP Público (`RC-MVP`)** *(Concluída e consolidada no histórico da branch `main` — ver [evaluations/pd-09/pd09-final-report.md](evaluations/pd-09/pd09-final-report.md))*
+- [x] **RELEASE-01 — Fechamento, Acentuação UI, Capturas Complementares (`M3`/`M4`/`M7`) e Push (`origin/main`)** *(Repositório oficial: https://github.com/enps2015/Antigravity-Knowledge-Lab — ver [evaluations/release/release-01-report.md](evaluations/release/release-01-report.md))*

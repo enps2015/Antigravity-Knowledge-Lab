@@ -62,7 +62,7 @@ export function M4Sanitation() {
   if (!envelope || !seriesMun) {
     return (
       <div className="container">
-        <p className="card">Carregando modulo M4 Saneamento (Censo 2022, SNIS e SINISA)...</p>
+        <p className="card">Carregando módulo M4 Saneamento (Censo 2022, SNIS e SINISA)...</p>
       </div>
     );
   }
@@ -72,21 +72,21 @@ export function M4Sanitation() {
   const alerts: AlertItem[] = [
     {
       id: "m4-regime",
-      title: "Descontinuidade metodologica: SNIS (2017-2022) != SINISA (2023-2024)",
+      title: "Descontinuidade metodológica: SNIS (2017-2022) != SINISA (2023-2024)",
       detail:
-        "Proibido concatenar IN056 com IES0001 em linha continua. Os dois regimes usam denominadores e regras cadastrais distintas (ver aba De-Para ACERTAR).",
+        "Proibido concatenar IN056 com IES0001 em linha contínua. Os dois regimes usam denominadores e regras cadastrais distintas (ver aba De-Para ACERTAR).",
       auditPath: "/dados-qualidade",
     },
     {
       id: "m4-gm24",
-      title: "GM 2024 = Nao em 3 municipios nunca significa 0% domiciliar",
+      title: "GM 2024 = Não em 3 municípios nunca significa 0% domiciliar",
       detail:
-        "Benevides, Santa Barbara do Para e Santa Izabel do Para declararam ausencia de prestador formal de esgotamento (MISSING_DECLARATION_NEG). O Censo 2022 registra 7,17%, 2,93% e 8,09% com rede/fossa ligada.",
+        "Benevides, Santa Bárbara do Pará e Santa Izabel do Pará declararam ausência de prestador formal de esgotamento (MISSING_DECLARATION_NEG). O Censo 2022 registra 7,17%, 2,93% e 8,09% com rede/fossa ligada.",
       auditPath: "/dados-qualidade",
     },
   ];
 
-  // Grafico comparativo Censo 2022 vs SINISA 2024 (nunca converte IES0001 ausente em 0%)
+  // Gráfico comparativo Censo 2022 vs SINISA 2024 (nunca converte IES0001 ausente em 0%)
   const snapNames = data.municipal_snapshot.map((m) => m.municipio);
   const snapChartOption: EChartsCoreOption = {
     tooltip: { trigger: "axis" },
@@ -95,13 +95,13 @@ export function M4Sanitation() {
     yAxis: { type: "value", name: "Cobertura (%)", max: 100 },
     series: [
       {
-        name: "Agua Rede (Censo 2022 8/8)",
+        name: "Água Rede (Censo 2022 8/8)",
         type: "bar",
         itemStyle: { color: "#0072B2" },
         data: data.municipal_snapshot.map((m) => m.censo2022_agua_rede_pct.value),
       },
       {
-        name: "Agua IAG0001 (SINISA 2024 8/8)",
+        name: "Água IAG0001 (SINISA 2024 8/8)",
         type: "bar",
         itemStyle: { color: "#0F4C5C" },
         data: data.municipal_snapshot.map((m) => m.sinisa_iag0001_pct.value),
@@ -165,13 +165,13 @@ export function M4Sanitation() {
     yAxis: { type: "value", name: "%", max: 100 },
     series: [
       {
-        name: axis === "esgoto" ? "SNIS IN056 (Coleta Esgoto)" : axis === "agua" ? "SNIS IN055 (Agua Total)" : "SNIS IN049 (Perdas Dist.)",
+        name: axis === "esgoto" ? "SNIS IN056 (Coleta Esgoto)" : axis === "agua" ? "SNIS IN055 (Água Total)" : "SNIS IN049 (Perdas Dist.)",
         type: "line",
         itemStyle: { color: "#0072B2" },
         data: snisValuesA,
       },
       {
-        name: axis === "esgoto" ? "SNIS IN016 (Trat. s/ Coletado)" : axis === "agua" ? "SNIS IN023 (Agua Urbana)" : "SNIS IN046 (Trat. s/ Agua)",
+        name: axis === "esgoto" ? "SNIS IN016 (Trat. s/ Coletado)" : axis === "agua" ? "SNIS IN023 (Água Urbana)" : "SNIS IN046 (Trat. s/ Água)",
         type: "line",
         itemStyle: { color: "#CC79A7" },
         data: snisValuesB,
@@ -186,13 +186,13 @@ export function M4Sanitation() {
     yAxis: { type: "value", name: "%", max: 100 },
     series: [
       {
-        name: axis === "esgoto" ? "SINISA IES0001 (Coleta Esgoto)" : axis === "agua" ? "SINISA IAG0001 (Agua Total)" : "SINISA IAG2013 (Perdas Dist.)",
+        name: axis === "esgoto" ? "SINISA IES0001 (Coleta Esgoto)" : axis === "agua" ? "SINISA IAG0001 (Água Total)" : "SINISA IAG2013 (Perdas Dist.)",
         type: "bar",
         itemStyle: { color: "#0F4C5C" },
         data: sinisaValuesA,
       },
       {
-        name: axis === "esgoto" ? "SINISA IES2004 (Trat. s/ Coletado)" : axis === "agua" ? "SINISA IAG0002 (Agua Urbana)" : "SINISA IES2003 (Trat. s/ Agua)",
+        name: axis === "esgoto" ? "SINISA IES2004 (Trat. s/ Coletado)" : axis === "agua" ? "SINISA IAG0002 (Água Urbana)" : "SINISA IES2003 (Trat. s/ Água)",
         type: "bar",
         itemStyle: { color: "#009E73" },
         data: sinisaValuesB,
@@ -201,21 +201,21 @@ export function M4Sanitation() {
   };
 
   return (
-    <section className="container" aria-label="Modulo 4 Saneamento">
+    <section className="container" aria-label="Módulo 4 Saneamento">
       <ReturnBreadcrumb />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
         <div>
           <h1 style={{ marginBottom: "4px" }}>M4 — Saneamento (Censo 2022, SNIS &amp; SINISA 2024)</h1>
           <p className="editorial-prose" style={{ marginTop: 0 }}>
-            Recorte: <strong>{selectedSnap ? selectedSnap.municipio : "RMB (8 municipios)"}</strong> | Periodo global:{" "}
-            <span className="mono">{periodScope}</span> | Sem ranking unico ocultando diferencas de cobertura.
+            Recorte: <strong>{selectedSnap ? selectedSnap.municipio : "RMB (8 municípios)"}</strong> | Período global:{" "}
+            <span className="mono">{periodScope}</span> | Sem ranking único ocultando diferenças de cobertura.
           </p>
         </div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
           <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-            Ficha Universal de Transparencia (11 campos)
+            Ficha Universal de Transparência (11 campos)
           </button>
         </div>
       </div>
@@ -230,13 +230,13 @@ export function M4Sanitation() {
             label="Censo 2022 (Domiciliar)"
             value={8}
             state="VALID"
-            unit="de 8 municipios completos"
-            period="Referencia 2022"
-            note="Agua em rede geral + esgoto ligado + fossa rudimentar"
+            unit="de 8 municípios completos"
+            period="Referência 2022"
+            note="Água em rede geral + esgoto ligado + fossa rudimentar"
             transparencyCard={transparency_card}
           />
           <KpiCard
-            label="SINISA 2024 Agua (IAG0001)"
+            label="SINISA 2024 Água (IAG0001)"
             value={8}
             state="VALID"
             unit="de 8 com prestador declarante"
@@ -250,14 +250,14 @@ export function M4Sanitation() {
             state="MISSING_DECLARATION_NEG"
             unit="de 8 respondentes (n=5)"
             period="GM 2024"
-            note="3 municipios declararam ausencia de prestador formal (nunca 0%)"
+            note="3 municípios declararam ausência de prestador formal (nunca 0%)"
             transparencyCard={transparency_card}
           />
           <KpiCard
             label="Investimentos Financeiros (FN/DFN)"
             value={null}
             state={data.investments_availability.state}
-            unit="Nao coletado"
+            unit="Não coletado"
             period="KW-04 / KW-08"
             note={data.investments_availability.note}
             transparencyCard={transparency_card}
@@ -271,7 +271,7 @@ export function M4Sanitation() {
             Censo 2022 vs SINISA 2024
           </button>
           <button type="button" role="tab" aria-selected={tab === "series"} className={`btn ${tab === "series" ? "btn-primary" : ""}`} onClick={() => setTab("series")}>
-            Series Temporais (SNIS | SINISA)
+            Séries Temporais (SNIS | SINISA)
           </button>
           <button type="button" role="tab" aria-selected={tab === "depara"} className={`btn ${tab === "depara" ? "btn-primary" : ""}`} onClick={() => setTab("depara")}>
             De-Para ACERTAR &amp; GM 2024
@@ -279,12 +279,12 @@ export function M4Sanitation() {
         </div>
 
         {tab === "series" && (
-          <div role="group" aria-label="Selecionar eixo da serie temporal" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
+          <div role="group" aria-label="Selecionar eixo da série temporal" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
             <button type="button" className={`btn ${axis === "esgoto" ? "btn-primary" : ""}`} onClick={() => setAxis("esgoto")}>
               Eixo: Esgoto
             </button>
             <button type="button" className={`btn ${axis === "agua" ? "btn-primary" : ""}`} onClick={() => setAxis("agua")}>
-              Eixo: Agua
+              Eixo: Água
             </button>
             <button type="button" className={`btn ${axis === "perdas_trat" ? "btn-primary" : ""}`} onClick={() => setAxis("perdas_trat")}>
               Eixo: Perdas &amp; Tratamento
@@ -297,12 +297,12 @@ export function M4Sanitation() {
         <div className="stack-grid">
           <AccessibleChart
             title="Censo 2022 (Domiciliar 8/8) vs SINISA 2024 (Institucional)"
-            unitSubtitle="Percentual (%) — lacuna em IES0001 nos 3 mun. GM 2024 = Nao nao equivale a 0%"
-            summaryText="Contraste entre cobertura domiciliar medida pelo Censo 2022 e atendimento institucional informado pelos prestadores ao SINISA 2024. Benevides, Sta Barbara e Sta Izabel nao possuem barra IES0001 por declaracao negativa."
+            unitSubtitle="Percentual (%) — lacuna em IES0001 nos 3 mun. GM 2024 = Não não equivale a 0%"
+            summaryText="Contraste entre cobertura domiciliar medida pelo Censo 2022 e atendimento institucional informado pelos prestadores ao SINISA 2024. Benevides, Sta Bárbara e Sta Izabel não possuem barra IES0001 por declaração negativa."
             option={snapChartOption}
             columns={[
-              { key: "mun", label: "Municipio" },
-              { key: "ag22", label: "Agua Censo 22 (%)", numeric: true },
+              { key: "mun", label: "Município" },
+              { key: "ag22", label: "Água Censo 22 (%)", numeric: true },
               { key: "iag", label: "IAG0001 (%)", numeric: true },
               { key: "perda", label: "Perdas IAG2013 (%)", numeric: true },
               { key: "esg22", label: "Esgoto Censo 22 (%)", numeric: true },
@@ -319,17 +319,17 @@ export function M4Sanitation() {
           />
 
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Painel Completo Municipal: Agua, Esgoto, Tratamento e Perdas (8/8)</h2>
+            <h2 style={{ marginTop: 0 }}>Painel Completo Municipal: Água, Esgoto, Tratamento e Perdas (8/8)</h2>
             <p className="editorial-prose" style={{ marginTop: 0 }}>
-              Atencao: quando a coleta de esgoto e residual (ex.: Castanhal <code>IES0001 = 0,72%</code>), <code>IES2004 = 100%</code> reflete apenas o tratamento da fracao minima coletada, nao universalizacao municipal. Por <strong>falacia ecologica</strong>, medias municipais de cobertura nao medem exposicao individual nos domicilios.
+              Atenção: quando a coleta de esgoto é residual (ex.: Castanhal <code>IES0001 = 0,72%</code>), <code>IES2004 = 100%</code> reflete apenas o tratamento da fração mínima coletada, não universalização municipal. Por <strong>falácia ecológica</strong>, médias municipais de cobertura não medem exposição individual nos domicílios.
             </p>
             <div className="table-scroll">
               <table className="sci-table">
                 <thead>
                   <tr>
-                    <th scope="col">Municipio</th>
-                    <th scope="col">Prestador (Agua / Esgoto)</th>
-                    <th scope="col" className="num">Agua Rede Censo 22</th>
+                    <th scope="col">Município</th>
+                    <th scope="col">Prestador (Água / Esgoto)</th>
+                    <th scope="col" className="num">Água Rede Censo 22</th>
                     <th scope="col" className="num">IAG0001 / IAG0002</th>
                     <th scope="col" className="num">Perdas IAG2013</th>
                     <th scope="col" className="num">Esgoto Censo 22</th>
@@ -390,9 +390,9 @@ export function M4Sanitation() {
       {tab === "series" && (
         <div className="stack-grid">
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Selecao Municipal nas Series Fisicamente Separadas: {seriesMun.municipio}</h2>
+            <h2 style={{ marginTop: 0 }}>Seleção Municipal nas Séries Fisicamente Separadas: {seriesMun.municipio}</h2>
             <p className="editorial-prose" style={{ marginTop: 0 }}>
-              Os paineis abaixo mantem separacao fisica rigida entre <strong>SNIS (2017-2022)</strong> e <strong>SINISA (2023-2024)</strong>. Nunca trace continuidade direta entre <code>IN056</code> e <code>IES0001</code>.
+              Os painéis abaixo mantêm separação física rígida entre <strong>SNIS (2017-2022)</strong> e <strong>SINISA (2023-2024)</strong>. Nunca trace continuidade direta entre <code>IN056</code> e <code>IES0001</code>.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
               {data.municipal_series.map((m) => (
@@ -411,8 +411,8 @@ export function M4Sanitation() {
           <div className="grid-2">
             <AccessibleChart
               title={`Regime 1 — SNIS (2017-2022): ${seriesMun.municipio}`}
-              unitSubtitle="Percentual (%) no regime SNIS (formula pre-SINISA)"
-              summaryText={`Serie historica exclusiva do regime SNIS para ${seriesMun.municipio} (2017-2022). Nao respostas historicas permanecem como MISSING_DECLARATION_NEG.`}
+              unitSubtitle="Percentual (%) no regime SNIS (fórmula pré-SINISA)"
+              summaryText={`Série histórica exclusiva do regime SNIS para ${seriesMun.municipio} (2017-2022). Não respostas históricas permanecem como MISSING_DECLARATION_NEG.`}
               option={snisChartOption}
               columns={[
                 { key: "ano", label: "Ano" },
@@ -434,8 +434,8 @@ export function M4Sanitation() {
 
             <AccessibleChart
               title={`Regime 2 — SINISA (2023-2024): ${seriesMun.municipio}`}
-              unitSubtitle="Percentual (%) no regime SINISA (quebra estrutural pos-2022)"
-              summaryText={`Regime SINISA isolado (2023-2024) para ${seriesMun.municipio}. Anos 2025-2026* permanecem nao publicados (MISSING_STRUCTURAL).`}
+              unitSubtitle="Percentual (%) no regime SINISA (quebra estrutural pós-2022)"
+              summaryText={`Regime SINISA isolado (2023-2024) para ${seriesMun.municipio}. Anos 2025-2026* permanecem não publicados (MISSING_STRUCTURAL).`}
               option={sinisaChartOption}
               columns={[
                 { key: "ano", label: "Ano" },
@@ -456,8 +456,8 @@ export function M4Sanitation() {
                 })),
                 ...seriesMun.post_2024_status.map((p) => ({
                   ano: p.ano === 2026 ? "2026*" : String(p.ano),
-                  v1: "MISSING_STRUCTURAL (Nao publicado)",
-                  v2: "MISSING_STRUCTURAL (Nao publicado)",
+                  v1: "MISSING_STRUCTURAL (Não publicado)",
+                  v2: "MISSING_STRUCTURAL (Não publicado)",
                 })),
               ]}
             />
@@ -476,9 +476,9 @@ export function M4Sanitation() {
                     <th scope="col">SINISA</th>
                     <th scope="col">SNIS</th>
                     <th scope="col">Nome Oficial</th>
-                    <th scope="col">Formula SINISA</th>
+                    <th scope="col">Fórmula SINISA</th>
                     <th scope="col">Comparabilidade</th>
-                    {readingMode === "analitico" && <th scope="col">Condicao Bloqueio &amp; Evidencia</th>}
+                    {readingMode === "analitico" && <th scope="col">Condição Bloqueio &amp; Evidência</th>}
                     <th scope="col">Regra IARA</th>
                   </tr>
                 </thead>
@@ -508,13 +508,13 @@ export function M4Sanitation() {
           </article>
 
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Auditoria GM 2024: Municipios Sem Prestador Formal de Esgoto (n=3)</h2>
+            <h2 style={{ marginTop: 0 }}>Auditoria GM 2024: Municípios Sem Prestador Formal de Esgoto (n=3)</h2>
             <div className="grid-3">
               {data.gm_2024_negative_declarations.map((mun) => (
                 <article key={mun.cod_ibge_7} className="card">
                   <h3 style={{ marginTop: 0 }}>{mun.municipio}</h3>
                   <p>
-                    <StateBadge state="MISSING_DECLARATION_NEG" customLabel="GM 2024 Esgoto = Nao" />
+                    <StateBadge state="MISSING_DECLARATION_NEG" customLabel="GM 2024 Esgoto = Não" />
                   </p>
                   <p className="tabular-nums">
                     <strong>Censo 2022 Esgoto Ligado:</strong> {mun.censo2022_esgoto_ligado_pct}%<br />
@@ -535,8 +535,8 @@ export function M4Sanitation() {
         </div>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Guardrails e navegacao contextual de M4">
-        <h2 style={{ marginTop: 0 }}>Guardrails Metodologicos e Navegacao Contextual</h2>
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Guardrails e navegação contextual de M4">
+        <h2 style={{ marginTop: 0 }}>Guardrails Metodológicos e Navegação Contextual</h2>
         <ul>
           {data.guardrails.map((g) => (
             <li key={g}>{g}</li>
@@ -544,13 +544,13 @@ export function M4Sanitation() {
         </ul>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "12px" }}>
           <Link className="btn btn-primary" to={buildModuleUrl("/saude", "M4")}>
-            Explorar M3 Saude (A00-A09)
+            Explorar M3 Saúde (A00-A09)
           </Link>
           <Link className="btn" to={buildModuleUrl("/clima", "M4")}>
             Explorar M5 Clima (INMET/ANA)
           </Link>
           <Link className="btn" to={buildModuleUrl("/territorio", "M4")}>
-            Ver Cenarios A-D em M2
+            Ver Cenários A-D em M2
           </Link>
           <Link className="btn" to={buildModuleUrl("/dados-qualidade", "M4")}>
             Auditar Taxonomia em M7
@@ -559,7 +559,7 @@ export function M4Sanitation() {
             Explorar LOO Saneamento em M6
           </Link>
           <Link className="btn" to={buildModuleUrl("/evidencias-metodos?aba=glossario", "M4")}>
-            Glossario &amp; Fontes em M8
+            Glossário &amp; Fontes em M8
           </Link>
         </div>
       </section>

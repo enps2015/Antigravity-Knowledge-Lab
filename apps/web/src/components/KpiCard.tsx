@@ -24,7 +24,7 @@ export function KpiCard({ label, value, state, unit, period, note, transparencyC
       <div className="kpi-value tabular-nums">{formatTypedMetric(value, state)}</div>
       <div className="kpi-unit">{unit}</div>
       <p className="kpi-period">
-        <strong>Periodo:</strong> {period}
+        <strong>Período:</strong> {period}
       </p>
       <p className="kpi-note">{note}</p>
       <button
@@ -32,7 +32,7 @@ export function KpiCard({ label, value, state, unit, period, note, transparencyC
         className="btn kpi-action"
         onClick={() => openTransparencyCard(transparencyCard)}
       >
-        Ver metodo (11)
+        Ver método (11)
       </button>
     </article>
   );

@@ -1,6 +1,6 @@
 # Identidade Visual Implementada — IARA Data Hub (Versão Pública Final)
 
-> **Status:** **Implementado e aprovado pelo proprietário em `apps/web/`** (`RC-MVP`, [product/homologation/rc-mvp-manifest.md](../homologation/rc-mvp-manifest.md)). Os protótipos iniciais (`p01`–`p17`) permanecem arquivados apenas como referência histórica da escolha estética; a entrega pública final operante em claro e escuro está documentada nas `13` capturas reais em [evaluations/pd-09/screenshots/final-mvp/INDEX.md](../../evaluations/pd-09/screenshots/final-mvp/INDEX.md).
+> **Status:** **Implementado e aprovado pelo proprietário em `apps/web/`** (`RC-MVP`, [product/homologation/rc-mvp-manifest.md](../homologation/rc-mvp-manifest.md)). Os protótipos iniciais (`p01`–`p17`) permanecem arquivados apenas como referência histórica da escolha estética; a entrega pública final operante em claro e escuro está documentada nas `27` capturas reais (`f01`–`f27`) em [evaluations/pd-09/screenshots/final-mvp/INDEX.md](../../evaluations/pd-09/screenshots/final-mvp/INDEX.md).
 
 ---
 

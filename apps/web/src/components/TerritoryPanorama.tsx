@@ -104,7 +104,7 @@ export function TerritoryPanorama({ municipalities }: TerritoryPanoramaProps) {
         },
         series: [
           {
-            name: "Populacao Censo 2022",
+            name: "População Censo 2022",
             type: "map",
             map: "rmb_8mun",
             roam: false,

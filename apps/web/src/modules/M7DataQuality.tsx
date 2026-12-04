@@ -48,7 +48,7 @@ export function M7DataQuality() {
         <div className="card">
           <span className="badge badge-documentado">EST-01 Carregando</span>
           <h1>M7 — Dados &amp; Qualidade</h1>
-          <p>Carregando auditoria de cobertura e Portao SDC...</p>
+          <p>Carregando auditoria de cobertura e Portão SDC...</p>
         </div>
       </section>
     );
@@ -63,12 +63,12 @@ export function M7DataQuality() {
   const alerts: AlertItem[] = [
     {
       id: "m7-k5-note",
-      title: "Portao SDC k >= 5 como piso minimo",
+      title: "Portão SDC k >= 5 como piso mínimo",
       detail: data.sdc_gate_summary.guarantee_disclaimer,
     },
     {
       id: "m7-640-warn",
-      title: "Granularidade longitudinal (nao independente)",
+      title: "Granularidade longitudinal (não independente)",
       detail: data.granularity_warning,
     },
   ];
@@ -80,33 +80,33 @@ export function M7DataQuality() {
       <div className="module-header" style={{ marginTop: "12px" }}>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center", marginBottom: "8px" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
-          <span className="badge badge-validado">Portao SDC: {data.sdc_gate_summary.status}</span>
+          <span className="badge badge-validado">Portão SDC: {data.sdc_gate_summary.status}</span>
           <span className="badge badge-sdc">Option C Protegida ({data.local_only_summary.option_c_excluded_count} locais)</span>
         </div>
-        <h1>M7 — Dados &amp; Qualidade | Nucleo Cobertura e SDC</h1>
+        <h1>M7 — Dados &amp; Qualidade | Núcleo Cobertura e SDC</h1>
         <p className="editorial-prose">
-          Auditoria transparente de disponibilidade das fontes oficiais, separacao rigorosa entre ausencias e zeros
-          observados reais, inventario publico com SHA-256 e governanca de privacidade.
+          Auditoria transparente de disponibilidade das fontes oficiais, separação rigorosa entre ausências e zeros
+          observados reais, inventário público com SHA-256 e governança de privacidade.
         </p>
       </div>
 
       <ConsolidatedAlerts alerts={alerts} sourceModule="M7" />
 
-      <div className="tab-bar" role="tablist" aria-label="Secoes de Dados e Qualidade">
+      <div className="tab-bar" role="tablist" aria-label="Seções de Dados e Qualidade">
         <button type="button" role="tab" className="tab-btn" aria-selected={activeTab === "cobertura"} onClick={() => setActiveTab("cobertura")}>
           Cobertura 8x10
         </button>
         <button type="button" role="tab" className="tab-btn" aria-selected={activeTab === "ausencias"} onClick={() => setActiveTab("ausencias")}>
-          Ausencias vs Zeros Reais
+          Ausências vs Zeros Reais
         </button>
         <button type="button" role="tab" className="tab-btn" aria-selected={activeTab === "sdc"} onClick={() => setActiveTab("sdc")}>
-          Portao SDC &amp; Option C
+          Portão SDC &amp; Option C
         </button>
         <button type="button" role="tab" className="tab-btn" aria-selected={activeTab === "datasets"} onClick={() => setActiveTab("datasets")}>
-          Inventario Publico &amp; Hashes
+          Inventário Público &amp; Hashes
         </button>
         <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-          Ver metodo (11 campos)
+          Ver método (11 campos)
         </button>
       </div>
 
@@ -120,11 +120,11 @@ export function M7DataQuality() {
             <table className="sci-table">
               <thead>
                 <tr>
-                  <th scope="col">Municipio</th>
+                  <th scope="col">Município</th>
                   <th scope="col">Ano</th>
-                  <th scope="col">Populacao</th>
+                  <th scope="col">População</th>
                   <th scope="col">Saneamento</th>
-                  <th scope="col">Saude SIH</th>
+                  <th scope="col">Saúde SIH</th>
                   <th scope="col">Clima INMET</th>
                   <th scope="col">Hidrologia ANA</th>
                 </tr>
@@ -156,7 +156,7 @@ export function M7DataQuality() {
           </div>
           {readingMode === "editorial" && filteredCoverage.length > 24 && (
             <p style={{ marginTop: "8px", fontSize: "0.875rem", color: "var(--text-secondary)" }}>
-              Modo Editorial exibe 24 linhas iniciais; alterne para <strong>Analitica Completa</strong> para ver todas as{" "}
+              Modo Editorial exibe 24 linhas iniciais; alterne para <strong>Analítica Completa</strong> para ver todas as{" "}
               {filteredCoverage.length} linhas.
             </p>
           )}
@@ -164,7 +164,7 @@ export function M7DataQuality() {
       )}
 
       {activeTab === "ausencias" && (
-        <section className="grid-2" aria-label="Taxonomia de ausencias e zeros reais">
+        <section className="grid-2" aria-label="Taxonomia de ausências e zeros reais">
           <article className="card">
             <h2 style={{ marginTop: 0 }}>Taxonomia de Dados Ausentes ({data.missing_taxonomy_summary.total_events} eventos)</h2>
             <ul>
@@ -175,23 +175,23 @@ export function M7DataQuality() {
               ))}
             </ul>
             <p style={{ fontSize: "0.875rem", color: "var(--text-secondary)" }}>
-              Nenhuma lacuna oficial e preenchida por interpolacao silenciosa ou convertida em zero.
+              Nenhuma lacuna oficial é preenchida por interpolação silenciosa ou convertida em zero.
             </p>
           </article>
 
           <article className="card">
             <h2 style={{ marginTop: 0 }}>Zeros Observados Reais Preservados</h2>
             <p>
-              <strong>Zeros explicitos na matriz cientifica:</strong>{" "}
-              <span className="badge badge-zero">{data.real_zeros_summary.matrix_explicit_zeros_total} celulas = 0</span>
+              <strong>Zeros explícitos na matriz científica:</strong>{" "}
+              <span className="badge badge-zero">{data.real_zeros_summary.matrix_explicit_zeros_total} células = 0</span>
             </p>
             <p>
-              <strong>Permanencia hospitalar DIAS_PERM == 0 (SIH-RD):</strong>{" "}
+              <strong>Permanência hospitalar DIAS_PERM == 0 (SIH-RD):</strong>{" "}
               {data.real_zeros_summary.sih_rd_dias_perm_zero_2025} registros em 2025 e{" "}
               {data.real_zeros_summary.sih_rd_dias_perm_zero_2026_parcial} em 2026* parcial.
             </p>
             <p>
-              <strong>Consistencia nulo vs zero real:</strong>{" "}
+              <strong>Consistência nulo vs zero real:</strong>{" "}
               {String(data.real_zeros_summary.strict_null_vs_zero_consistency)}
             </p>
           </article>
@@ -199,11 +199,11 @@ export function M7DataQuality() {
       )}
 
       {activeTab === "sdc" && (
-        <section className="grid-2" aria-label="Status do Portao SDC e Politica Option C">
+        <section className="grid-2" aria-label="Status do Portão SDC e Política Option C">
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Status do Portao SDC (4 Barreiras)</h2>
+            <h2 style={{ marginTop: 0 }}>Status do Portão SDC (4 Barreiras)</h2>
             <p>
-              <strong>Decisao:</strong> <span className="badge badge-validado">{data.sdc_gate_summary.status}</span>{" "}
+              <strong>Decisão:</strong> <span className="badge badge-validado">{data.sdc_gate_summary.status}</span>{" "}
               (limiar k &gt;= {data.sdc_gate_summary.k_min_threshold})
             </p>
             <p>{data.sdc_gate_summary.guarantee_disclaimer}</p>
@@ -216,7 +216,7 @@ export function M7DataQuality() {
             </ul>
             <p>
               <strong>Vazamentos cruzados detectados:</strong> {data.sdc_gate_summary.cross_artifact_leaks} |{" "}
-              <strong>Celulas &lt;5 reconstruiveis:</strong> {data.sdc_gate_summary.reconstructible_small_cells_count}
+              <strong>Células &lt;5 reconstruíveis:</strong> {data.sdc_gate_summary.reconstructible_small_cells_count}
             </p>
           </article>
 
@@ -229,7 +229,7 @@ export function M7DataQuality() {
               {data.local_only_summary.option_c_excluded_bytes.toLocaleString("pt-BR")} bytes)
             </p>
             <p>
-              <strong>Download publico autorizado para arquivos restritos:</strong>{" "}
+              <strong>Download público autorizado para arquivos restritos:</strong>{" "}
               <span className="badge badge-sdc">{String(data.local_only_summary.public_download_allowed)}</span>
             </p>
           </article>
@@ -237,17 +237,17 @@ export function M7DataQuality() {
       )}
 
       {activeTab === "datasets" && (
-        <section className="card" aria-label="Inventario de datasets publicos versionados">
+        <section className="card" aria-label="Inventário de datasets públicos versionados">
           <h2 style={{ marginTop: 0 }}>
-            Inventario de Datasets Publicos Processados ({data.public_datasets.length} artefatos rastreaveis)
+            Inventário de Datasets Públicos Processados ({data.public_datasets.length} artefatos rastreáveis)
           </h2>
           <div className="table-scroll">
             <table className="sci-table">
               <thead>
                 <tr>
                   <th scope="col">Caminho</th>
-                  <th scope="col">Agencia / Origem</th>
-                  <th scope="col">Periodo</th>
+                  <th scope="col">Agência / Origem</th>
+                  <th scope="col">Período</th>
                   <th scope="col" className="num">Bytes</th>
                   <th scope="col">SHA-256</th>
                 </tr>
@@ -268,14 +268,14 @@ export function M7DataQuality() {
         </section>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Integracao M7 com Laboratorio M6 e Evidencias M8">
-        <h2 style={{ marginTop: 0 }}>Navegacao Metodologica e Rastreabilidade</h2>
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Integração M7 com Laboratório M6 e Evidências M8">
+        <h2 style={{ marginTop: 0 }}>Navegação Metodológica e Rastreabilidade</h2>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <Link className="btn btn-primary" to={buildModuleUrl("/evidencias-metodos?aba=matriz", "M7")}>
-            Ver Matriz de Evidencias &amp; 4 Niveis em M8
+            Ver Matriz de Evidências &amp; 4 Níveis em M8
           </Link>
           <Link className="btn" to={buildModuleUrl("/laboratorio", "M7")}>
-            Explorar M6 Laboratorio Cientifico
+            Explorar M6 Laboratório Científico
           </Link>
         </div>
       </section>

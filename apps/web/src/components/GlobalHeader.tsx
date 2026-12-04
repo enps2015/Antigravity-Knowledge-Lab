@@ -4,14 +4,14 @@ import iaraSymbolUrl from "../assets/iara-symbol.svg";
 import { PERIOD_SCOPES, RMB_MUNICIPALITIES, useAppContext, type PeriodScope } from "../context/AppContext";
 
 const MODULE_LINKS = [
-  { to: "/", label: "1. Visao Geral", activeInSlice: true },
-  { to: "/territorio", label: "2. Inteligencia Territorial", activeInSlice: true },
-  { to: "/saude", label: "3. Saude", activeInSlice: true },
+  { to: "/", label: "1. Visão Geral", activeInSlice: true },
+  { to: "/territorio", label: "2. Inteligência Territorial", activeInSlice: true },
+  { to: "/saude", label: "3. Saúde", activeInSlice: true },
   { to: "/saneamento", label: "4. Saneamento", activeInSlice: true },
   { to: "/clima", label: "5. Clima", activeInSlice: true },
-  { to: "/laboratorio", label: "6. Lab Cientifico", activeInSlice: true },
+  { to: "/laboratorio", label: "6. Lab Científico", activeInSlice: true },
   { to: "/dados-qualidade", label: "7. Dados & Qualidade", activeInSlice: true },
-  { to: "/evidencias-metodos", label: "8. Evidencias & Metodos", activeInSlice: true },
+  { to: "/evidencias-metodos", label: "8. Evidências & Métodos", activeInSlice: true },
 ] as const;
 
 function ThemeToggle() {
@@ -67,7 +67,7 @@ export function GlobalHeader() {
             </NavLink>
           </div>
 
-          <nav className="nav-clusters" aria-label="Navegacao principal dos oito modulos">
+          <nav className="nav-clusters" aria-label="Navegação principal dos oito módulos">
             {MODULE_LINKS.map((item) => (
               <NavLink
                 key={item.to}
@@ -88,7 +88,7 @@ export function GlobalHeader() {
         <div className="container context-bar-inner">
           <div className="context-controls">
             <label htmlFor="global-territory-select">
-              <strong>Territorio:</strong>{" "}
+              <strong>Território:</strong>{" "}
               <select
                 id="global-territory-select"
                 className="select-control"
@@ -104,7 +104,7 @@ export function GlobalHeader() {
             </label>
 
             <label htmlFor="global-period-select">
-              <strong>Periodo:</strong>{" "}
+              <strong>Período:</strong>{" "}
               <select
                 id="global-period-select"
                 className="select-control"
@@ -119,7 +119,7 @@ export function GlobalHeader() {
               </select>
             </label>
 
-            <div className="dual-toggle" role="group" aria-label="Modo de experiencia dual">
+            <div className="dual-toggle" role="group" aria-label="Modo de experiência dual">
               <button
                 type="button"
                 aria-pressed={readingMode === "editorial"}
@@ -132,7 +132,7 @@ export function GlobalHeader() {
                 aria-pressed={readingMode === "analitico"}
                 onClick={() => setReadingMode("analitico")}
               >
-                Analitica Completa
+                Analítica Completa
               </button>
             </div>
           </div>

@@ -6,13 +6,13 @@ export type ReadingMode = "editorial" | "analitico";
 export type PeriodScope = "2017-2026" | "2025" | "2026_PARCIAL";
 
 export const PERIOD_SCOPES: ReadonlyArray<{ id: PeriodScope; label: string }> = [
-  { id: "2017-2026", label: "2017-2026* (Serie historica)" },
+  { id: "2017-2026", label: "2017-2026* (Série histórica)" },
   { id: "2025", label: "2025 (12m completo)" },
   { id: "2026_PARCIAL", label: "2026* (Parcial Jan-Set/Out)" },
 ];
 
 export const RMB_MUNICIPALITIES = [
-  { cod: "RMB", name: "RMB Completa (8 municipios)" },
+  { cod: "RMB", name: "RMB Completa (8 municípios)" },
   { cod: "1501402", name: "Belém" },
   { cod: "1500800", name: "Ananindeua" },
   { cod: "1504422", name: "Marituba" },

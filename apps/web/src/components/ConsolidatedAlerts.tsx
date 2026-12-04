@@ -30,12 +30,12 @@ export function ConsolidatedAlerts({
   };
 
   return (
-    <section className="alerts-strip" aria-label="Faixa consolidada de alertas epistemicos">
+    <section className="alerts-strip" aria-label="Faixa consolidada de alertas epistêmicos">
       <div className="alerts-header">
         <div className="alerts-summary">
           <span className="alert-dot" aria-hidden="true" />
           <span>
-            <strong>Alertas Epistemicos Ativos ({alerts.length}):</strong>{" "}
+            <strong>Alertas Epistêmicos Ativos ({alerts.length}):</strong>{" "}
             <span>{alerts.map((a) => a.title).join(" | ")}</span>
           </span>
         </div>

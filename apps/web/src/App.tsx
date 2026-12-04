@@ -29,14 +29,14 @@ function AppShell() {
   return (
     <>
       <a href="#main-region" className="skip-link">
-        Pular para o conteudo principal
+        Pular para o conteúdo principal
       </a>
       <GlobalHeader />
       <main id="main-region" tabIndex={-1}>
         <Suspense
           fallback={
             <div className="container">
-              <p className="card">Carregando modulo do IARA Data Hub...</p>
+              <p className="card">Carregando módulo do IARA Data Hub...</p>
             </div>
           }
         >

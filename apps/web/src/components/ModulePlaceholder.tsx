@@ -19,7 +19,7 @@ export function ModulePlaceholder({
   const buildLink = (path: string) => `${path}?territorio=${territory}&modo=${readingMode}`;
 
   return (
-    <section className="container main-content" aria-label={`Modulo ${code} em fase planejada`}>
+    <section className="container main-content" aria-label={`Módulo ${code} em fase planejada`}>
       <div className="module-header">
         <div style={{ display: "flex", gap: "8px", alignItems: "center", flexWrap: "wrap", marginBottom: "8px" }}>
           <EpistemicBadge level="Documentado" />
@@ -32,11 +32,11 @@ export function ModulePlaceholder({
       </div>
 
       <article className="card">
-        <h2 style={{ marginTop: 0 }}>Escopo ja especificado (aguardando proxima onda)</h2>
+        <h2 style={{ marginTop: 0 }}>Escopo já especificado (aguardando próxima onda)</h2>
         <p>
-          Este modulo faz parte dos oito modulos oficiais do IARA Data Hub e possui especificacao funcional e
-          wireflows concluidos na PD-02/PD-03. Na <strong>Onda 5A (Primeiro Incremento Vertical)</strong>, a entrega
-          funcional concentra-se em M1, M2 e M7 com Portao SDC e Release Bundle reais.
+          Este módulo faz parte dos oito módulos oficiais do IARA Data Hub e possui especificação funcional e
+          wireflows concluídos na PD-02/PD-03. Na <strong>Onda 5A (Primeiro Incremento Vertical)</strong>, a entrega
+          funcional concentra-se em M1, M2 e M7 com Portão SDC e Release Bundle reais.
         </p>
         <ul>
           {plannedScope.map((item) => (
@@ -45,10 +45,10 @@ export function ModulePlaceholder({
         </ul>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "16px" }}>
           <Link className="btn btn-primary" to={buildLink("/")}>
-            Voltar para M1 Visao Geral
+            Voltar para M1 Visão Geral
           </Link>
           <Link className="btn" to={buildLink("/territorio")}>
-            Explorar M2 Inteligencia Territorial
+            Explorar M2 Inteligência Territorial
           </Link>
           <Link className="btn" to={buildLink("/dados-qualidade")}>
             Auditar dados em M7

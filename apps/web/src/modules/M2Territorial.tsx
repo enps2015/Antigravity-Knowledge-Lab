@@ -42,8 +42,8 @@ export function M2Territorial() {
     return (
       <section className="container main-content" role="alert">
         <div className="card" style={{ background: "var(--system-error-bg)", borderColor: "var(--system-error-border)" }}>
-          <span className="badge badge-error">EST-02 Erro Tecnico</span>
-          <h1>Erro ao carregar M2 — Inteligencia Territorial</h1>
+          <span className="badge badge-error">EST-02 Erro Técnico</span>
+          <h1>Erro ao carregar M2 — Inteligência Territorial</h1>
           <p>{error}</p>
         </div>
       </section>
@@ -55,8 +55,8 @@ export function M2Territorial() {
       <section className="container main-content" aria-busy="true">
         <div className="card">
           <span className="badge badge-documentado">EST-01 Carregando</span>
-          <h1>M2 — Inteligencia Territorial</h1>
-          <p>Carregando cenarios A-D e mapa TopoJSON...</p>
+          <h1>M2 — Inteligência Territorial</h1>
+          <p>Carregando cenários A-D e mapa TopoJSON...</p>
         </div>
       </section>
     );
@@ -68,7 +68,7 @@ export function M2Territorial() {
   const alerts: AlertItem[] = [
     {
       id: "al-no-ranking",
-      title: "Proibido ranking unico universal",
+      title: "Proibido ranking único universal",
       detail: data.no_universal_ranking_warning,
       auditPath: "/dados-qualidade",
     },
@@ -78,7 +78,7 @@ export function M2Territorial() {
             id: "al-sinisa-n5",
             title: "Subamostra SINISA 2024 (n=5)",
             detail:
-              "Benevides, Santa Barbara do Para e Santa Izabel do Para declararam ausencia de prestador de esgoto (GM 2024 = Nao) e ficam marcados como EXCLUIDO_IES0001_AUSENTE (nunca 0%).",
+              "Benevides, Santa Bárbara do Pará e Santa Izabel do Pará declararam ausência de prestador de esgoto (GM 2024 = Não) e ficam marcados como EXCLUIDO_IES0001_AUSENTE (nunca 0%).",
             auditPath: "/dados-qualidade",
           },
         ]
@@ -91,19 +91,19 @@ export function M2Territorial() {
   };
 
   return (
-    <section className="container main-content" aria-label="M2 Inteligencia Territorial">
+    <section className="container main-content" aria-label="M2 Inteligência Territorial">
       <div className="module-header">
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center", marginBottom: "8px" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
-          <span className="badge badge-validado">4 Cenarios Explicitos (A-D)</span>
+          <span className="badge badge-validado">4 Cenários Explícitos (A-D)</span>
         </div>
-        <h1>M2 — Inteligencia Territorial (RMB: 8 Municipios)</h1>
+        <h1>M2 — Inteligência Territorial (RMB: 8 Municípios)</h1>
         <p className="editorial-prose">{data.no_universal_ranking_warning}</p>
       </div>
 
       <ConsolidatedAlerts alerts={alerts} sourceModule="M2" />
 
-      <section className="card" style={{ marginTop: "16px" }} aria-label="Controles de cenario e fonte de saneamento">
+      <section className="card" style={{ marginTop: "16px" }} aria-label="Controles de cenário e fonte de saneamento">
         <div style={{ display: "flex", flexWrap: "wrap", gap: "16px", alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center" }}>
             <div>
@@ -119,32 +119,32 @@ export function M2Territorial() {
             </div>
 
             <label htmlFor="m2-map-scenario">
-              <strong>Cenario no Mapa: </strong>
+              <strong>Cenário no Mapa: </strong>
               <select
                 id="m2-map-scenario"
                 className="select-control"
                 value={mapScenario}
                 onChange={(e) => setMapScenario(e.target.value as "A" | "B" | "C" | "D")}
               >
-                <option value="A">Cenario A — Deficit Sanitario (Censo 2022)</option>
-                <option value="B">Cenario B — Carga Relativa AIH (2025)</option>
-                <option value="C">Cenario C — Volume Absoluto (2025)</option>
-                <option value="D">Cenario D — Lacunas Informacionais</option>
+                <option value="A">Cenário A — Déficit Sanitário (Censo 2022)</option>
+                <option value="B">Cenário B — Carga Relativa AIH (2025)</option>
+                <option value="C">Cenário C — Volume Absoluto (2025)</option>
+                <option value="D">Cenário D — Lacunas Informacionais</option>
               </select>
             </label>
           </div>
 
           <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-            Ver metodo (11 campos)
+            Ver método (11 campos)
           </button>
         </div>
       </section>
 
-      <section style={{ marginTop: "20px" }} aria-label="Comparacao simultanea dos quatro cenarios A-D">
+      <section style={{ marginTop: "20px" }} aria-label="Comparação simultânea dos quatro cenários A-D">
         <h2 style={{ marginBottom: "12px" }}>
           {readingMode === "editorial"
-            ? "Resumo Editorial Guiado: Top 3 por Cenario (Sem Ranking Unico)"
-            : "Os Quatro Cenarios Explicitos (A-D) e Criterios"}
+            ? "Resumo Editorial Guiado: Top 3 por Cenário (Sem Ranking Único)"
+            : "Os Quatro Cenários Explícitos (A-D) e Critérios"}
         </h2>
         <div className="grid-4">
           {data.scenarios.map((sc) => {
@@ -197,12 +197,12 @@ export function M2Territorial() {
             Ficha Territorial: {selectedMun.municipio} (<span className="mono">{selectedMun.cod_ibge_7}</span>)
           </h2>
           <p>
-            <strong>Vigencia legal RMB:</strong> desde {selectedMun.vigencia_legal_inicio} (
-            {selectedMun.in_historico_7_pre2023 ? "no historico de 7 mun. pre-2023" : "incorporada em 2023 via LC 164/2023"}).
+            <strong>Vigência legal RMB:</strong> desde {selectedMun.vigencia_legal_inicio} (
+            {selectedMun.in_historico_7_pre2023 ? "no histórico de 7 mun. pré-2023" : "incorporada em 2023 via LC 164/2023"}).
           </p>
           <div className="grid-4">
             <div>
-              <strong>Agua Censo 2022:</strong> {selectedMun.censo2022_agua_rede_pct.value}%
+              <strong>Água Censo 2022:</strong> {selectedMun.censo2022_agua_rede_pct.value}%
             </div>
             <div>
               <strong>Esgoto Censo 2022:</strong> {selectedMun.censo2022_esgoto_ligado_pct.value}%
@@ -212,26 +212,26 @@ export function M2Territorial() {
               {formatTypedMetric(selectedMun.sinisa_ies0001.value, selectedMun.sinisa_ies0001.state, "%")}
             </div>
             <div>
-              <strong>AIHs RES / MOV (2025):</strong> {selectedMun.sih_res_2025.value} / {selectedMun.sih_loc_2025.value} (razao{" "}
+              <strong>AIHs RES / MOV (2025):</strong> {selectedMun.sih_res_2025.value} / {selectedMun.sih_loc_2025.value} (razão{" "}
               {selectedMun.razao_loc_sobre_res_2025})
             </div>
           </div>
         </article>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Matriz de sensibilidade e comparacao municipal">
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Matriz de sensibilidade e comparação municipal">
         <h2 style={{ marginTop: 0 }}>
-          Matriz Comparativa e Sensibilidade ({readingMode === "analitico" ? "Completa" : "Sintese A-D"})
+          Matriz Comparativa e Sensibilidade ({readingMode === "analitico" ? "Completa" : "Síntese A-D"})
         </h2>
         <p className="editorial-prose" style={{ marginTop: 0 }}>
-          <strong>Alerta de falacia ecologica:</strong> indicadores municipais agregados descrevem perfis territoriais e nao podem ser atribuidos a individuos nem interpretados como causalidade direta entre saneamento e internacoes.
+          <strong>Alerta de falácia ecológica:</strong> indicadores municipais agregados descrevem perfis territoriais e não podem ser atribuídos a indivíduos nem interpretados como causalidade direta entre saneamento e internações.
         </p>
 
         <div className="table-scroll desktop-table-only">
           <table className="sci-table">
             <thead>
               <tr>
-                <th scope="col">Municipio</th>
+                <th scope="col">Município</th>
                 <th scope="col" className="num">Cen. A</th>
                 <th scope="col" className="num">Cen. B</th>
                 <th scope="col" className="num">Cen. C</th>
@@ -292,7 +292,7 @@ export function M2Territorial() {
             <article key={m.cod_ibge_7} className="card">
               <h3 style={{ marginTop: 0 }}>{m.municipio}</h3>
               <p className="tabular-nums">
-                Posicoes: A={m.positions.A}o | B={m.positions.B}o | C={m.positions.C}o | D={m.positions.D}o (Amp. {m.sensitivity.amplitude_A_D})
+                Posições: A={m.positions.A}o | B={m.positions.B}o | C={m.positions.C}o | D={m.positions.D}o (Amp. {m.sensitivity.amplitude_A_D})
               </p>
               <p>
                 SINISA 2024 IES0001:{" "}
@@ -307,7 +307,7 @@ export function M2Territorial() {
             Auditar lacunas e regras SINISA em M7
           </Link>
           <Link className="btn" to={`/saude?territorio=${territory}&modo=${readingMode}&from=M2`}>
-            Explorar M3 Saude (RES vs MOV)
+            Explorar M3 Saúde (RES vs MOV)
           </Link>
           <Link className="btn" to={`/saneamento?territorio=${territory}&modo=${readingMode}&from=M2`}>
             Explorar M4 Saneamento (Censo vs SINISA)

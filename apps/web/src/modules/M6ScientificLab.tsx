@@ -44,7 +44,7 @@ export function M6ScientificLab() {
         if (active) setEnvelope(res);
       })
       .catch((err: unknown) => {
-        if (active) setError(err instanceof Error ? err.message : "Erro ao carregar M6 Laboratorio Cientifico");
+        if (active) setError(err instanceof Error ? err.message : "Erro ao carregar M6 Laboratório Científico");
       });
     return () => {
       active = false;
@@ -60,7 +60,7 @@ export function M6ScientificLab() {
     return (
       <div className="container">
         <p className="card" role="alert">
-          Erro ao carregar M6 Laboratorio Cientifico: {error}
+          Erro ao carregar M6 Laboratório Científico: {error}
         </p>
       </div>
     );
@@ -68,7 +68,7 @@ export function M6ScientificLab() {
   if (!envelope) {
     return (
       <div className="container">
-        <p className="card">Carregando M6 — Laboratorio Cientifico (NB2, 4 Lags, Diagnosticos &amp; LOO)...</p>
+        <p className="card">Carregando M6 — Laboratório Científico (NB2, 4 Lags, Diagnósticos &amp; LOO)...</p>
       </div>
     );
   }
@@ -81,21 +81,21 @@ export function M6ScientificLab() {
   const alerts: AlertItem[] = [
     {
       id: "m6-inconclusivo",
-      title: "Status epistemico: EXPLORATORIO / INCONCLUSIVO (70/72 modelos NB2 p >= 0,05)",
+      title: "Status epistêmico: EXPLORATÓRIO / INCONCLUSIVO (70/72 modelos NB2 p >= 0,05)",
       detail:
-        "A associacao original chuva-AIH (rho = 0,3480 em 58m) nao resistiu aos ajustes empregados (tendencia, sazonalidade, HAC, GLSAR e Holm-Bonferroni). Ljung-Box >= 0,05 isolado nao valida adequacao causal.",
+        "A associação original chuva-AIH (rho = 0,3480 em 58m) não resistiu aos ajustes empregados (tendência, sazonalidade, HAC, GLSAR e Holm-Bonferroni). Ljung-Box >= 0,05 isolado não valida adequação causal.",
       auditPath: "/evidencias-metodos",
     },
     {
       id: "m6-scope-belem",
-      title: "Restricao territorial: serie mensal modela exclusivamente Belem (INMET A201)",
+      title: "Restrição territorial: série mensal modela exclusivamente Belém (INMET A201)",
       detail:
-        "Demais 6 municipios nao tem estacao INMET local (proibida extrapolacao). Analise LOO transversal (n=8) tem potencia de apenas 22,1% para rho = 0,50.",
+        "Demais 6 municípios não têm estação INMET local (proibida extrapolação). Análise LOO transversal (n=8) tem potência de apenas 22,1% para rho = 0,50.",
       auditPath: "/clima",
     },
   ];
 
-  // Aba 1: 4 lags simultaneos (proibido filtrar lag isolado)
+  // Aba 1: 4 lags simultâneos (proibido filtrar lag isolado)
   const lagRowsForWindow = data.lag_analysis
     .filter((r) => (lagWindow === "58m" ? r.serie_clima.includes("58m") : r.serie_clima.includes("64m")))
     .sort((a, b) => a.lag_meses - b.lag_meses);
@@ -107,14 +107,14 @@ export function M6ScientificLab() {
     yAxis: { type: "value", name: "Spearman rho" },
     series: [
       {
-        name: "Spearman Original (nao ajustado)",
+        name: "Spearman Original (não ajustado)",
         type: "bar",
         itemStyle: { color: "#94A3B8" },
         data: lagRowsForWindow.map((r) => r.spearman_orig_rho),
         markLine: { data: [{ yAxis: 0, name: "Linha nula (rho = 0)" }], lineStyle: { color: "#B91C1C", type: "dashed" } },
       },
       {
-        name: "Spearman Ajustado (tendencia + sazonalidade)",
+        name: "Spearman Ajustado (tendência + sazonalidade)",
         type: "bar",
         itemStyle: {
           color: "#0F4C5C",
@@ -147,10 +147,10 @@ export function M6ScientificLab() {
   const cooksChartOption: EChartsCoreOption = {
     tooltip: { trigger: "axis" },
     xAxis: { type: "category", data: cooksTop5.map((c) => c.ano_mes) },
-    yAxis: { type: "value", name: "Distancia de Cook" },
+    yAxis: { type: "value", name: "Distância de Cook" },
     series: [
       {
-        name: "Distancia de Cook",
+        name: "Distância de Cook",
         type: "bar",
         data: cooksTop5.map((c) =>
           c.cooks_d >= 0.5
@@ -199,22 +199,22 @@ export function M6ScientificLab() {
   };
 
   return (
-    <section className="container" aria-label="Modulo 6 Laboratorio Cientifico">
+    <section className="container" aria-label="Módulo 6 Laboratório Científico">
       <ReturnBreadcrumb />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
         <div>
-          <h1 style={{ marginBottom: "4px" }}>M6 — Laboratorio Cientifico (Belem NB2 &amp; LOO RMB)</h1>
+          <h1 style={{ marginBottom: "4px" }}>M6 — Laboratório Científico (Belém NB2 &amp; LOO RMB)</h1>
           <p className="editorial-prose" style={{ marginTop: 0 }}>
-            Auditoria reprodutivel sem recalculo no cliente | Territorio global: <strong>{selectedMunName}</strong> | Periodo:{" "}
-            <span className="mono">{periodScope}</span> | Modo: <strong>{readingMode === "analitico" ? "Analitico" : "Editorial"}</strong>.
+            Auditoria reprodutível sem recálculo no cliente | Território global: <strong>{selectedMunName}</strong> | Período:{" "}
+            <span className="mono">{periodScope}</span> | Modo: <strong>{readingMode === "analitico" ? "Analítico" : "Editorial"}</strong>.
           </p>
         </div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
-          <span className="badge badge-sdc">Inconclusivo / Nao Causal</span>
+          <span className="badge badge-sdc">Inconclusivo / Não Causal</span>
           <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-            Ficha Universal de Transparencia (11 campos)
+            Ficha Universal de Transparência (11 campos)
           </button>
         </div>
       </div>
@@ -223,11 +223,11 @@ export function M6ScientificLab() {
         <article
           className="card"
           role="region"
-          aria-label="Aviso de restricao territorial da serie mensal"
+          aria-label="Aviso de restrição territorial da série mensal"
           style={{ marginTop: "12px", borderLeft: "4px solid var(--accent-partial)" }}
         >
-          <strong>Nota territorial (HEUR-04):</strong> Voce selecionou <strong>{selectedMunName}</strong>, mas os modelos mensais chuva-AIH (<code>58m</code>/<code>64m</code>, <code>NB2</code>) analisam{" "}
-          <strong>exclusivamente Belem (INMET A201)</strong>. Seu municipio permanece destacado na aba <strong>Sensibilidade LOO (n=8)</strong>.
+          <strong>Nota territorial (HEUR-04):</strong> Você selecionou <strong>{selectedMunName}</strong>, mas os modelos mensais chuva-AIH (<code>58m</code>/<code>64m</code>, <code>NB2</code>) analisam{" "}
+          <strong>exclusivamente Belém (INMET A201)</strong>. Seu município permanece destacado na aba <strong>Sensibilidade LOO (n=8)</strong>.
         </article>
       )}
 
@@ -235,7 +235,7 @@ export function M6ScientificLab() {
 
       <EditorialContrastBox shows={data.editorial_contrast.shows} doesNotProve={data.editorial_contrast.does_not_prove} />
 
-      <section style={{ marginTop: "16px" }} aria-label="Indicadores sinteticos do laboratorio">
+      <section style={{ marginTop: "16px" }} aria-label="Indicadores sintéticos do laboratório">
         <div className="grid-4">
           <KpiCard
             label="Grade de Estabilidade NB2"
@@ -243,7 +243,7 @@ export function M6ScientificLab() {
             state="VALID"
             unit={`de ${gridSummary.total_models_evaluated} modelos com p >= 0,05`}
             period="IRR [0,9138..1,1349]"
-            note="Apenas 2/72 submodelos pontuais sem correcao ficaram < 0,05"
+            note="Apenas 2/72 submodelos pontuais sem correção ficaram < 0,05"
             transparencyCard={transparency_card}
           />
           <KpiCard
@@ -251,8 +251,8 @@ export function M6ScientificLab() {
             value={ljungBox12Dynamic64m}
             state="VALID"
             unit={`p-valor (< 0,05) vs Lag 6 p=${ljungBox6Dynamic64m}`}
-            period="Belem 64m (2021-2026-06)"
-            note="Indica autocorrelacao sazonal residual nao eliminada"
+            period="Belém 64m (2021-2026-06)"
+            note="Indica autocorrelação sazonal residual não eliminada"
             transparencyCard={transparency_card}
           />
           <KpiCard
@@ -260,44 +260,44 @@ export function M6ScientificLab() {
             value={gridSummary.top5_influential_months[0].cooks_d}
             state="VALID"
             unit={`em ${gridSummary.top5_influential_months[0].ano_mes} (hat=0,4523)`}
-            period="Diagnostico de influencia"
-            note="Exclusao de top-2 influentes nao estabilizou efeito positivo"
+            period="Diagnóstico de influência"
+            note="Exclusão de top-2 influentes não estabilizou efeito positivo"
             transparencyCard={transparency_card}
           />
           <KpiCard
-            label="Potencia Prospectiva LOO (n=8)"
+            label="Potência Prospectiva LOO (n=8)"
             value={powerN8Pct}
             state="VALID"
             unit={`% para detectar rho=0,50 (${powerN5Pct}% em n=5)`}
             period="Saneamento x AIH 2025"
-            note={`Desenho prospectivo (alpha=0,05); minimo |rho|>=${data.loo_sensitivity.power_diagnostics.n8_alpha05.min_abs_spearman_p05}`}
+            note={`Desenho prospectivo (alpha=0,05); mínimo |rho|>=${data.loo_sensitivity.power_diagnostics.n8_alpha05.min_abs_spearman_p05}`}
             transparencyCard={transparency_card}
           />
         </div>
       </section>
 
-      <section className="card" style={{ marginTop: "16px" }} aria-label="Organizacao cientifica separada (Bloco A1)">
+      <section className="card" style={{ marginTop: "16px" }} aria-label="Organização científica separada (Bloco A1)">
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "8px" }}>
-          <h2 style={{ margin: 0 }}>Enquadramento Cientifico Separado (9 Blocos Auditaveis)</h2>
+          <h2 style={{ margin: 0 }}>Enquadramento Científico Separado (9 Blocos Auditáveis)</h2>
           <Link className="btn btn-link" to={buildModuleUrl("/evidencias-metodos?aba=protocolos", "M6")}>
             Conferir Protocolo Oficial em M8 &rarr;
           </Link>
         </div>
         <div className="grid-3" style={{ marginTop: "12px" }}>
-          <div><strong>1. Pergunta cientifica:</strong> {sf.pergunta_cientifica}</div>
-          <div><strong>2. Hipotese:</strong> {sf.hipotese}</div>
+          <div><strong>1. Pergunta científica:</strong> {sf.pergunta_cientifica}</div>
+          <div><strong>2. Hipótese:</strong> {sf.hipotese}</div>
           <div><strong>3. Dados utilizados:</strong> {sf.dados_utilizados}</div>
-          <div><strong>4. Desenho analitico:</strong> {sf.desenho_analitico}</div>
-          <div><strong>5. Metodo estatistico:</strong> {sf.metodo_estatistico}</div>
+          <div><strong>4. Desenho analítico:</strong> {sf.desenho_analitico}</div>
+          <div><strong>5. Método estatístico:</strong> {sf.metodo_estatistico}</div>
           <div><strong>6. Resultado observado:</strong> {sf.resultado_observado}</div>
-          <div><strong>7. Diagnosticos-chave:</strong> {sf.diagnosticos_chave}</div>
-          <div><strong>8. Limitacoes:</strong> {sf.limitacoes}</div>
-          <div><strong>9. Interpretacao permitida:</strong> {sf.interpretacao_permitida}</div>
+          <div><strong>7. Diagnósticos-chave:</strong> {sf.diagnosticos_chave}</div>
+          <div><strong>8. Limitações:</strong> {sf.limitacoes}</div>
+          <div><strong>9. Interpretação permitida:</strong> {sf.interpretacao_permitida}</div>
         </div>
       </section>
 
       <div className="card" style={{ marginTop: "16px", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "12px", alignItems: "center" }}>
-        <div role="tablist" aria-label="Bancadas do Laboratorio Cientifico" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+        <div role="tablist" aria-label="Bancadas do Laboratório Científico" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button type="button" role="tab" aria-selected={tab === "lags"} className={`btn ${tab === "lags" ? "btn-primary" : ""}`} onClick={() => setTab("lags")}>
             Lags (0..3) &amp; Holm-Bonferroni
           </button>
@@ -305,7 +305,7 @@ export function M6ScientificLab() {
             Modelos NB2 (58m / 64m &amp; Grade 72)
           </button>
           <button type="button" role="tab" aria-selected={tab === "diagnosticos"} className={`btn ${tab === "diagnosticos" ? "btn-primary" : ""}`} onClick={() => setTab("diagnosticos")}>
-            Diagnosticos (Ljung-Box &amp; Cook D)
+            Diagnósticos (Ljung-Box &amp; Cook D)
           </button>
           <button type="button" role="tab" aria-selected={tab === "loo"} className={`btn ${tab === "loo" ? "btn-primary" : ""}`} onClick={() => setTab("loo")}>
             Sensibilidade LOO (n=8 / n=5)
@@ -313,7 +313,7 @@ export function M6ScientificLab() {
         </div>
 
         {(tab === "lags" || tab === "nb2") && (
-          <div role="group" aria-label="Selecionar janela da serie de Belem" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
+          <div role="group" aria-label="Selecionar janela da série de Belém" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
             <button type="button" className={`btn ${lagWindow === "58m" ? "btn-primary" : ""}`} onClick={() => setLagWindow("58m")}>
               Janela 58m (KW-05: 2021-2025)
             </button>
@@ -327,9 +327,9 @@ export function M6ScientificLab() {
       {tab === "lags" && (
         <div className="stack-grid">
           <AccessibleChart
-            title={`Analise Conjunta dos 4 Lags (0..3 meses) em Belem — Janela ${lagWindow}`}
-            unitSubtitle="Spearman rho bruto vs ajustado (residuos apos tendencia + sazonalidade); todos os 4 lags juntos"
-            summaryText="Exibicao simultanea obrigatoria dos lags 0, 1, 2 e 3. Mesmo onde o rho bruto parecia positivo (0,3480 em 58m lag 0), apos ajuste e correcao Holm-Bonferroni nenhum lag manteve associacao estatistica."
+            title={`Análise Conjunta dos 4 Lags (0..3 meses) em Belém — Janela ${lagWindow}`}
+            unitSubtitle="Spearman rho bruto vs ajustado (resíduos após tendência + sazonalidade); todos os 4 lags juntos"
+            summaryText="Exibição simultânea obrigatória dos lags 0, 1, 2 e 3. Mesmo onde o rho bruto parecia positivo (0,3480 em 58m lag 0), após ajuste e correção Holm-Bonferroni nenhum lag manteve associação estatística."
             option={lagChartOption}
             columns={[
               { key: "lag", label: "Lag" },
@@ -350,13 +350,13 @@ export function M6ScientificLab() {
           />
 
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Interpretacao Temporal e Estrutura de Base em Belem</h2>
+            <h2 style={{ marginTop: 0 }}>Interpretação Temporal e Estrutura de Base em Belém</h2>
             <p className="editorial-prose">
-              Decomposicao de base (<code>n = {tsDiag.n_total_aih_months}</code> meses AIH, <code>{tsDiag.n_climate_kw05}m</code> KW-05 /{" "}
-              <code>{tsDiag.n_climate_kw08_ext}m</code> KW-08): tendencia linear + degrau pos-2022 + sazonalidade explicam{" "}
-              <strong>R² = {tsDiag.ols_trend_seasonality_log_r2}</strong> da variancia em log(AIH), com Ljung-Box original{" "}
+              Decomposição de base (<code>n = {tsDiag.n_total_aih_months}</code> meses AIH, <code>{tsDiag.n_climate_kw05}m</code> KW-05 /{" "}
+              <code>{tsDiag.n_climate_kw08_ext}m</code> KW-08): tendência linear + degrau pós-2022 + sazonalidade explicam{" "}
+              <strong>R² = {tsDiag.ols_trend_seasonality_log_r2}</strong> da variância em log(AIH), com Ljung-Box original{" "}
               <code>p = {tsDiag.ljungbox_log_orig_lag6_p}</code> e residual OLS lag 6{" "}
-              <code>p = {tsDiag.ljungbox_log_resid_lag6_p}</code>. Meses sem completude climaticamente valida em KW-05:{" "}
+              <code>p = {tsDiag.ljungbox_log_resid_lag6_p}</code>. Meses sem completude climaticamente válida em KW-05:{" "}
               <span className="mono">{tsDiag.missing_climate_months_kw05.join(", ")}</span>.
             </p>
           </article>
@@ -368,9 +368,9 @@ export function M6ScientificLab() {
           <article className="card">
             <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px", alignItems: "center" }}>
               <div>
-                <h2 style={{ margin: 0 }}>Modelos Binomial Negativa (NB2) — Sem Selecao Pos-Hoc</h2>
+                <h2 style={{ margin: 0 }}>Modelos Binomial Negativa (NB2) — Sem Seleção Pós-Hoc</h2>
                 <p style={{ margin: "4px 0 0", fontSize: "0.875rem", color: "var(--text-secondary)" }}>
-                  {gridSummary.models_p_ge_005}/{gridSummary.total_models_evaluated} especificacoes sem evidencia estatistica (p &gt;= 0,05 — nao prova efeito nulo; especificacoes dependentes da mesma serie de Belem, p HAC sem correcao multipla).{" "}
+                  {gridSummary.models_p_ge_005}/{gridSummary.total_models_evaluated} especificações sem evidência estatística (p &gt;= 0,05 — não prova efeito nulo; especificações dependentes da mesma série de Belém, p HAC sem correção múltipla).{" "}
                   {gridSummary.nickell_hurwicz_note}
                 </p>
               </div>
@@ -380,7 +380,7 @@ export function M6ScientificLab() {
                   className={`btn ${nb2View === "explanatory24" ? "btn-primary" : ""}`}
                   onClick={() => setNb2View("explanatory24")}
                 >
-                  24 Especificacoes (KW-08.3 — {lagWindow})
+                  24 Especificações (KW-08.3 — {lagWindow})
                 </button>
                 <button
                   type="button"
@@ -397,7 +397,7 @@ export function M6ScientificLab() {
                 <table className="sci-table">
                   <thead>
                     <tr>
-                      <th scope="col">Especificacao ({lagWindow})</th>
+                      <th scope="col">Especificação ({lagWindow})</th>
                       <th scope="col" className="num">Lag</th>
                       <th scope="col" className="num">n</th>
                       <th scope="col" className="num">Disp. Poisson</th>
@@ -428,7 +428,7 @@ export function M6ScientificLab() {
             ) : (
               <div style={{ marginTop: "12px" }}>
                 <label htmlFor="nb2-scenario-filter">
-                  <strong>Filtrar cenario de estabilidade (72 avaliados):</strong>{" "}
+                  <strong>Filtrar cenário de estabilidade (72 avaliados):</strong>{" "}
                   <select
                     id="nb2-scenario-filter"
                     className="select-control"
@@ -444,7 +444,7 @@ export function M6ScientificLab() {
                   <table className="sci-table">
                     <thead>
                       <tr>
-                        <th scope="col">Cenario</th>
+                        <th scope="col">Cenário</th>
                         <th scope="col">Modelo / Sazonalidade</th>
                         <th scope="col" className="num">Lag / n</th>
                         <th scope="col" className="num">IRR (IC95%)</th>
@@ -475,7 +475,7 @@ export function M6ScientificLab() {
                 {readingMode === "editorial" && stabilityFiltered.length > 20 && (
                   <p style={{ marginTop: "8px", marginBottom: 0, color: "var(--text-secondary)" }}>
                     Modo Editorial exibe os primeiros {visibleStabilityRows.length} de {stabilityFiltered.length} submodelos filtrados. Alterne para{" "}
-                    <strong>Analitica Completa</strong> no cabecalho para inspecionar todos os submodelos da grade.
+                    <strong>Analítica Completa</strong> no cabeçalho para inspecionar todos os submodelos da grade.
                   </p>
                 )}
               </div>
@@ -491,14 +491,14 @@ export function M6ScientificLab() {
               <article key={dg.id} className="card">
                 <h2 style={{ marginTop: 0, fontSize: "1.0625rem" }}>{dg.title}</h2>
                 <p><strong>O que avalia:</strong> {dg.what_it_evaluates}</p>
-                <p><strong>Por que e importante:</strong> {dg.why_it_matters}</p>
+                <p><strong>Por que é importante:</strong> {dg.why_it_matters}</p>
                 <p><strong>Resultado observado:</strong> {dg.observed_result}</p>
-                <p><strong>Criterio de interpretacao:</strong> {dg.interpretation_criterion}</p>
-                <p><strong>Limitacao:</strong> {dg.limitation}</p>
+                <p><strong>Critério de interpretação:</strong> {dg.interpretation_criterion}</p>
+                <p><strong>Limitação:</strong> {dg.limitation}</p>
                 <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "6px", fontSize: "0.8125rem" }}>
                   <span className="mono">{dg.source_artifact}</span>
                   <Link className="btn btn-link" to={buildModuleUrl(dg.m8_anchor, "M6")}>
-                    Ver definicao em M8
+                    Ver definição em M8
                   </Link>
                 </div>
               </article>
@@ -506,16 +506,16 @@ export function M6ScientificLab() {
           </div>
 
           <AccessibleChart
-            title="Top 5 Meses Mais Influentes (Distancia de Cook — Modelos Mensais Belem)"
-            unitSubtitle="Distancia de Cook; pico critico em 2023-01 (0,9326, hat = 0,4523)"
-            summaryText="Meses individuais com maior influencia combinada de alavancagem e residuo. Nao se deve excluir pontos apenas para obter significancia estatistica."
+            title="Top 5 Meses Mais Influentes (Distância de Cook — Modelos Mensais Belém)"
+            unitSubtitle="Distância de Cook; pico crítico em 2023-01 (0,9326, hat = 0,4523)"
+            summaryText="Meses individuais com maior influência combinada de alavancagem e resíduo. Não se deve excluir pontos apenas para obter significância estatística."
             option={cooksChartOption}
             columns={[
-              { key: "ano_mes", label: "Mes" },
-              { key: "aih", label: "AIHs Belem", numeric: true },
+              { key: "ano_mes", label: "Mês" },
+              { key: "aih", label: "AIHs Belém", numeric: true },
               { key: "cooks_d", label: "Cook D", numeric: true },
               { key: "hat", label: "Alavancagem (hat)", numeric: true },
-              { key: "resid", label: "Residuo Deviance", numeric: true },
+              { key: "resid", label: "Resíduo Deviance", numeric: true },
             ]}
             rows={cooksTop5.map((c) => ({
               ano_mes: c.ano_mes,
@@ -531,17 +531,17 @@ export function M6ScientificLab() {
       {tab === "loo" && (
         <div className="stack-grid">
           <article className="card" style={{ borderLeft: "4px solid var(--accent-sdc)" }}>
-            <h2 style={{ marginTop: 0 }}>Diagnostico de Potencia Prospectiva (Antes de Interpretar LOO)</h2>
+            <h2 style={{ marginTop: 0 }}>Diagnóstico de Potência Prospectiva (Antes de Interpretar LOO)</h2>
             <p className="editorial-prose" style={{ marginBottom: 0 }}>
-              Calculo de <strong>potencia prospectiva de desenho</strong> (Monte Carlo 3.000 simulacoes bivariadas normais, bicaudal <code>alpha = 0,05</code> — nao e potencia pos-hoc nem evidencia independente de ausencia de efeito): com <strong>n = 8</strong> municipios, o estudo tem{" "}
-              <strong>{powerN8Pct}%</strong> de chance de detectar <code>rho = 0,50</code> (exigindo <code>|rho| &gt;= {data.loo_sensitivity.power_diagnostics.n8_alpha05.min_abs_spearman_p05}</code>). Na subamostra <strong>SINISA IES0001 (n = 5)</strong>, a potencia assintotica cai para{" "}
-              <strong>{powerN5Pct}%</strong> — e sob teste exato de permutacao em <code>n = 5</code>, mesmo <code>|rho| = 0,90</code> resulta em <code>p = 0,0833 (&gt; 0,05)</code>.
+              Cálculo de <strong>potência prospectiva de desenho</strong> (Monte Carlo 3.000 simulações bivariadas normais, bicaudal <code>alpha = 0,05</code> — não é potência pós-hoc nem evidência independente de ausência de efeito): com <strong>n = 8</strong> municípios, o estudo tem{" "}
+              <strong>{powerN8Pct}%</strong> de chance de detectar <code>rho = 0,50</code> (exigindo <code>|rho| &gt;= {data.loo_sensitivity.power_diagnostics.n8_alpha05.min_abs_spearman_p05}</code>). Na subamostra <strong>SINISA IES0001 (n = 5)</strong>, a potência assintótica cai para{" "}
+              <strong>{powerN5Pct}%</strong> — e sob teste exato de permutação em <code>n = 5</code>, mesmo <code>|rho| = 0,90</code> resulta em <code>p = 0,0833 (&gt; 0,05)</code>.
             </p>
           </article>
 
           <article className="card">
             <label htmlFor="loo-pair-select">
-              <strong>Selecionar par saneamento x desfecho (15 combinacoes documentadas):</strong>{" "}
+              <strong>Selecionar par saneamento x desfecho (15 combinações documentadas):</strong>{" "}
               <select
                 id="loo-pair-select"
                 className="select-control"
@@ -556,12 +556,12 @@ export function M6ScientificLab() {
               </select>
             </label>
             <div className="grid-3" style={{ marginTop: "12px" }}>
-              <div><strong>Referencia completa:</strong> rho = {activePair.spearman_rho} (p = {activePair.spearman_p})</div>
+              <div><strong>Referência completa:</strong> rho = {activePair.spearman_rho} (p = {activePair.spearman_p})</div>
               <div><strong>Amplitude LOO:</strong> [{activePair.loo_rho_min}, {activePair.loo_rho_max}] (Delta max = {activePair.max_abs_delta_rho})</div>
               <div>
-                <strong>Mais influente / Inversao de sinal:</strong> {activePair.most_influential_municipality} |{" "}
+                <strong>Mais influente / Inversão de sinal:</strong> {activePair.most_influential_municipality} |{" "}
                 <span className={activePair.loo_sign_flip ? "badge badge-partial" : "badge badge-documentado"}>
-                  {activePair.loo_sign_flip ? "Inverte sinal em LOO" : "Sem inversao de sinal"}
+                  {activePair.loo_sign_flip ? "Inverte sinal em LOO" : "Sem inversão de sinal"}
                 </span>
               </div>
             </div>
@@ -569,16 +569,16 @@ export function M6ScientificLab() {
 
           <AccessibleChart
             title={`Sensibilidade Leave-One-Out (LOO): ${activePair.indicador} x ${activePair.tipo_taxa}`}
-            unitSubtitle="Spearman rho apos remocao individual de cada municipio (proibido usar LOO como ranking municipal)"
-            summaryText={`Estimativa de referencia rho = ${activePair.spearman_rho}. Ao excluir cada municipio individualmente, rho varia entre ${activePair.loo_rho_min} e ${activePair.loo_rho_max} (municipio mais influente: ${activePair.most_influential_municipality}).`}
+            unitSubtitle="Spearman rho após remoção individual de cada município (proibido usar LOO como ranking municipal)"
+            summaryText={`Estimativa de referência rho = ${activePair.spearman_rho}. Ao excluir cada município individualmente, rho varia entre ${activePair.loo_rho_min} e ${activePair.loo_rho_max} (município mais influente: ${activePair.most_influential_municipality}).`}
             option={looChartOption}
             columns={[
-              { key: "mun", label: "Municipio Excluido" },
+              { key: "mun", label: "Município Excluído" },
               { key: "ref", label: "rho Completo", numeric: true },
-              { key: "sem", label: "rho Sem Municipio", numeric: true },
+              { key: "sem", label: "rho Sem Município", numeric: true },
               { key: "delta", label: "Delta rho", numeric: true },
               { key: "p", label: "p sem mun.", numeric: true },
-              { key: "flip", label: "Inversao Sinal?" },
+              { key: "flip", label: "Inversão Sinal?" },
             ]}
             rows={looRowsForPair.map((e) => ({
               mun: e.municipio_removido,
@@ -586,14 +586,14 @@ export function M6ScientificLab() {
               sem: e.rho_sem_municipio,
               delta: e.delta_rho_loo,
               p: e.p_sem_municipio,
-              flip: e.inversao_sinal ? "Sim" : "Nao",
+              flip: e.inversao_sinal ? "Sim" : "Não",
             }))}
           />
         </div>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Desenhos nao executados e navegacao bidirecional M6-M8">
-        <h2 style={{ marginTop: 0 }}>Desenhos Bloqueados e Integracao Metodologica</h2>
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Desenhos não executados e navegação bidirecional M6-M8">
+        <h2 style={{ marginTop: 0 }}>Desenhos Bloqueados e Integração Metodológica</h2>
         <ul>
           {data.non_executed_designs.map((d) => (
             <li key={d}>{d}</li>
@@ -601,16 +601,16 @@ export function M6ScientificLab() {
         </ul>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "12px" }}>
           <Link className="btn btn-primary" to={buildModuleUrl("/evidencias-metodos?aba=matriz", "M6")}>
-            Ver Matriz de Evidencias em M8
+            Ver Matriz de Evidências em M8
           </Link>
           <Link className="btn" to={buildModuleUrl("/evidencias-metodos?aba=protocolos", "M6")}>
             Protocolo dos 4 Desenhos em M8
           </Link>
           <Link className="btn" to={buildModuleUrl("/evidencias-metodos?aba=glossario", "M6")}>
-            Glossario Estatistico em M8
+            Glossário Estatístico em M8
           </Link>
           <Link className="btn" to={buildModuleUrl("/saude", "M6")}>
-            Voltar aos dados de Saude (M3)
+            Voltar aos dados de Saúde (M3)
           </Link>
           <Link className="btn" to={buildModuleUrl("/clima", "M6")}>
             Conferir cobertura A201 em M5

@@ -34,20 +34,20 @@ export function TransparencyDrawer({ currentModule }: { currentModule: string })
 
   const fields: Array<[string, string]> = [
     ["1. Fonte", activeCard.fonte],
-    ["2. Periodo", activeCard.periodo],
-    ["3. Territorio", activeCard.territorio],
+    ["2. Período", activeCard.periodo],
+    ["3. Território", activeCard.territorio],
     ["4. Unidade", activeCard.unidade],
-    ["5. Denominador", activeCard.denominador ?? "Nao aplicado"],
-    ["6. Formula", activeCard.formula],
+    ["5. Denominador", activeCard.denominador ?? "Não aplicado"],
+    ["6. Fórmula", activeCard.formula],
     ["7. Cobertura", activeCard.cobertura],
     ["8. Dados ausentes", activeCard.dados_ausentes],
-    ["9. Transformacoes", activeCard.transformacoes],
-    ["10. Versao", activeCard.versao],
-    ["11. Limitacoes", activeCard.limitacoes.join(" | ")],
+    ["9. Transformações", activeCard.transformacoes],
+    ["10. Versão", activeCard.versao],
+    ["11. Limitações", activeCard.limitacoes.join(" | ")],
   ];
 
   const handleCopyCitation = async () => {
-    const text = `IARA Data Hub (${activeCard.versao}) — Fonte: ${activeCard.fonte}. Periodo: ${activeCard.periodo}. Territorio: ${activeCard.territorio}. Unidade: ${activeCard.unidade}. Limitacoes: ${activeCard.limitacoes.join("; ")}.`;
+    const text = `IARA Data Hub (${activeCard.versao}) — Fonte: ${activeCard.fonte}. Período: ${activeCard.periodo}. Território: ${activeCard.territorio}. Unidade: ${activeCard.unidade}. Limitações: ${activeCard.limitacoes.join("; ")}.`;
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(text);
@@ -81,7 +81,7 @@ export function TransparencyDrawer({ currentModule }: { currentModule: string })
           <h2 id="transparency-drawer-title" ref={titleRef} tabIndex={-1} style={{ margin: 0 }}>
             Como este resultado foi produzido (11 campos)
           </h2>
-          <button type="button" className="btn" onClick={closeTransparencyCard} aria-label="Fechar ficha de transparencia">
+          <button type="button" className="btn" onClick={closeTransparencyCard} aria-label="Fechar ficha de transparência">
             <span>Fechar</span>
             <kbd className="kbd-hint">Esc</kbd>
           </button>
@@ -103,7 +103,7 @@ export function TransparencyDrawer({ currentModule }: { currentModule: string })
 
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button type="button" className="btn btn-primary" onClick={handleCopyCitation}>
-            {copied ? "Citacao copiada com ressalvas" : "Copiar citacao com limitacoes"}
+            {copied ? "Citação copiada com ressalvas" : "Copiar citação com limitações"}
           </button>
           <Link
             className="btn btn-link"

@@ -15,11 +15,11 @@ type CitationTone = "tecnica" | "cientifica" | "didatica";
 
 const NATURE_LABELS: Record<EvidenceNatureB1, string> = {
   integridade_de_dados: "Integridade dos Dados",
-  evidencia_estatistica: "Evidencia Estatistica",
-  evidencia_epidemiologica: "Evidencia Epidemiologica",
-  evidencia_territorial: "Evidencia Territorial",
-  limitacao_metodologica: "Limitacao Metodologica",
-  hipotese_nao_validada: "Hipotese Nao Validada",
+  evidencia_estatistica: "Evidência Estatística",
+  evidencia_epidemiologica: "Evidência Epidemiológica",
+  evidencia_territorial: "Evidência Territorial",
+  limitacao_metodologica: "Limitação Metodológica",
+  hipotese_nao_validada: "Hipótese Não Validada",
 };
 
 function resolveTab(search: string): EvidenceTab {
@@ -53,7 +53,7 @@ export function M8EvidenceMethods() {
         if (active) setEnvelope(res);
       })
       .catch((err: unknown) => {
-        if (active) setError(err instanceof Error ? err.message : "Erro ao carregar M8 Evidencias & Metodos");
+        if (active) setError(err instanceof Error ? err.message : "Erro ao carregar M8 Evidências & Métodos");
       });
     return () => {
       active = false;
@@ -69,7 +69,7 @@ export function M8EvidenceMethods() {
     return (
       <div className="container">
         <p className="card" role="alert">
-          Erro ao carregar M8 Evidencias &amp; Metodos: {error}
+          Erro ao carregar M8 Evidências &amp; Métodos: {error}
         </p>
       </div>
     );
@@ -77,7 +77,7 @@ export function M8EvidenceMethods() {
   if (!envelope) {
     return (
       <div className="container">
-        <p className="card">Carregando M8 — Evidencias &amp; Metodos (Protocolos, Glossario &amp; Citacoes)...</p>
+        <p className="card">Carregando M8 — Evidências &amp; Métodos (Protocolos, Glossário &amp; Citações)...</p>
       </div>
     );
   }
@@ -87,13 +87,13 @@ export function M8EvidenceMethods() {
   const alerts: AlertItem[] = [
     {
       id: "m8-sep",
-      title: "Regra epistêmica inviolavel: Integridade dos Dados != Evidencia Epidemiologica",
+      title: "Regra epistêmica inviolável: Integridade dos Dados != Evidência Epidemiológica",
       detail: data.separation_rule,
       auditPath: "/dados-qualidade",
     },
     {
       id: "m8-cit",
-      title: "Geracao de citacao nao comprova interpretacoes causais",
+      title: "Geração de citação não comprova interpretações causais",
       detail: data.citation_guardrail,
       auditPath: "/laboratorio",
     },
@@ -117,16 +117,16 @@ export function M8EvidenceMethods() {
     data.citation_sources.find((s) => s.id === selectedSourceId) ?? data.citation_sources[0];
 
   const accessStr =
-    activeCitationSource.data_acesso.value ?? "Nao disponivel (nao documentado no manifesto)";
+    activeCitationSource.data_acesso.value ?? "Não disponível (não documentado no manifesto)";
   const urlStr =
-    activeCitationSource.url_oficial.value ?? "Nao disponivel (nao documentado no manifesto)";
+    activeCitationSource.url_oficial.value ?? "Não disponível (não documentado no manifesto)";
 
   const formattedCitation =
     citationTone === "cientifica"
-      ? `${activeCitationSource.instituicao}. "${activeCitationSource.nome_fonte}" (${activeCitationSource.identificador_conjunto}). Periodo: ${activeCitationSource.periodo}. Versao: ${activeCitationSource.versao_artefato}. Acesso: ${accessStr}. URL: ${urlStr}. Referencia metodologica: ${activeCitationSource.referencia_metodologica}. Limitacao obrigatoria: ${activeCitationSource.limitacao_principal}`
+      ? `${activeCitationSource.instituicao}. "${activeCitationSource.nome_fonte}" (${activeCitationSource.identificador_conjunto}). Período: ${activeCitationSource.periodo}. Versão: ${activeCitationSource.versao_artefato}. Acesso: ${accessStr}. URL: ${urlStr}. Referência metodológica: ${activeCitationSource.referencia_metodologica}. Limitação obrigatória: ${activeCitationSource.limitacao_principal}`
       : citationTone === "didatica"
-      ? `[Guia Didatico IARA Data Hub] Fonte: ${activeCitationSource.instituicao} — ${activeCitationSource.nome_fonte} (${activeCitationSource.periodo}). Conjunto: ${activeCitationSource.identificador_conjunto}. Cuidado de leitura: ${activeCitationSource.limitacao_principal}`
-      : `Nota Tecnica (${activeCitationSource.versao_artefato}): Dados oriundos de ${activeCitationSource.instituicao} (${activeCitationSource.nome_fonte}, conjunto ${activeCitationSource.identificador_conjunto}, periodo ${activeCitationSource.periodo}, acesso ${accessStr}, URL ${urlStr}). Metodo: ${activeCitationSource.referencia_metodologica}. Ressalva: ${activeCitationSource.limitacao_principal}`;
+      ? `[Guia Didático IARA Data Hub] Fonte: ${activeCitationSource.instituicao} — ${activeCitationSource.nome_fonte} (${activeCitationSource.periodo}). Conjunto: ${activeCitationSource.identificador_conjunto}. Cuidado de leitura: ${activeCitationSource.limitacao_principal}`
+      : `Nota Técnica (${activeCitationSource.versao_artefato}): Dados oriundos de ${activeCitationSource.instituicao} (${activeCitationSource.nome_fonte}, conjunto ${activeCitationSource.identificador_conjunto}, período ${activeCitationSource.periodo}, acesso ${accessStr}, URL ${urlStr}). Método: ${activeCitationSource.referencia_metodologica}. Ressalva: ${activeCitationSource.limitacao_principal}`;
 
   const handleCopyCitation = async () => {
     try {
@@ -140,21 +140,21 @@ export function M8EvidenceMethods() {
   };
 
   return (
-    <section className="container" aria-label="Modulo 8 Evidencias e Metodos">
+    <section className="container" aria-label="Módulo 8 Evidências e Métodos">
       <ReturnBreadcrumb />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
         <div>
-          <h1 style={{ marginBottom: "4px" }}>M8 — Evidencias &amp; Metodos (Governanca Epistemica)</h1>
+          <h1 style={{ marginBottom: "4px" }}>M8 — Evidências &amp; Métodos (Governança Epistêmica)</h1>
           <p className="editorial-prose" style={{ marginTop: 0 }}>
-            Rastreabilidade completa de fontes, protocolos, definicoes e citacoes | Territorio: <strong>{selectedMunName}</strong> | Periodo:{" "}
+            Rastreabilidade completa de fontes, protocolos, definições e citações | Território: <strong>{selectedMunName}</strong> | Período:{" "}
             <span className="mono">{periodScope}</span>.
           </p>
         </div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
           <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-            Ficha Universal de Transparencia (11 campos)
+            Ficha Universal de Transparência (11 campos)
           </button>
         </div>
       </div>
@@ -164,18 +164,18 @@ export function M8EvidenceMethods() {
       <EditorialContrastBox shows={data.editorial_contrast.shows} doesNotProve={data.editorial_contrast.does_not_prove} />
 
       <div className="card" style={{ marginTop: "16px", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "12px", alignItems: "center" }}>
-        <div role="tablist" aria-label="Secoes de Evidencias e Metodos" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+        <div role="tablist" aria-label="Seções de Evidências e Métodos" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button type="button" role="tab" aria-selected={tab === "matriz"} className={`btn ${tab === "matriz" ? "btn-primary" : ""}`} onClick={() => setTab("matriz")}>
-            Matriz de Evidencias ({data.evidence_matrix.length})
+            Matriz de Evidências ({data.evidence_matrix.length})
           </button>
           <button type="button" role="tab" aria-selected={tab === "protocolos"} className={`btn ${tab === "protocolos" ? "btn-primary" : ""}`} onClick={() => setTab("protocolos")}>
-            4 Protocolos Cientificos (A..D)
+            4 Protocolos Científicos (A..D)
           </button>
           <button type="button" role="tab" aria-selected={tab === "glossario"} className={`btn ${tab === "glossario" ? "btn-primary" : ""}`} onClick={() => setTab("glossario")}>
-            Glossario Interativo ({data.glossary.length})
+            Glossário Interativo ({data.glossary.length})
           </button>
           <button type="button" role="tab" aria-selected={tab === "citacoes"} className={`btn ${tab === "citacoes" ? "btn-primary" : ""}`} onClick={() => setTab("citacoes")}>
-            Gerador de Citacoes ({data.citation_sources.length})
+            Gerador de Citações ({data.citation_sources.length})
           </button>
         </div>
       </div>
@@ -184,7 +184,7 @@ export function M8EvidenceMethods() {
         <div className="stack-grid">
           <article className="card">
             <p className="editorial-prose" style={{ marginTop: 0 }}>
-              <strong>Regra de separacao:</strong> {data.separation_rule}
+              <strong>Regra de separação:</strong> {data.separation_rule}
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }} role="group" aria-label="Filtrar matriz por natureza da evidencia">
               <button type="button" className={`btn ${natureFilter === "TODAS" ? "btn-primary" : ""}`} onClick={() => setNatureFilter("TODAS")}>
@@ -220,22 +220,22 @@ export function M8EvidenceMethods() {
                   <div>
                     <p style={{ margin: "4px 0" }}><strong>Fonte:</strong> {ev.fonte}</p>
                     <p style={{ margin: "4px 0" }}><strong>Dataset:</strong> <span className="mono">{ev.dataset_origem}</span></p>
-                    <p style={{ margin: "4px 0" }}><strong>Variaveis:</strong> {ev.variaveis}</p>
+                    <p style={{ margin: "4px 0" }}><strong>Variáveis:</strong> {ev.variaveis}</p>
                   </div>
                   <div>
-                    <p style={{ margin: "4px 0" }}><strong>Metodo:</strong> {ev.metodo}</p>
+                    <p style={{ margin: "4px 0" }}><strong>Método:</strong> {ev.metodo}</p>
                     <p style={{ margin: "4px 0" }}><strong>Resultado:</strong> {ev.resultado_observado}</p>
-                    <p style={{ margin: "4px 0" }}><strong>Limitacao:</strong> {ev.limitacao}</p>
+                    <p style={{ margin: "4px 0" }}><strong>Limitação:</strong> {ev.limitacao}</p>
                   </div>
                 </div>
                 {readingMode === "analitico" && (
                   <p style={{ margin: "6px 0 0", fontSize: "0.875rem", color: "var(--text-secondary)" }}>
-                    <strong>Revisao KW-08.3 ({ev.escopo}):</strong> {ev.justificativa_kw08_3}
+                    <strong>Revisão KW-08.3 ({ev.escopo}):</strong> {ev.justificativa_kw08_3}
                   </p>
                 )}
                 <div style={{ marginTop: "10px" }}>
                   <Link className="btn btn-link" to={buildModuleUrl(ev.module_link, "M8")}>
-                    Inspecionar resultado e origem no modulo &rarr;
+                    Inspecionar resultado e origem no módulo &rarr;
                   </Link>
                 </div>
               </article>
@@ -255,23 +255,23 @@ export function M8EvidenceMethods() {
               <div className="grid-2" style={{ marginTop: "12px" }}>
                 <div>
                   <p><strong>Pergunta:</strong> {prot.pergunta}</p>
-                  <p><strong>Hipotese:</strong> {prot.hipotese}</p>
-                  <p><strong>Populacao / Unidade de analise:</strong> {prot.unidade_analise}</p>
-                  <p><strong>Variaveis:</strong> {prot.variaveis}</p>
-                  <p><strong>Metodo:</strong> {prot.metodo}</p>
+                  <p><strong>Hipótese:</strong> {prot.hipotese}</p>
+                  <p><strong>População / Unidade de análise:</strong> {prot.unidade_analise}</p>
+                  <p><strong>Variáveis:</strong> {prot.variaveis}</p>
+                  <p><strong>Método:</strong> {prot.metodo}</p>
                 </div>
                 <div>
                   <p><strong>Pressupostos:</strong> {prot.pressupostos}</p>
-                  <p><strong>Resultado disponivel:</strong> {prot.resultado_disponivel}</p>
-                  <p><strong>Inferencia permitida:</strong> {prot.inferencia_permitida}</p>
-                  <p><strong>Proibicao metodologica:</strong> {prot.proibicao_metodologica}</p>
-                  <p><strong>Limitacoes:</strong> {prot.limitacoes}</p>
+                  <p><strong>Resultado disponível:</strong> {prot.resultado_disponivel}</p>
+                  <p><strong>Inferência permitida:</strong> {prot.inferencia_permitida}</p>
+                  <p><strong>Proibição metodológica:</strong> {prot.proibicao_metodologica}</p>
+                  <p><strong>Limitações:</strong> {prot.limitacoes}</p>
                 </div>
               </div>
               <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "8px", alignItems: "center", marginTop: "8px" }}>
                 <span className="mono" style={{ fontSize: "0.8125rem" }}>Origem: {prot.source_artifact}</span>
                 <Link className="btn btn-primary" to={buildModuleUrl(prot.related_module_path, "M8")}>
-                  Abrir modulo deste protocolo &rarr;
+                  Abrir módulo deste protocolo &rarr;
                 </Link>
               </div>
             </article>
@@ -283,7 +283,7 @@ export function M8EvidenceMethods() {
         <div className="stack-grid">
           <article className="card">
             <label htmlFor="m8-glossary-search">
-              <strong>Buscar no glossario metodologico e estatistico:</strong>{" "}
+              <strong>Buscar no glossário metodológico e estatístico:</strong>{" "}
               <input
                 id="m8-glossary-search"
                 type="search"
@@ -316,7 +316,7 @@ export function M8EvidenceMethods() {
                     <strong>Fonte:</strong> <span className="mono">{g.fonte}</span>
                   </p>
                   <Link className="btn btn-link" to={buildModuleUrl(g.module_path, "M8")}>
-                    Ver aplicacao pratica no modulo &rarr;
+                    Ver aplicação prática no módulo &rarr;
                   </Link>
                 </article>
               ))}
@@ -329,7 +329,7 @@ export function M8EvidenceMethods() {
         <div className="stack-grid">
           <article className="card" style={{ borderLeft: "4px solid var(--accent-sdc)" }}>
             <p className="editorial-prose" style={{ margin: 0 }}>
-              {data.citation_guardrail} Campos nao documentados nos manifestos oficiais aparecem explicitamente como nao disponiveis.
+              {data.citation_guardrail} Campos não documentados nos manifestos oficiais aparecem explicitamente como não disponíveis.
             </p>
           </article>
 
@@ -354,31 +354,31 @@ export function M8EvidenceMethods() {
                 </select>
               </label>
 
-              <div role="group" aria-label="Formato da citacao" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
+              <div role="group" aria-label="Formato da citação" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
                 <button type="button" className={`btn ${citationTone === "tecnica" ? "btn-primary" : ""}`} onClick={() => setCitationTone("tecnica")}>
-                  Nota Tecnica
+                  Nota Técnica
                 </button>
                 <button type="button" className={`btn ${citationTone === "cientifica" ? "btn-primary" : ""}`} onClick={() => setCitationTone("cientifica")}>
-                  Referencia Cientifica
+                  Referência Científica
                 </button>
                 <button type="button" className={`btn ${citationTone === "didatica" ? "btn-primary" : ""}`} onClick={() => setCitationTone("didatica")}>
-                  Resumo Didatico
+                  Resumo Didático
                 </button>
               </div>
             </div>
 
             <div className="grid-2" style={{ marginTop: "16px" }}>
               <div>
-                <p><strong>Instituicao:</strong> {activeCitationSource.instituicao}</p>
+                <p><strong>Instituição:</strong> {activeCitationSource.instituicao}</p>
                 <p><strong>Nome da fonte:</strong> {activeCitationSource.nome_fonte}</p>
                 <p><strong>Conjunto / Identificador:</strong> {activeCitationSource.identificador_conjunto}</p>
-                <p><strong>Periodo:</strong> {activeCitationSource.periodo}</p>
+                <p><strong>Período:</strong> {activeCitationSource.periodo}</p>
               </div>
               <div>
                 <p>
                   <strong>Data de acesso:</strong>{" "}
                   {activeCitationSource.data_acesso.state === "MISSING_STRUCTURAL" ? (
-                    <StateBadge state="MISSING_STRUCTURAL" customLabel="Nao disponivel (nao documentado)" />
+                    <StateBadge state="MISSING_STRUCTURAL" customLabel="Não disponível (não documentado)" />
                   ) : (
                     formatTypedMetric(activeCitationSource.data_acesso.value, activeCitationSource.data_acesso.state)
                   )}
@@ -386,19 +386,19 @@ export function M8EvidenceMethods() {
                 <p>
                   <strong>URL oficial:</strong>{" "}
                   {activeCitationSource.url_oficial.state === "MISSING_STRUCTURAL" ? (
-                    <StateBadge state="MISSING_STRUCTURAL" customLabel="Nao disponivel (nao documentado)" />
+                    <StateBadge state="MISSING_STRUCTURAL" customLabel="Não disponível (não documentado)" />
                   ) : (
                     <span className="mono">{activeCitationSource.url_oficial.value}</span>
                   )}
                 </p>
-                <p><strong>Versao do artefato:</strong> {activeCitationSource.versao_artefato}</p>
-                <p><strong>Referencia metodologica:</strong> {activeCitationSource.referencia_metodologica}</p>
+                <p><strong>Versão do artefato:</strong> {activeCitationSource.versao_artefato}</p>
+                <p><strong>Referência metodológica:</strong> {activeCitationSource.referencia_metodologica}</p>
               </div>
             </div>
 
             <div style={{ marginTop: "12px" }}>
               <label htmlFor="m8-citation-preview">
-                <strong>Texto gerado para copia (com limitacoes obrigatorias):</strong>
+                <strong>Texto gerado para cópia (com limitações obrigatórias):</strong>
               </label>
               <textarea
                 id="m8-citation-preview"
@@ -410,7 +410,7 @@ export function M8EvidenceMethods() {
               />
               <div style={{ marginTop: "8px", display: "flex", gap: "8px", alignItems: "center" }}>
                 <button type="button" className="btn btn-primary" onClick={handleCopyCitation}>
-                  {copiedCitation ? "Referencia copiada" : "Copiar referencia"}
+                  {copiedCitation ? "Referência copiada" : "Copiar referência"}
                 </button>
               </div>
             </div>
@@ -418,20 +418,20 @@ export function M8EvidenceMethods() {
         </div>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Navegacao integrada pelos 8 modulos">
-        <h2 style={{ marginTop: 0 }}>Navegacao Integrada (M1 a M8)</h2>
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Navegação integrada pelos 8 módulos">
+        <h2 style={{ marginTop: 0 }}>Navegação Integrada (M1 a M8)</h2>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <Link className="btn btn-primary" to={buildModuleUrl("/laboratorio", "M8")}>
-            Explorar M6 Laboratorio Cientifico
+            Explorar M6 Laboratório Científico
           </Link>
           <Link className="btn" to={buildModuleUrl("/dados-qualidade", "M8")}>
             Auditar Cobertura e SDC em M7
           </Link>
-          <Link className="btn" to={buildModuleUrl("/saude", "M8")}>M3 Saude</Link>
+          <Link className="btn" to={buildModuleUrl("/saude", "M8")}>M3 Saúde</Link>
           <Link className="btn" to={buildModuleUrl("/saneamento", "M8")}>M4 Saneamento</Link>
           <Link className="btn" to={buildModuleUrl("/clima", "M8")}>M5 Clima</Link>
           <Link className="btn" to={buildModuleUrl("/territorio", "M8")}>M2 Territorial</Link>
-          <Link className="btn" to={buildModuleUrl("/", "M8")}>M1 Visao Geral</Link>
+          <Link className="btn" to={buildModuleUrl("/", "M8")}>M1 Visão Geral</Link>
         </div>
       </section>
 

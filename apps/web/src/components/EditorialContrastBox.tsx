@@ -6,7 +6,7 @@ export function EditorialContrastBox({
   doesNotProve: string[];
 }) {
   return (
-    <section className="grid-2" aria-label="O que os dados mostram e o que nao afirmam" style={{ marginTop: "16px" }}>
+    <section className="grid-2" aria-label="O que os dados mostram e o que não afirmam" style={{ marginTop: "16px" }}>
       <article className="card" style={{ borderTop: "4px solid var(--epistemic-validado-fg)" }}>
         <h2 style={{ marginTop: 0, fontSize: "1.125rem", color: "var(--epistemic-validado-fg)" }}>
           O que os dados mostram hoje
@@ -22,7 +22,7 @@ export function EditorialContrastBox({
 
       <article className="card" style={{ borderTop: "4px solid var(--epistemic-exercitado-fg)" }}>
         <h2 style={{ marginTop: 0, fontSize: "1.125rem", color: "var(--epistemic-exercitado-fg)" }}>
-          O que NAO e possivel afirmar ainda
+          O que NÃO é possível afirmar ainda
         </h2>
         <ul style={{ margin: 0, paddingLeft: "20px" }}>
           {doesNotProve.map((item) => (

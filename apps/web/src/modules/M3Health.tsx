@@ -29,7 +29,7 @@ export function M3Health() {
         if (active) setEnvelope(res);
       })
       .catch((err: unknown) => {
-        if (active) setError(err instanceof Error ? err.message : "Erro ao carregar M3 Saude");
+        if (active) setError(err instanceof Error ? err.message : "Erro ao carregar M3 Saúde");
       });
     return () => {
       active = false;
@@ -45,7 +45,7 @@ export function M3Health() {
     return (
       <div className="container">
         <p className="card" role="alert">
-          Erro ao carregar M3 Saude: {error}
+          Erro ao carregar M3 Saúde: {error}
         </p>
       </div>
     );
@@ -53,7 +53,7 @@ export function M3Health() {
   if (!envelope) {
     return (
       <div className="container">
-        <p className="card">Carregando modulo M3 Saude (SIH-RD / TABNET A00-A09)...</p>
+        <p className="card">Carregando módulo M3 Saúde (SIH-RD / TABNET A00-A09)...</p>
       </div>
     );
   }
@@ -64,21 +64,21 @@ export function M3Health() {
   const alerts: AlertItem[] = [
     {
       id: "m3-unit",
-      title: "Unidade de registro SUS: AIH aprovada != pessoa unica != incidencia epidemiologica",
+      title: "Unidade de registro SUS: AIH aprovada != pessoa única != incidência epidemiológica",
       detail:
-        "Um mesmo paciente pode gerar mais de uma AIH. CID-10 A00-A09 (com 80,65% em A09 em 2025) e clinicamente inespecifico e nao prova isoladamente veiculacao hidrica.",
+        "Um mesmo paciente pode gerar mais de uma AIH. CID-10 A00-A09 (com 80,65% em A09 em 2025) é clinicamente inespecífico e não prova isoladamente veiculação hídrica.",
       auditPath: "/dados-qualidade",
     },
     {
       id: "m3-partial-sdc",
-      title: "Periodo parcial 2026* (9 meses), fluxo RES vs MOV e SDC k >= 5",
+      title: "Período parcial 2026* (9 meses), fluxo RES vs MOV e SDC k >= 5",
       detail:
-        "Proibido comparar volumes brutos de 2026* (9m, RDPA2601..2609) diretamente contra 2025 (12m). Obitos em AIH (MORTE==1) nao sao letalidade e VAL_TOT nao e custo economico total.",
+        "Proibido comparar volumes brutos de 2026* (9m, RDPA2601..2609) diretamente contra 2025 (12m). Óbitos em AIH (MORTE==1) não são letalidade e VAL_TOT não é custo econômico total.",
       auditPath: "/dados-qualidade",
     },
   ];
 
-  // Serie anual ajustada ao recorte territorial e perspectiva
+  // Série anual ajustada ao recorte territorial e perspectiva
   const rawAnnual = selectedMun ? selectedMun.series : data.rmb_annual_series;
   const annualYears = rawAnnual.map((r) => (r.ano_incompleto ? `${r.ano}*` : String(r.ano)));
   const annualMetrics = rawAnnual.map((r) => {
@@ -94,7 +94,7 @@ export function M3Health() {
     yAxis: { type: "value", name: "AIHs (!= pessoas)" },
     series: [
       {
-        name: perspective === "MUNIC_RES" ? "AIHs por Residencia (MUNIC_RES)" : "AIHs por Atendimento (MUNIC_MOV)",
+        name: perspective === "MUNIC_RES" ? "AIHs por Residência (MUNIC_RES)" : "AIHs por Atendimento (MUNIC_MOV)",
         type: "bar",
         data: annualMetrics.map((m, idx) =>
           annualYears[idx].endsWith("*")
@@ -143,7 +143,7 @@ export function M3Health() {
     tooltip: { trigger: "axis" },
     legend: { top: 0 },
     xAxis: { type: "category", data: ageOrder },
-    yAxis: { type: "value", name: "% no periodo" },
+    yAxis: { type: "value", name: "% no período" },
     series: [
       {
         name: "2025 (12m, n=1.318)",
@@ -169,7 +169,7 @@ export function M3Health() {
     tooltip: { trigger: "axis" },
     legend: { top: 0 },
     xAxis: { type: "category", data: sexCats },
-    yAxis: { type: "value", name: "% no periodo" },
+    yAxis: { type: "value", name: "% no período" },
     series: [
       {
         name: "2025 (12m)",
@@ -212,10 +212,10 @@ export function M3Health() {
       type: "category",
       data: filteredMonthly.map((m) => (m.ano_incompleto ? `${m.competencia_mes}*` : m.competencia_mes)),
     },
-    yAxis: { type: "value", name: "AIHs/mes (MUNIC_RES)" },
+    yAxis: { type: "value", name: "AIHs/mês (MUNIC_RES)" },
     series: [
       {
-        name: "AIHs por competencia",
+        name: "AIHs por competência",
         type: "line",
         smooth: false,
         itemStyle: { color: "#0F4C5C" },
@@ -234,22 +234,22 @@ export function M3Health() {
   const territorialRows = data.territorial_sih_rd_periods[activePeriodKey]?.[perspective] ?? [];
 
   return (
-    <section className="container" aria-label="Modulo 3 Saude">
+    <section className="container" aria-label="Módulo 3 Saúde">
       <ReturnBreadcrumb />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
         <div>
-          <h1 style={{ marginBottom: "4px" }}>M3 — Saude (SIH-RD / TABNET CID-10 A00-A09)</h1>
+          <h1 style={{ marginBottom: "4px" }}>M3 — Saúde (SIH-RD / TABNET CID-10 A00-A09)</h1>
           <p className="editorial-prose" style={{ marginTop: 0 }}>
-            Recorte: <strong>{selectedMun ? selectedMun.municipio : "RMB (8 municipios)"}</strong> | Perspectiva:{" "}
-            <strong>{perspective === "MUNIC_RES" ? "Residencia do Paciente (MUNIC_RES)" : "Local de Atendimento (MUNIC_MOV)"}</strong> | Periodo global:{" "}
+            Recorte: <strong>{selectedMun ? selectedMun.municipio : "RMB (8 municípios)"}</strong> | Perspectiva:{" "}
+            <strong>{perspective === "MUNIC_RES" ? "Residência do Paciente (MUNIC_RES)" : "Local de Atendimento (MUNIC_MOV)"}</strong> | Período global:{" "}
             <span className="mono">{periodScope}</span>.
           </p>
         </div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
           <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-            Ficha Universal de Transparencia (11 campos)
+            Ficha Universal de Transparência (11 campos)
           </button>
         </div>
       </div>
@@ -258,15 +258,15 @@ export function M3Health() {
 
       <EditorialContrastBox shows={data.editorial_contrast.shows} doesNotProve={data.editorial_contrast.does_not_prove} />
 
-      <section style={{ marginTop: "16px" }} aria-label="Ponte publica e KPIs SIH-RD">
+      <section style={{ marginTop: "16px" }} aria-label="Ponte pública e KPIs SIH-RD">
         <div className="grid-4">
           <KpiCard
-            label="Universo SIH-RD Publico (2025-2026*)"
+            label="Universo SIH-RD Público (2025-2026*)"
             value={bridge.interim_total}
             state="VALID"
             unit="AIHs (RDPA2501..2609)"
             period="2025 + 2026* 9m"
-            note={`${bridge.res_rmb_total} residentes RMB + ${bridge.excluded_nonresidents_mov_rmb} nao residentes`}
+            note={`${bridge.res_rmb_total} residentes RMB + ${bridge.excluded_nonresidents_mov_rmb} não residentes`}
             transparencyCard={transparency_card}
           />
           <KpiCard
@@ -275,7 +275,7 @@ export function M3Health() {
             state="VALID"
             unit="AIHs A00-A09 (!= pessoas)"
             period="2025 (12 meses)"
-            note="52,73% em menores de 5 anos; 99,47% urgencia"
+            note="52,73% em menores de 5 anos; 99,47% urgência"
             transparencyCard={transparency_card}
           />
           <KpiCard
@@ -288,26 +288,26 @@ export function M3Health() {
             transparencyCard={transparency_card}
           />
           <KpiCard
-            label="Nao Residentes Atendidos na RMB"
+            label="Não Residentes Atendidos na RMB"
             value={bridge.excluded_nonresidents_mov_rmb}
             state="VALID"
-            unit="AIHs excluidas da carga RMB"
+            unit="AIHs excluídas da carga RMB"
             period="2025 (84) + 2026* (93)"
-            note="Belem 118 | Castanhal 44 | Barcarena 6 | Marituba+Ananindeua 9 (SDC)"
+            note="Belém 118 | Castanhal 44 | Barcarena 6 | Marituba+Ananindeua 9 (SDC)"
             transparencyCard={transparency_card}
           />
         </div>
       </section>
 
       <div className="card" style={{ marginTop: "16px", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "12px", alignItems: "center" }}>
-        <div role="group" aria-label="Alternar perspectiva residencia versus atendimento" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+        <div role="group" aria-label="Alternar perspectiva residência versus atendimento" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button
             type="button"
             className={`btn ${perspective === "MUNIC_RES" ? "btn-primary" : ""}`}
             aria-pressed={perspective === "MUNIC_RES"}
             onClick={() => setPerspective("MUNIC_RES")}
           >
-            Residencia (MUNIC_RES)
+            Residência (MUNIC_RES)
           </button>
           <button
             type="button"
@@ -319,12 +319,12 @@ export function M3Health() {
           </button>
         </div>
 
-        <div role="tablist" aria-label="Secoes do modulo Saude" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+        <div role="tablist" aria-label="Seções do módulo Saúde" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button type="button" role="tab" aria-selected={tab === "serie_ponte"} className={`btn ${tab === "serie_ponte" ? "btn-primary" : ""}`} onClick={() => setTab("serie_ponte")}>
-            Serie &amp; Ponte RES/MOV
+            Série &amp; Ponte RES/MOV
           </button>
           <button type="button" role="tab" aria-selected={tab === "perfil_cid10"} className={`btn ${tab === "perfil_cid10" ? "btn-primary" : ""}`} onClick={() => setTab("perfil_cid10")}>
-            Perfil Clinico &amp; CID-10 (SDC)
+            Perfil Clínico &amp; CID-10 (SDC)
           </button>
           <button type="button" role="tab" aria-selected={tab === "mensal_lag"} className={`btn ${tab === "mensal_lag" ? "btn-primary" : ""}`} onClick={() => setTab("mensal_lag")}>
             Mensal &amp; Lag DT_INTER
@@ -335,9 +335,9 @@ export function M3Health() {
       {tab === "serie_ponte" && (
         <div className="stack-grid">
           <AccessibleChart
-            title={`Serie Anual de Internacoes A00-A09 (${perspective}) — ${selectedMun ? selectedMun.municipio : "RMB Completa"}`}
-            unitSubtitle="AIHs aprovadas SUS (!= pessoas unicas; celulas <5 suprimidas por SDC)"
-            summaryText="Serie anual comparando TabNet (2017-2025) e SIH-RD (2025-2026* parcial 9m). Zeros locais sao reais (ZERO_REAL) e pares pequenos Benevides/Sta Barbara seguem suprimidos quando <5."
+            title={`Série Anual de Internações A00-A09 (${perspective}) — ${selectedMun ? selectedMun.municipio : "RMB Completa"}`}
+            unitSubtitle="AIHs aprovadas SUS (!= pessoas únicas; células <5 suprimidas por SDC)"
+            summaryText="Série anual comparando TabNet (2017-2025) e SIH-RD (2025-2026* parcial 9m). Zeros locais são reais (ZERO_REAL) e pares pequenos Benevides/Sta Bárbara seguem suprimidos quando <5."
             option={annualChartOption}
             columns={[
               { key: "ano", label: "Ano" },
@@ -349,10 +349,10 @@ export function M3Health() {
           />
 
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Distribuicao Municipal SIH-RD ({activePeriodKey} — {perspective})</h2>
+            <h2 style={{ marginTop: 0 }}>Distribuição Municipal SIH-RD ({activePeriodKey} — {perspective})</h2>
             <p className="editorial-prose" style={{ marginTop: 0 }}>
-              Benevides e Santa Barbara do Para permanecem reagrupadas em <code>MUNIC_RES</code> sob controle de divulgacao estatistica (<code>SDC k &gt;= 5</code>). Dos{" "}
-              <strong>{bridge.res_rmb_total}</strong> residentes RMB, <strong>{bridge.res_rmb_mov_rmb}</strong> internaram na propria RMB e <strong>{bridge.res_rmb_mov_fora_rmb}</strong> em outros municipios do Para.
+              Benevides e Santa Bárbara do Pará permanecem reagrupadas em <code>MUNIC_RES</code> sob controle de divulgação estatística (<code>SDC k &gt;= 5</code>). Dos{" "}
+              <strong>{bridge.res_rmb_total}</strong> residentes RMB, <strong>{bridge.res_rmb_mov_rmb}</strong> internaram na própria RMB e <strong>{bridge.res_rmb_mov_fora_rmb}</strong> em outros municípios do Pará.
             </p>
             <div className="table-scroll">
               <table className="sci-table">
@@ -360,7 +360,7 @@ export function M3Health() {
                   <tr>
                     <th scope="col">Categoria Territorial</th>
                     <th scope="col" className="num">AIHs (!= pessoas)</th>
-                    <th scope="col" className="num">% no Periodo</th>
+                    <th scope="col" className="num">% no Período</th>
                     <th scope="col">Status SDC</th>
                   </tr>
                 </thead>
@@ -383,22 +383,22 @@ export function M3Health() {
       {tab === "perfil_cid10" && (
         <div className="stack-grid">
           <article className="card">
-            <h2 style={{ marginTop: 0 }}>Subgrupos CID-10 (A00-A09) sob Portao SDC k &gt;= 5</h2>
+            <h2 style={{ marginTop: 0 }}>Subgrupos CID-10 (A00-A09) sob Portão SDC k &gt;= 5</h2>
             <p className="editorial-prose" style={{ marginTop: 0 }}>
-              <code>A09</code> representa 80,65% (2025) e 76,77% (2026*) das internacoes, mas e clinicamente inespecifica e nao comprova veiculacao hidrica. Percentuais de urgencia, obitos &lt; 5 e fracoes complementares estao suprimidos por SDC.
+              <code>A09</code> representa 80,65% (2025) e 76,77% (2026*) das internações, mas é clinicamente inespecífica e não comprova veiculação hídrica. Percentuais de urgência, óbitos &lt; 5 e frações complementares estão suprimidos por SDC.
             </p>
             <div className="table-scroll">
               <table className="sci-table">
                 <thead>
                   <tr>
-                    <th scope="col">Periodo</th>
+                    <th scope="col">Período</th>
                     <th scope="col">Subgrupo CID-10</th>
                     <th scope="col" className="num">AIHs</th>
                     <th scope="col" className="num">% AIHs</th>
                     <th scope="col" className="num">% &lt;5 anos</th>
-                    <th scope="col" className="num">% Urgencia</th>
+                    <th scope="col" className="num">% Urgência</th>
                     <th scope="col" className="num">Mediana Perm. (d)</th>
-                    <th scope="col" className="num">Obitos AIH (!= letalidade)</th>
+                    <th scope="col" className="num">Óbitos AIH (!= letalidade)</th>
                     {readingMode === "analitico" && <th scope="col" className="num">Repasse SIH VAL_TOT (R$ != custo)</th>}
                   </tr>
                 </thead>
@@ -443,12 +443,12 @@ export function M3Health() {
 
           <div className="grid-2">
             <AccessibleChart
-              title="Distribuicao Percentual por Faixa Etaria (% no periodo)"
-              unitSubtitle="% de AIHs por faixa etaria (concentracao em menores de 5 anos)"
+              title="Distribuição Percentual por Faixa Etária (% no período)"
+              unitSubtitle="% de AIHs por faixa etária (concentração em menores de 5 anos)"
               summaryText="Menores de 5 anos (<1 ano e 1-4 anos) somam 52,73% das AIHs em 2025 (12m) e 48,28% em 2026* parcial (9m)."
               option={ageChartOption}
               columns={[
-                { key: "faixa", label: "Faixa Etaria" },
+                { key: "faixa", label: "Faixa Etária" },
                 { key: "n25", label: "AIHs 2025", numeric: true },
                 { key: "p25", label: "% 2025", numeric: true },
                 { key: "n26", label: "AIHs 2026*", numeric: true },
@@ -464,9 +464,9 @@ export function M3Health() {
             />
 
             <AccessibleChart
-              title="Distribuicao Percentual por Sexo (% no periodo)"
+              title="Distribuição Percentual por Sexo (% no período)"
               unitSubtitle="% de AIHs por sexo registrado na AIH"
-              summaryText="Equilibrio relativo entre sexos em 2025 (50,3% Masculino / 49,7% Feminino) e 2026* parcial (52,04% Feminino / 47,96% Masculino)."
+              summaryText="Equilíbrio relativo entre sexos em 2025 (50,3% Masculino / 49,7% Feminino) e 2026* parcial (52,04% Feminino / 47,96% Masculino)."
               option={sexChartOption}
               columns={[
                 { key: "sexo", label: "Sexo" },
@@ -491,18 +491,18 @@ export function M3Health() {
 
           <div className="grid-3">
             <article className="card">
-              <h3 style={{ marginTop: 0 }}>Carater de Atendimento (Urgencia)</h3>
+              <h3 style={{ marginTop: 0 }}>Caráter de Atendimento (Urgência)</h3>
               <p>
-                <strong>2025 (12m):</strong> 99,47% Urgencia (1.311 AIHs) vs 0,53% Eletivo (7 AIHs).
+                <strong>2025 (12m):</strong> 99,47% Urgência (1.311 AIHs) vs 0,53% Eletivo (7 AIHs).
               </p>
               <p>
                 <strong>2026* (9m):</strong> &gt;99% <StateBadge state="SUPPRESSED_SDC" customLabel="Suprimido SDC (<5 eletivos)" />
               </p>
             </article>
             <article className="card">
-              <h3 style={{ marginTop: 0 }}>Permanencia Zero Real (DIAS_PERM == 0)</h3>
+              <h3 style={{ marginTop: 0 }}>Permanência Zero Real (DIAS_PERM == 0)</h3>
               <p>
-                Alta/movimentacao no mesmo dia nao e valor ausente: <StateBadge state="ZERO_REAL" />
+                Alta/movimentação no mesmo dia não é valor ausente: <StateBadge state="ZERO_REAL" />
               </p>
               <p className="tabular-nums">
                 <strong>2025:</strong> {data.dias_perm_zeros_reais["2025"]} registros = 0 dias | <strong>2026*:</strong>{" "}
@@ -510,12 +510,12 @@ export function M3Health() {
               </p>
             </article>
             <article className="card">
-              <h3 style={{ marginTop: 0 }}>Obitos Hospitalares (MORTE == 1)</h3>
+              <h3 style={{ marginTop: 0 }}>Óbitos Hospitalares (MORTE == 1)</h3>
               <p>
-                <strong>2025:</strong> 23 obitos intra-hospitalares (1,75% das AIHs) | <strong>2026* (9m):</strong> 15 (1,61%).
+                <strong>2025:</strong> 23 óbitos intra-hospitalares (1,75% das AIHs) | <strong>2026* (9m):</strong> 15 (1,61%).
               </p>
               <p className="editorial-prose" style={{ fontSize: "0.875rem", marginBottom: 0 }}>
-                Reflete apenas encerramento de AIH com obito; <strong>nao equivale a letalidade epidemiologica</strong>.
+                Reflete apenas encerramento de AIH com óbito; <strong>não equivale a letalidade epidemiológica</strong>.
               </p>
             </article>
           </div>
@@ -525,15 +525,15 @@ export function M3Health() {
       {tab === "mensal_lag" && (
         <div className="stack-grid">
           <AccessibleChart
-            title="Competencias Mensais SIH-RD (2025-01 a 2026-09*)"
-            unitSubtitle="AIHs de residentes RMB por mes de processamento (ANO_CMPT)"
-            summaryText="Serie mensal de faturamento SIH-RD (2025 completo e 2026* parcial Jan-Set). O pico de processamento em 2026-08 (235 AIHs) reflete dinamicas administrativas e atraso de faturamento."
+            title="Competências Mensais SIH-RD (2025-01 a 2026-09*)"
+            unitSubtitle="AIHs de residentes RMB por mês de processamento (ANO_CMPT)"
+            summaryText="Série mensal de faturamento SIH-RD (2025 completo e 2026* parcial Jan-Set). O pico de processamento em 2026-08 (235 AIHs) reflete dinâmicas administrativas e atraso de faturamento."
             option={monthlyChartOption}
             columns={[
-              { key: "mes", label: "Competencia (CMPT)" },
+              { key: "mes", label: "Competência (CMPT)" },
               { key: "aihs", label: "AIHs RMB", numeric: true },
-              { key: "pct", label: "% no Periodo", numeric: true },
-              { key: "tipo", label: "Status Periodo" },
+              { key: "pct", label: "% no Período", numeric: true },
+              { key: "tipo", label: "Status Período" },
             ]}
             rows={filteredMonthly.map((m) => ({
               mes: m.ano_incompleto ? `${m.competencia_mes}*` : m.competencia_mes,
@@ -546,7 +546,7 @@ export function M3Health() {
           <article className="card">
             <h2 style={{ marginTop: 0 }}>Defasagem de Processamento: DT_INTER 2024 Faturada em 2025</h2>
             <p className="editorial-prose">
-              Em Belem, <strong>{data.processing_lag_summary.belem_lag_2024_in_2025_count} AIHs</strong> ocorridas em out–dez/2024 foram processadas apenas nas competencias de jan–mar/2025:{" "}
+              Em Belém, <strong>{data.processing_lag_summary.belem_lag_2024_in_2025_count} AIHs</strong> ocorridas em out–dez/2024 foram processadas apenas nas competências de jan–mar/2025:{" "}
               <strong>{data.processing_lag_summary.belem_lag_months_distribution["3"]}</strong> (92,55%) com lag de 3 meses e{" "}
               <strong>{data.processing_lag_summary.belem_lag_months_distribution["1_a_2"]}</strong> (7,45%, reagrupado SDC) com lag de 1–2 meses.
             </p>
@@ -578,8 +578,8 @@ export function M3Health() {
         </div>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Guardrails e navegacao contextual de M3">
-        <h2 style={{ marginTop: 0 }}>Navegacao Contextual e Guardrails Preservados</h2>
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Guardrails e navegação contextual de M3">
+        <h2 style={{ marginTop: 0 }}>Navegação Contextual e Guardrails Preservados</h2>
         <ul>
           {data.guardrails.map((g) => (
             <li key={g}>{g}</li>
@@ -593,13 +593,13 @@ export function M3Health() {
             Contrastar com M5 Clima
           </Link>
           <Link className="btn" to={buildModuleUrl("/territorio", "M3")}>
-            Ver cenarios em M2
+            Ver cenários em M2
           </Link>
           <Link className="btn" to={buildModuleUrl("/dados-qualidade", "M3")}>
-            Auditar Portao SDC em M7
+            Auditar Portão SDC em M7
           </Link>
           <Link className="btn" to={buildModuleUrl("/laboratorio", "M3")}>
-            Explorar Serie Belem em M6
+            Explorar Série Belém em M6
           </Link>
           <Link className="btn" to={buildModuleUrl("/evidencias-metodos?aba=protocolos", "M3")}>
             Ver Protocolo em M8

@@ -1,6 +1,8 @@
 # Relatório Final Completo — IARA Data Hub (Redesign Visual, Storytelling & MVP Público `RC-MVP`)
 
 > **Governança e Rigor Epistêmico ([AGENTS.md](../../AGENTS.md)):** Todas as afirmações técnicas neste relatório derivam diretamente de inspeção de arquivos, execução real de testes, medições de build e `58` capturas reais em navegador Chromium acumuladas ao longo da `PD-09` (`28` atuais pré-redesign + `17` protótipos + `13` finais do MVP em Claro e Escuro). **Nenhuma modificação foi feita nos resultados científicos históricos ou no bundle público `2026-12-kw08-6`.**
+>
+> **Nota de Continuidade Pós-PD-09 (`RELEASE-01`, `AGENTS.md` §2.5):** Este registro preserva integralmente o fechamento histórico da missão `PD-09`. Na etapa subsequente de publicação (`RELEASE-01`), o item `7.2` (acentuamento completo dos rótulos UI em `M1`–`M8`, cabeçalho e badges) foi concluído sem alterar o bundle científico, a cobertura visual final foi ampliada com `14` capturas (`f14`–`f27`) de `M3`, `M4` e `M7` (totalizando `27` PNGs em [screenshots/final-mvp/INDEX.md](screenshots/final-mvp/INDEX.md)), o manifesto [rc-mvp-manifest.md](../../product/homologation/rc-mvp-manifest.md) foi atualizado (`103` arquivos) e todo o estado final foi consolidado em [evaluations/release/release-01-report.md](../release/release-01-report.md).
 
 ---
 

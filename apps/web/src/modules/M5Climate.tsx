@@ -57,7 +57,7 @@ export function M5Climate() {
   if (!envelope) {
     return (
       <div className="container">
-        <p className="card">Carregando modulo M5 Clima (Estacoes INMET &amp; Sonda ANA/SNIRH)...</p>
+        <p className="card">Carregando módulo M5 Clima (Estações INMET &amp; Sonda ANA/SNIRH)...</p>
       </div>
     );
   }
@@ -71,16 +71,16 @@ export function M5Climate() {
   const alerts: AlertItem[] = [
     {
       id: "m5-coverage",
-      title: "Cobertura local restrita a 2/8 municipios (Belem A201 e Castanhal A202 = 63,12% pop.)",
+      title: "Cobertura local restrita a 2/8 municípios (Belém A201 e Castanhal A202 = 63,12% pop.)",
       detail:
-        "Os outros 6 municipios (36,88% pop.) nao possuem estacao INMET local. E estritamente proibido extrapolar chuva ou temperatura de A201/A202 para eles.",
+        "Os outros 6 municípios (36,88% pop.) não possuem estação INMET local. É estritamente proibido extrapolar chuva ou temperatura de A201/A202 para eles.",
       auditPath: "/dados-qualidade",
     },
     {
       id: "m5-quality-ana",
-      title: "Corte de qualidade >= 80%, 2026* parcial e ANA/SNIRH omitida (sem causalidade/previsao)",
+      title: "Corte de qualidade >= 80%, 2026* parcial e ANA/SNIRH omitida (sem causalidade/previsão)",
       detail:
-        "A201 teve meses <80% (2022-06, 2025-12) e 16 anomalias termicas <15C em 2020; A202 teve <80% em 2021-2023. ANA retornou HTTP 401/403/404/500 e permanece EXTERNAL_UNAVAILABLE.",
+        "A201 teve meses <80% (2022-06, 2025-12) e 16 anomalias térmicas <15C em 2020; A202 teve <80% em 2021-2023. ANA retornou HTTP 401/403/404/500 e permanece EXTERNAL_UNAVAILABLE.",
       auditPath: "/dados-qualidade",
     },
   ];
@@ -91,7 +91,7 @@ export function M5Climate() {
 
   if (effectiveFocus === "BOTH" || effectiveFocus === "A201") {
     precipSeries.push({
-      name: "A201 Belem — Precipitacao (mm)",
+      name: "A201 Belém — Precipitação (mm)",
       type: "bar",
       data: stA201.series.map((r) =>
         r.ano_incompleto
@@ -106,16 +106,16 @@ export function M5Climate() {
       ),
     });
     tempSeries.push({
-      name: "A201 Belem — Completude (%)",
+      name: "A201 Belém — Completude (%)",
       type: "line",
       itemStyle: { color: "#0F4C5C" },
       data: stA201.series.map((r) => r.precip_completude_pct),
-      markLine: { data: [{ yAxis: 80, name: "Corte minimo 80%" }], lineStyle: { color: "#B91C1C", type: "dashed" } },
+      markLine: { data: [{ yAxis: 80, name: "Corte mínimo 80%" }], lineStyle: { color: "#B91C1C", type: "dashed" } },
     });
   }
   if (effectiveFocus === "BOTH" || effectiveFocus === "A202") {
     precipSeries.push({
-      name: "A202 Castanhal — Precipitacao (mm)",
+      name: "A202 Castanhal — Precipitação (mm)",
       type: "bar",
       data: stA202.series.map((r) =>
         r.ano_incompleto || !r.valido_80pct
@@ -149,7 +149,7 @@ export function M5Climate() {
     tooltip: { trigger: "axis" },
     legend: { top: 0 },
     xAxis: { type: "category", data: years },
-    yAxis: { type: "value", name: "% horas validas", min: 0, max: 100 },
+    yAxis: { type: "value", name: "% horas válidas", min: 0, max: 100 },
     series: tempSeries,
   };
 
@@ -159,21 +159,21 @@ export function M5Climate() {
   const isUncoveredMunSelected = Boolean(selectedCoverage && !selectedCoverage.has_local_station);
 
   return (
-    <section className="container" aria-label="Modulo 5 Clima">
+    <section className="container" aria-label="Módulo 5 Clima">
       <ReturnBreadcrumb />
 
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "12px" }}>
         <div>
-          <h1 style={{ marginBottom: "4px" }}>M5 — Clima (Estacoes INMET A201/A202 &amp; Sonda ANA)</h1>
+          <h1 style={{ marginBottom: "4px" }}>M5 — Clima (Estações INMET A201/A202 &amp; Sonda ANA)</h1>
           <p className="editorial-prose" style={{ marginTop: 0 }}>
-            Recorte: <strong>{selectedCoverage ? selectedCoverage.municipio : "RMB (2/8 com estacao local)"}</strong> | Periodo global:{" "}
+            Recorte: <strong>{selectedCoverage ? selectedCoverage.municipio : "RMB (2/8 com estação local)"}</strong> | Período global:{" "}
             <span className="mono">{periodScope}</span>.
           </p>
         </div>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", alignItems: "center" }}>
           <EpistemicBadge level={envelope.epistemic_level} />
           <button type="button" className="btn btn-primary" onClick={() => openTransparencyCard(transparency_card)}>
-            Ficha Universal de Transparencia (11 campos)
+            Ficha Universal de Transparência (11 campos)
           </button>
         </div>
       </div>
@@ -182,24 +182,24 @@ export function M5Climate() {
 
       <EditorialContrastBox shows={data.editorial_contrast.shows} doesNotProve={data.editorial_contrast.does_not_prove} />
 
-      <section style={{ marginTop: "16px" }} aria-label="KPIs de cobertura climatica e hidrologia">
+      <section style={{ marginTop: "16px" }} aria-label="KPIs de cobertura climática e hidrologia">
         <div className="grid-4">
           <KpiCard
-            label="Estacoes INMET Locais RMB"
+            label="Estações INMET Locais RMB"
             value={data.coverage_summary.stations_local_count}
             state="VALID"
-            unit="de 8 municipios (A201 e A202)"
+            unit="de 8 municípios (A201 e A202)"
             period="2017-2026* parcial"
-            note={`${data.coverage_summary.pop_covered_pct}% da pop. RMB coberta; nao representa toda a RMB`}
+            note={`${data.coverage_summary.pop_covered_pct}% da pop. RMB coberta; não representa toda a RMB`}
             transparencyCard={transparency_card}
           />
           <KpiCard
-            label="Municipios Sem Estacao Local"
+            label="Municípios Sem Estação Local"
             value={6}
             state="MISSING_NO_STATION"
             unit="de 8 (36,88% da pop.)"
             period="Estrutural"
-            note="Ananindeua, Marituba, Benevides, Sta Barbara, Sta Izabel, Barcarena"
+            note="Ananindeua, Marituba, Benevides, Sta Bárbara, Sta Izabel, Barcarena"
             transparencyCard={transparency_card}
           />
           <KpiCard
@@ -208,7 +208,7 @@ export function M5Climate() {
             state="VALID"
             unit="mm em 2025 (91,27% compl.)"
             period="2026* 3.263,2 mm* (10m)"
-            note="2022-06 e 2025-12 excluidos (<80%); 16 anomalias termicas <15C em 2020"
+            note="2022-06 e 2025-12 excluídos (<80%); 16 anomalias térmicas <15C em 2020"
             transparencyCard={transparency_card}
           />
           <KpiCard
@@ -217,7 +217,7 @@ export function M5Climate() {
             state={data.ana_hydrology_status.state}
             unit="Omitida neste ciclo"
             period="Sonda KW-08"
-            note="Nivel: Exercitado — usable_data_obtained=false (HTTP 401/403/404/500)"
+            note="Nível: Exercitado — usable_data_obtained=false (HTTP 401/403/404/500)"
             transparencyCard={transparency_card}
           />
         </div>
@@ -227,23 +227,23 @@ export function M5Climate() {
         <article
           className="card"
           role="region"
-          aria-label="Aviso de municipio sem estacao meteorologica local"
+          aria-label="Aviso de município sem estação meteorológica local"
           style={{ marginTop: "16px", borderLeft: "4px solid var(--accent-missing)" }}
         >
           <h2 style={{ marginTop: 0 }}>
             {selectedCoverage.municipio}: <StateBadge state="MISSING_NO_STATION" />
           </h2>
           <p className="editorial-prose">
-            <strong>{selectedCoverage.extrapolation_policy}</strong> Nenhuma serie pluviometrica ou termica atribuida a{" "}
-            {selectedCoverage.municipio} e exibida.
+            <strong>{selectedCoverage.extrapolation_policy}</strong> Nenhuma série pluviométrica ou térmica atribuída a{" "}
+            {selectedCoverage.municipio} é exibida.
           </p>
           <p className="tabular-nums" style={{ marginBottom: "8px" }}>
-            Referencia apenas geometrica: estacao mais proxima = <strong>{selectedCoverage.nearest_local_station}</strong> (
+            Referência apenas geométrica: estação mais próxima = <strong>{selectedCoverage.nearest_local_station}</strong> (
             {selectedCoverage.nearest_station_distance_km} km da sede; A201 = {selectedCoverage.distance_to_a201_km} km | A202 ={" "}
             {selectedCoverage.distance_to_a202_km} km).
           </p>
           <button type="button" className="btn" onClick={() => setTerritory("RMB")}>
-            Voltar selecao para RMB (visualizar estacoes A201 e A202)
+            Voltar seleção para RMB (visualizar estações A201 e A202)
           </button>
         </article>
       )}
@@ -258,12 +258,12 @@ export function M5Climate() {
       </div>
 
       <div className="card" style={{ marginTop: "16px", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "12px", alignItems: "center" }}>
-        <div role="tablist" aria-label="Abas do modulo Clima" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
+        <div role="tablist" aria-label="Abas do módulo Clima" style={{ display: "flex", gap: "8px", flexWrap: "wrap" }}>
           <button type="button" role="tab" aria-selected={tab === "estacoes"} className={`btn ${tab === "estacoes" ? "btn-primary" : ""}`} onClick={() => setTab("estacoes")}>
-            Estacoes Locais (A201 &amp; A202)
+            Estações Locais (A201 &amp; A202)
           </button>
           <button type="button" role="tab" aria-selected={tab === "externas"} className={`btn ${tab === "externas" ? "btn-primary" : ""}`} onClick={() => setTab("externas")}>
-            Referencias Externas PA (Nao RMB)
+            Referências Externas PA (Não RMB)
           </button>
           <button type="button" role="tab" aria-selected={tab === "ana"} className={`btn ${tab === "ana" ? "btn-primary" : ""}`} onClick={() => setTab("ana")}>
             Hidrologia ANA/SNIRH (Omitida)
@@ -271,12 +271,12 @@ export function M5Climate() {
         </div>
 
         {tab === "estacoes" && !isUncoveredMunSelected && (
-          <div role="group" aria-label="Selecionar estacao local INMET" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
+          <div role="group" aria-label="Selecionar estação local INMET" style={{ display: "flex", gap: "6px", flexWrap: "wrap" }}>
             <button type="button" className={`btn ${effectiveFocus === "BOTH" ? "btn-primary" : ""}`} onClick={() => setStationFocus("BOTH")}>
               A201 + A202
             </button>
             <button type="button" className={`btn ${effectiveFocus === "A201" ? "btn-primary" : ""}`} onClick={() => setStationFocus("A201")}>
-              A201 Belem
+              A201 Belém
             </button>
             <button type="button" className={`btn ${effectiveFocus === "A202" ? "btn-primary" : ""}`} onClick={() => setStationFocus("A202")}>
               A202 Castanhal
@@ -289,14 +289,14 @@ export function M5Climate() {
         <div className="stack-grid">
           <div className="grid-2">
             <AccessibleChart
-              title="Precipitacao Observada nas Estacoes Locais (2017-2026*)"
+              title="Precipitação Observada nas Estações Locais (2017-2026*)"
               unitSubtitle="mm/ano observados apenas em A201 e A202 (hachura = <80% ou 2026* Jan-Out parcial)"
-              summaryText="Series observadas nas duas estacoes INMET situadas dentro da RMB. Nao comparar diretamente 2026* (10m) contra anos fechados (12m) nem atribuir valores aos 6 municipios sem estacao."
+              summaryText="Séries observadas nas duas estações INMET situadas dentro da RMB. Não comparar diretamente 2026* (10m) contra anos fechados (12m) nem atribuir valores aos 6 municípios sem estação."
               option={precipChartOption}
               columns={[
-                { key: "est", label: "Estacao" },
+                { key: "est", label: "Estação" },
                 { key: "ano", label: "Ano" },
-                { key: "mm", label: "Precipitacao (mm)", numeric: true },
+                { key: "mm", label: "Precipitação (mm)", numeric: true },
                 { key: "comp", label: "Completude (%)", numeric: true },
                 { key: "temp", label: "Temp. Limpa (C)", numeric: true },
               ]}
@@ -312,12 +312,12 @@ export function M5Climate() {
             />
 
             <AccessibleChart
-              title="Completude Horaria (%) e Corte de Qualidade >= 80%"
-              unitSubtitle="% de registros horarios validos (8.760 h/ano; corte >= 80%)"
-              summaryText="Auditoria de completude horaria em A201 e A202. Castanhal (A202) ficou abaixo de 80% entre 2021 e 2023; Belem (A201) teve exclusoes mensais em 2022-06 e 2025-12."
+              title="Completude Horária (%) e Corte de Qualidade >= 80%"
+              unitSubtitle="% de registros horários válidos (8.760 h/ano; corte >= 80%)"
+              summaryText="Auditoria de completude horária em A201 e A202. Castanhal (A202) ficou abaixo de 80% entre 2021 e 2023; Belém (A201) teve exclusões mensais em 2022-06 e 2025-12."
               option={completenessChartOption}
               columns={[
-                { key: "est", label: "Estacao" },
+                { key: "est", label: "Estação" },
                 { key: "ano", label: "Ano" },
                 { key: "comp", label: "Precip. Compl. (%)", numeric: true },
                 { key: "umid", label: "Umid. Compl. (%)", numeric: true },
@@ -330,7 +330,7 @@ export function M5Climate() {
                   ano: r.ano_incompleto ? `${r.ano}*` : r.ano,
                   comp: `${r.precip_completude_pct}%`,
                   umid: `${r.umid_completude_pct}%`,
-                  val: r.valido_80pct ? "Sim" : "Nao (<80%)",
+                  val: r.valido_80pct ? "Sim" : "Não (<80%)",
                   nota: r.quality_note,
                 }))
               )}
@@ -339,7 +339,7 @@ export function M5Climate() {
 
           {readingMode === "analitico" && (
             <article className="card">
-              <h2 style={{ marginTop: 0 }}>Metadados e Anomalias das Estacoes Locais (Modo Analitico)</h2>
+              <h2 style={{ marginTop: 0 }}>Metadados e Anomalias das Estações Locais (Modo Analítico)</h2>
               <ul>
                 {activeStationsList.map((st) => (
                   <li key={st.codigo_estacao}>
@@ -358,17 +358,17 @@ export function M5Climate() {
 
       {tab === "externas" && (
         <article className="card" style={{ marginTop: "20px" }}>
-          <h2 style={{ marginTop: 0 }}>Estacoes INMET Externas no Para (Somente Referencia de Distancia — Nao Aplicaveis a RMB)</h2>
+          <h2 style={{ marginTop: 0 }}>Estações INMET Externas no Pará (Somente Referência de Distância — Não Aplicáveis à RMB)</h2>
           <p className="editorial-prose">
-            Estacoes como Soure (80,96 km) e Cameta (140,83 km) tiveram <strong>0,0% de completude horaria</strong> em 2025/2026*; isso indica falha total de coleta (<code>MISSING_COLLECTION_FAIL</code>) e <strong>jamais</strong> significa 0 mm de chuva.
+            Estações como Soure (80,96 km) e Cametá (140,83 km) tiveram <strong>0,0% de completude horária</strong> em 2025/2026*; isso indica falha total de coleta (<code>MISSING_COLLECTION_FAIL</code>) e <strong>jamais</strong> significa 0 mm de chuva.
           </p>
           <div className="table-scroll">
             <table className="sci-table">
               <thead>
                 <tr>
-                  <th scope="col">Estacao</th>
-                  <th scope="col">Mun. RMB + Prox.</th>
-                  <th scope="col" className="num">Dist. Belem (km)</th>
+                  <th scope="col">Estação</th>
+                  <th scope="col">Mun. RMB + Próx.</th>
+                  <th scope="col" className="num">Dist. Belém (km)</th>
                   <th scope="col" className="num">Compl. 2025 (%)</th>
                   <th scope="col" className="num">Chuva 2025 (mm)</th>
                   <th scope="col" className="num">Compl. 2026* (%)</th>
@@ -403,7 +403,7 @@ export function M5Climate() {
                       )}
                     </td>
                     <td>
-                      <span className="badge badge-missing">Nao aplicavel a RMB</span>
+                      <span className="badge badge-missing">Não aplicável à RMB</span>
                     </td>
                   </tr>
                 ))}
@@ -430,7 +430,7 @@ export function M5Climate() {
                 <tr>
                   <th scope="col">Endpoint Testado</th>
                   <th scope="col" className="num">HTTP Status</th>
-                  <th scope="col">Dados Utilizaveis?</th>
+                  <th scope="col">Dados Utilizáveis?</th>
                   <th scope="col" className="num">Payload (bytes)</th>
                 </tr>
               </thead>
@@ -449,8 +449,8 @@ export function M5Climate() {
         </article>
       )}
 
-      <section className="card" style={{ marginTop: "20px" }} aria-label="Guardrails e navegacao contextual de M5">
-        <h2 style={{ marginTop: 0 }}>Guardrails Climaticos e Navegacao Contextual</h2>
+      <section className="card" style={{ marginTop: "20px" }} aria-label="Guardrails e navegação contextual de M5">
+        <h2 style={{ marginTop: 0 }}>Guardrails Climáticos e Navegação Contextual</h2>
         <ul>
           {data.guardrails.map((g) => (
             <li key={g}>{g}</li>
@@ -458,13 +458,13 @@ export function M5Climate() {
         </ul>
         <div style={{ display: "flex", gap: "8px", flexWrap: "wrap", marginTop: "12px" }}>
           <Link className="btn btn-primary" to={buildModuleUrl("/saude", "M5")}>
-            Explorar M3 Saude (sem causalidade)
+            Explorar M3 Saúde (sem causalidade)
           </Link>
           <Link className="btn" to={buildModuleUrl("/saneamento", "M5")}>
             Explorar M4 Saneamento
           </Link>
           <Link className="btn" to={buildModuleUrl("/territorio", "M5")}>
-            Ver Cenario D em M2
+            Ver Cenário D em M2
           </Link>
           <Link className="btn" to={buildModuleUrl("/dados-qualidade", "M5")}>
             Auditar Cobertura em M7
@@ -473,7 +473,7 @@ export function M5Climate() {
             Ver Chuva A201 nos Modelos M6
           </Link>
           <Link className="btn" to={buildModuleUrl("/evidencias-metodos?aba=matriz", "M5")}>
-            Matriz de Evidencias em M8
+            Matriz de Evidências em M8
           </Link>
         </div>
       </section>

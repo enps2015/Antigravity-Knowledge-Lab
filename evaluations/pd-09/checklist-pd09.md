@@ -1,6 +1,8 @@
 # Checklist da Missão PD-09 e Lançamento do MVP Público (`RC-MVP`)
 
 > **Rastreabilidade ([AGENTS.md](../../AGENTS.md)):** As capturas históricas pré-redesign da versão `RC-H01` (`01`–`28`) e seu manifesto ([rc-h01-manifest.md](../../product/homologation/rc-h01-manifest.md)) permanecem preservados integralmente. As alterações subsequentes em `apps/web/` ocorreram mediante autorização explícita do proprietário e estão seladas no manifesto [rc-mvp-manifest.md](../../product/homologation/rc-mvp-manifest.md).
+>
+> **Nota Pós-PD-09 (`RELEASE-01`):** A consolidação final de acentuação UI (`M1`–`M8`), as `14` capturas complementares de `M3`/`M4`/`M7` (`f14`–`f27`) e o versionamento/push na branch `main` são rastreados em [evaluations/release/checklist-release-01.md](../release/checklist-release-01.md) e [evaluations/release/release-01-report.md](../release/release-01-report.md).
 
 ---
 

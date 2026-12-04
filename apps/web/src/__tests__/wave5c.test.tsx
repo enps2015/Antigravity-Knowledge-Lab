@@ -66,20 +66,20 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
 
     await waitFor(
       () => {
-        expect(screen.getByRole("heading", { name: /M6 — Laboratorio Cientifico/i })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: /M6 — Laboratório Científico/i })).toBeInTheDocument();
       },
       { timeout: 5000 }
     );
 
     // Aviso HEUR-04 quando territorio != Belem
-    expect(screen.getByRole("region", { name: /Aviso de restricao territorial da serie mensal/i })).toBeInTheDocument();
+    expect(screen.getByRole("region", { name: /Aviso de restrição territorial da série mensal/i })).toBeInTheDocument();
 
     // Organizacao cientifica separada (Bloco A1)
-    expect(screen.getByText(/1\. Pergunta cientifica:/i)).toBeInTheDocument();
-    expect(screen.getByText(/9\. Interpretacao permitida:/i)).toBeInTheDocument();
+    expect(screen.getByText(/1\. Pergunta científica:/i)).toBeInTheDocument();
+    expect(screen.getByText(/9\. Interpretação permitida:/i)).toBeInTheDocument();
 
     // Aba 1: todos os 4 lags juntos na tabela acessivel (SVG + tabela)
-    await user.click(screen.getAllByRole("button", { name: /Ver tabela acessivel/i })[0]);
+    await user.click(screen.getAllByRole("button", { name: /Ver tabela acessível/i })[0]);
     expect(screen.getAllByText("Lag 0m").length).toBeGreaterThan(0);
     expect(screen.getAllByText("Lag 1m").length).toBeGreaterThan(0);
     expect(screen.getAllByText("Lag 2m").length).toBeGreaterThan(0);
@@ -87,12 +87,12 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
 
     // Aba 2: Modelos NB2 58m/64m & Grade 72
     await user.click(screen.getByRole("tab", { name: /Modelos NB2 \(58m \/ 64m & Grade 72\)/i }));
-    expect(screen.getByText(/70\/72 especificacoes sem evidencia estatistica/i)).toBeInTheDocument();
+    expect(screen.getByText(/70\/72 especificações sem evidência estatística/i)).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: /Grade Completa 72 Modelos/i }));
     expect(screen.getAllByText(/JANELA_58M_KW05/).length).toBeGreaterThan(0);
 
     // Aba 3: Diagnosticos (Ljung-Box lag 12 + Cook D 0,9326)
-    await user.click(screen.getByRole("tab", { name: /Diagnosticos \(Ljung-Box & Cook D\)/i }));
+    await user.click(screen.getByRole("tab", { name: /Diagnósticos \(Ljung-Box & Cook D\)/i }));
     expect(screen.getAllByText(/lag 12 revelou p = 0,0168/i).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/Cook D = 0,9326/i).length).toBeGreaterThan(0);
 
@@ -112,7 +112,7 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
 
     await waitFor(
       () => {
-        expect(screen.getByRole("heading", { name: /M8 — Evidencias & Metodos/i })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: /M8 — Evidências & Métodos/i })).toBeInTheDocument();
       },
       { timeout: 5000 }
     );
@@ -123,25 +123,25 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
     expect(screen.getByText(/SIH-RD vs TabNet 2025/i)).toBeInTheDocument();
 
     // B2 4 Protocolos Cientificos
-    await user.click(screen.getByRole("tab", { name: /4 Protocolos Cientificos/i }));
+    await user.click(screen.getByRole("tab", { name: /4 Protocolos Científicos/i }));
     expect(screen.getByText(/Desenho A — Estudo Ecologico Municipal/i)).toBeInTheDocument();
     expect(screen.getByText(/Desenho D — Analise de Vulnerabilidade Territorial/i)).toBeInTheDocument();
 
     // B3 Glossario pesquisavel
-    await user.click(screen.getByRole("tab", { name: /Glossario Interativo/i }));
-    const search = screen.getByLabelText(/Buscar no glossario metodologico/i);
+    await user.click(screen.getByRole("tab", { name: /Glossário Interativo/i }));
+    const search = screen.getByLabelText(/Buscar no glossário metodológico/i);
     await user.type(search, "Holm-Bonferroni");
     expect(screen.getByRole("heading", { name: "Holm-Bonferroni" })).toBeInTheDocument();
 
     // B4 Gerador de Citacoes (fonte com URL real vs fonte ANS com campo ausente honesto)
-    await user.click(screen.getByRole("tab", { name: /Gerador de Citacoes/i }));
+    await user.click(screen.getByRole("tab", { name: /Gerador de Citações/i }));
     await user.selectOptions(screen.getByLabelText(/Fonte oficial catalogada:/i), "ans-tabnet");
-    expect(screen.getAllByText(/Nao disponivel \(nao documentado\)/i).length).toBeGreaterThan(0);
-    await user.click(screen.getByRole("button", { name: /Copiar referencia/i }));
-    expect(screen.getByRole("button", { name: /Referencia copiada/i })).toBeInTheDocument();
+    expect(screen.getAllByText(/Não disponível \(não documentado\)/i).length).toBeGreaterThan(0);
+    await user.click(screen.getByRole("button", { name: /Copiar referência/i }));
+    expect(screen.getByRole("button", { name: /Referência copiada/i })).toBeInTheDocument();
 
     // Ficha 11 campos
-    await user.click(screen.getByRole("button", { name: /Ficha Universal de Transparencia/i }));
+    await user.click(screen.getByRole("button", { name: /Ficha Universal de Transparência/i }));
     expect(screen.getByRole("dialog")).toBeInTheDocument();
   });
 
@@ -155,23 +155,23 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
 
     await waitFor(
       () => {
-        expect(screen.getByRole("heading", { name: /M1 — Visao Geral/i })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: /M1 — Visão Geral/i })).toBeInTheDocument();
       },
       { timeout: 5000 }
     );
 
     // Alterna modo dual global para Analitica Completa
-    await user.click(screen.getByRole("button", { name: /Analitica Completa/i }));
+    await user.click(screen.getByRole("button", { name: /Analítica Completa/i }));
 
     // Percorre M2 -> M3 -> M4 -> M5 -> M6 -> M7 -> M8 pela navegacao global preservando contexto
     const steps: Array<{ link: RegExp; heading: RegExp }> = [
-      { link: /2\. Inteligencia Territorial/i, heading: /M2 — Inteligencia Territorial/i },
-      { link: /3\. Saude/i, heading: /M3 — Saude/i },
+      { link: /2\. Inteligência Territorial/i, heading: /M2 — Inteligência Territorial/i },
+      { link: /3\. Saúde/i, heading: /M3 — Saúde/i },
       { link: /4\. Saneamento/i, heading: /M4 — Saneamento/i },
       { link: /5\. Clima/i, heading: /M5 — Clima/i },
-      { link: /6\. Lab Cientifico/i, heading: /M6 — Laboratorio Cientifico/i },
+      { link: /6\. Lab Científico/i, heading: /M6 — Laboratório Científico/i },
       { link: /7\. Dados & Qualidade/i, heading: /M7 — Dados & Qualidade/i },
-      { link: /8\. Evidencias & Metodos/i, heading: /M8 — Evidencias & Metodos/i },
+      { link: /8\. Evidências & Métodos/i, heading: /M8 — Evidências & Métodos/i },
     ];
 
     for (const st of steps) {
@@ -182,19 +182,19 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
         },
         { timeout: 5000 }
       );
-      expect((screen.getByLabelText(/Territorio:/i) as HTMLSelectElement).value).toBe("1501402");
-      expect((screen.getByLabelText(/Periodo:/i) as HTMLSelectElement).value).toBe("2025");
+      expect((screen.getByLabelText(/Território:/i) as HTMLSelectElement).value).toBe("1501402");
+      expect((screen.getByLabelText(/Período:/i) as HTMLSelectElement).value).toBe("2025");
     }
 
     // Navegacao bidirecional contextual M8 -> M6 com ReturnBreadcrumb
-    await user.click(screen.getByRole("link", { name: /Explorar M6 Laboratorio Cientifico/i }));
+    await user.click(screen.getByRole("link", { name: /Explorar M6 Laboratório Científico/i }));
     await waitFor(
       () => {
-        expect(screen.getByRole("heading", { name: /M6 — Laboratorio Cientifico/i })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: /M6 — Laboratório Científico/i })).toBeInTheDocument();
       },
       { timeout: 5000 }
     );
-    expect(screen.getByRole("link", { name: /Voltar para M8 Evidencias & Metodos/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /Voltar para M8 Evidências & Métodos/i })).toBeInTheDocument();
 
     // Garante nenhum link para Option C nem query string malformada (duplo '?')
     for (const a of screen.queryAllByRole("link")) {
@@ -208,11 +208,11 @@ describe("IARA Data Hub Onda 5C — M6 Laboratorio Cientifico, M8 Evidencias & F
     await user.click(screen.getByRole("link", { name: /Conferir Protocolo Oficial em M8/i }));
     await waitFor(
       () => {
-        expect(screen.getByRole("heading", { name: /M8 — Evidencias & Metodos/i })).toBeInTheDocument();
+        expect(screen.getByRole("heading", { name: /M8 — Evidências & Métodos/i })).toBeInTheDocument();
         expect(screen.getByText(/Desenho A — Estudo Ecologico Municipal/i)).toBeInTheDocument();
       },
       { timeout: 5000 }
     );
-    expect((screen.getByLabelText(/Territorio:/i) as HTMLSelectElement).value).toBe("1501402");
+    expect((screen.getByLabelText(/Território:/i) as HTMLSelectElement).value).toBe("1501402");
   });
 });

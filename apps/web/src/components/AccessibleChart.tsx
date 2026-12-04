@@ -86,7 +86,7 @@ export function AccessibleChart({
           aria-controls={tableId}
           onClick={() => setShowTable((prev) => !prev)}
         >
-          {showTable ? "Ocultar tabela acessivel" : "Ver tabela acessivel"}
+          {showTable ? "Ocultar tabela acessível" : "Ver tabela acessível"}
         </button>
       </div>
 

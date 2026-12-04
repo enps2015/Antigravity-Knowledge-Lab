@@ -26,6 +26,6 @@
 ## 3. Pontos Conhecidos Mantidos Conscientemente para Ciclos Futuros (`Onda Pós-MVP`)
 
 Para manter foco no MVP sem introduzir risco nas rotas e suítes existentes, os pontos residuais documentados em [audit/current-visual-audit.md](audit/current-visual-audit.md) e observados nas capturas finais ficam catalogados para evolução posterior se desejado:
-1. **Normalização integral de acentuação em textos internos legados (`VIS-05`):** alguns títulos/rótulos herdados da `Onda 5A..5C` (`Visao Geral`, `Saude`, `Saneamento` nos seletores/headings antigos) foram mantidos sem reescrita em massa para preservar estabilidade literal dos seletores existentes em `app.test.tsx`, `wave5b.test.tsx` e `wave5c.test.tsx`.
+1. **Normalização integral de acentuação em textos internos legados (`VIS-05`):** *(Resolvida posteriormente na `RELEASE-01` com correção ortográfica completa em `M1`–`M8`, componentes, e atualização de `app.test.tsx`, `wave5b.test.tsx` e `wave5c.test.tsx`, além da ampliação para `27` capturas `f01`–`f27` no índice final).*
 2. **Mapeamento de rótulo `descricao_estrutural` (`VIS-07` parcial) e remoção de `ModulePlaceholder.tsx` (`VIS-16`):** limpezas menores sem impacto na navegação pública atual.
 3. **Sessões formais de homologação com usuários externos (`H-02`):** as capturas e testes automatizados não substituem avaliação presencial com gestores, pesquisadores e cidadãos sobre a versão final.

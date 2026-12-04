@@ -94,7 +94,7 @@ export function TerritorialMap({
         },
         series: [
           {
-            name: `Cenario ${scenario}`,
+            name: `Cenário ${scenario}`,
             type: "map",
             map: "rmb_8mun",
             roam: false,
@@ -141,11 +141,11 @@ export function TerritorialMap({
   }, [topoJson, scenario, seriesData, onSelectMunicipality, themeKey]);
 
   return (
-    <section className="card" aria-label={`Mapa territorial RMB - Cenario ${scenario}`}>
+    <section className="card" aria-label={`Mapa territorial RMB - Cenário ${scenario}`}>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "flex-start", gap: "8px" }}>
         <div>
           <h2 style={{ margin: 0, fontSize: "1.125rem" }}>
-            Mapa Territorial RMB — Cenario {scenario} {sinisaOnlyMode ? "(Subamostra SINISA n=5)" : "(8/8 completo)"}
+            Mapa Territorial RMB — Cenário {scenario} {sinisaOnlyMode ? "(Subamostra SINISA n=5)" : "(8/8 completo)"}
           </h2>
           <p style={{ margin: "4px 0", fontSize: "0.8125rem", color: "var(--text-secondary)" }}>
             <strong>Proveniência da geometria:</strong> {geometryNote}
@@ -158,24 +158,24 @@ export function TerritorialMap({
           aria-controls={tableId}
           onClick={() => setShowTable((prev) => !prev)}
         >
-          {showTable ? "Ocultar tabela do mapa" : "Ver tabela acessivel"}
+          {showTable ? "Ocultar tabela do mapa" : "Ver tabela acessível"}
         </button>
       </div>
 
       {sinisaOnlyMode && (
         <p className="badge badge-missing" style={{ marginBottom: "8px" }}>
-          Hachura = EXCLUIDO_IES0001_AUSENTE (Benevides, Sta Barbara, Sta Izabel — nunca plotado como 0%)
+          Hachura = EXCLUIDO_IES0001_AUSENTE (Benevides, Sta Bárbara, Sta Izabel — nunca plotado como 0%)
         </p>
       )}
 
       <div
         ref={mapRef}
         role="img"
-        aria-label={`Mapa dos 8 municipios da RMB no Cenario ${scenario}`}
+        aria-label={`Mapa dos 8 municípios da RMB no Cenário ${scenario}`}
         style={{ width: "100%", height: "380px" }}
       />
 
-      <div style={{ marginTop: "8px", display: "flex", flexWrap: "wrap", gap: "6px" }} aria-label="Selecao rapida no mapa">
+      <div style={{ marginTop: "8px", display: "flex", flexWrap: "wrap", gap: "6px" }} aria-label="Seleção rápida no mapa">
         {municipalities.map((m) => {
           const isExcluded = sinisaOnlyMode && excludedSet.has(m.cod_ibge_7);
           return (
@@ -186,7 +186,7 @@ export function TerritorialMap({
               onClick={() => onSelectMunicipality(m.cod_ibge_7)}
             >
               {m.municipio}
-              {isExcluded ? " (EXCLUIDO GM24)" : ` (${m.scores[scenario].toFixed(2)})`}
+              {isExcluded ? " (EXCLUÍDO GM24)" : ` (${m.scores[scenario].toFixed(2)})`}
             </button>
           );
         })}
@@ -197,10 +197,10 @@ export function TerritorialMap({
           <table className="sci-table">
             <thead>
               <tr>
-                <th scope="col">Codigo IBGE</th>
-                <th scope="col">Municipio</th>
-                <th scope="col" className="num">Escore Cenario {scenario}</th>
-                <th scope="col" className="num">Posicao</th>
+                <th scope="col">Código IBGE</th>
+                <th scope="col">Município</th>
+                <th scope="col" className="num">Escore Cenário {scenario}</th>
+                <th scope="col" className="num">Posição</th>
                 <th scope="col">Status SINISA 2024</th>
               </tr>
             </thead>

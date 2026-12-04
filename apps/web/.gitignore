@@ -2,3 +2,4 @@ dist/
 coverage/
 *.local
 *.tsbuildinfo
+.wrangler/

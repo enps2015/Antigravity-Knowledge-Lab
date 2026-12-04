@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/health.schema.json",
+  "title": "IARA M3 Health Contract",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "release_id",
+    "module",
+    "resource",
+    "epistemic_level",
+    "state_flags",
+    "transparency_card",
+    "data"
+  ],
+  "properties": {
+    "module": { "const": "M3" },
+    "resource": { "const": "health" },
+    "data": {
+      "type": "object",
+      "required": [
+        "editorial_contrast",
+        "guardrails",
+        "reconciliation_bridge",
+        "rmb_annual_series",
+        "municipal_annual_series",
+        "territorial_sih_rd_periods",
+        "monthly_cmpt_series",
+        "cid10_subgroups",
+        "epidemiological_profile",
+        "processing_lag_summary"
+      ],
+      "properties": {
+        "editorial_contrast": { "type": "object", "required": ["shows", "does_not_prove"] },
+        "guardrails": { "type": "array", "minItems": 6 },
+        "reconciliation_bridge": { "type": "object" },
+        "rmb_annual_series": { "type": "array", "minItems": 10 },
+        "municipal_annual_series": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "territorial_sih_rd_periods": { "type": "object" },
+        "monthly_cmpt_series": { "type": "array", "minItems": 20 },
+        "cid10_subgroups": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "epidemiological_profile": { "type": "object" },
+        "processing_lag_summary": { "type": "object" }
+      }
+    }
+  }
+}

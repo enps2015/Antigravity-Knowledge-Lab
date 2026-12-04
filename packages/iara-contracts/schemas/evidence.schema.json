@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/evidence.schema.json",
+  "title": "IARA M8 Evidence and Methods Contract",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "release_id",
+    "module",
+    "resource",
+    "epistemic_level",
+    "state_flags",
+    "transparency_card",
+    "data"
+  ],
+  "properties": {
+    "module": { "const": "M8" },
+    "resource": { "const": "evidence" },
+    "data": {
+      "type": "object",
+      "required": [
+        "editorial_contrast",
+        "separation_rule",
+        "citation_guardrail",
+        "evidence_matrix",
+        "scientific_protocols",
+        "glossary",
+        "citation_sources"
+      ],
+      "properties": {
+        "editorial_contrast": { "type": "object", "required": ["shows", "does_not_prove"] },
+        "separation_rule": { "type": "string", "minLength": 10 },
+        "citation_guardrail": { "type": "string", "minLength": 10 },
+        "evidence_matrix": { "type": "array", "minItems": 8 },
+        "scientific_protocols": { "type": "array", "minItems": 4, "maxItems": 4 },
+        "glossary": { "type": "array", "minItems": 15 },
+        "citation_sources": { "type": "array", "minItems": 6 }
+      }
+    }
+  }
+}

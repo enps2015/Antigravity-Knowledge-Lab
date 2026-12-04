@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Simbolo vetorial IARA: confluencia fluvial e trama territorial">
+  <title>IARA — Simbolo</title>
+  <!-- Meridiano territorial de referencia -->
+  <rect x="8" y="8" width="48" height="48" rx="6" fill="none" stroke="#0D5C54" stroke-width="2" stroke-opacity="0.32"/>
+  <line x1="32" y1="10" x2="32" y2="54" stroke="#9B5A14" stroke-width="1.5" stroke-dasharray="2 3" stroke-opacity="0.65"/>
+  <line x1="10" y1="32" x2="54" y2="32" stroke="#9B5A14" stroke-width="1.5" stroke-dasharray="2 3" stroke-opacity="0.65"/>
+  <!-- Braco oeste (eixo Baia do Guajara) confluindo para o canal norte -->
+  <path d="M14 48 C18 35, 24 31, 32 28 L32 14" fill="none" stroke="#0D5C54" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Braco leste (eixo Rio Guama) confluindo para o canal norte -->
+  <path d="M50 48 C46 35, 40 31, 32 28" fill="none" stroke="#4FB3A5" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Travessia de horizonte hidro-territorial e marco de confluencia -->
+  <circle cx="32" cy="28" r="4.2" fill="#9B5A14"/>
+  <circle cx="14" cy="48" r="2.6" fill="#0D5C54"/>
+  <circle cx="50" cy="48" r="2.6" fill="#4FB3A5"/>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/laboratory.schema.json",
+  "title": "IARA M6 Scientific Laboratory Contract",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "release_id",
+    "module",
+    "resource",
+    "epistemic_level",
+    "state_flags",
+    "transparency_card",
+    "data"
+  ],
+  "properties": {
+    "module": { "const": "M6" },
+    "resource": { "const": "laboratory" },
+    "data": {
+      "type": "object",
+      "required": [
+        "scientific_framing",
+        "editorial_contrast",
+        "guardrails",
+        "belem_time_series_diagnostics",
+        "lag_analysis",
+        "nb2_explanatory_models",
+        "nb2_stability_grid",
+        "diagnostics_guide",
+        "loo_sensitivity",
+        "non_executed_designs"
+      ],
+      "properties": {
+        "scientific_framing": {
+          "type": "object",
+          "required": [
+            "pergunta_cientifica",
+            "hipotese",
+            "dados_utilizados",
+            "desenho_analitico",
+            "metodo_estatistico",
+            "resultado_observado",
+            "diagnosticos_chave",
+            "limitacoes",
+            "interpretacao_permitida"
+          ]
+        },
+        "editorial_contrast": { "type": "object", "required": ["shows", "does_not_prove"] },
+        "guardrails": { "type": "array", "minItems": 6 },
+        "belem_time_series_diagnostics": { "type": "object" },
+        "lag_analysis": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "nb2_explanatory_models": { "type": "array", "minItems": 24, "maxItems": 24 },
+        "nb2_stability_grid": { "type": "object", "required": ["summary", "models"] },
+        "diagnostics_guide": { "type": "array", "minItems": 4 },
+        "loo_sensitivity": { "type": "object", "required": ["power_diagnostics", "pair_summaries", "exclusions"] },
+        "non_executed_designs": { "type": "array", "minItems": 3 }
+      }
+    }
+  }
+}

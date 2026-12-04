@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/territorial.schema.json",
+  "title": "IARA M2 Territorial Intelligence Contract",
+  "type": "object",
+  "required": ["contract_version", "release_id", "module", "resource", "epistemic_level", "state_flags", "transparency_card", "data"],
+  "properties": {
+    "module": { "const": "M2" },
+    "resource": { "const": "territorial" },
+    "data": {
+      "type": "object",
+      "required": [
+        "no_universal_ranking_warning",
+        "geometry_provenance_note",
+        "scenarios",
+        "municipalities",
+        "sinisa_excluded_cods"
+      ],
+      "properties": {
+        "no_universal_ranking_warning": { "type": "string", "minLength": 10 },
+        "geometry_provenance_note": { "type": "string", "minLength": 10 },
+        "scenarios": { "type": "array", "minItems": 4, "maxItems": 4 },
+        "municipalities": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "sinisa_excluded_cods": { "type": "array", "minItems": 3, "maxItems": 3 }
+      }
+    }
+  }
+}

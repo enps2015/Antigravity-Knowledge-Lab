@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/sanitation.schema.json",
+  "title": "IARA M4 Sanitation Contract",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "release_id",
+    "module",
+    "resource",
+    "epistemic_level",
+    "state_flags",
+    "transparency_card",
+    "data"
+  ],
+  "properties": {
+    "module": { "const": "M4" },
+    "resource": { "const": "sanitation" },
+    "data": {
+      "type": "object",
+      "required": [
+        "editorial_contrast",
+        "guardrails",
+        "investments_availability",
+        "municipal_snapshot",
+        "municipal_series",
+        "depara_comparability_matrix",
+        "gm_2024_negative_declarations"
+      ],
+      "properties": {
+        "editorial_contrast": { "type": "object", "required": ["shows", "does_not_prove"] },
+        "guardrails": { "type": "array", "minItems": 5 },
+        "investments_availability": { "type": "object", "required": ["state", "available", "note"] },
+        "municipal_snapshot": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "municipal_series": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "depara_comparability_matrix": { "type": "array", "minItems": 7 },
+        "gm_2024_negative_declarations": { "type": "array", "minItems": 3, "maxItems": 3 }
+      }
+    }
+  }
+}

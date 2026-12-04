@@ -9,6 +9,7 @@ from pathlib import Path
 
 from .config import load_config
 from .query import format_table, query_baselines, query_monthly, query_panel, query_sir
+from .release import DEFAULT_RELEASE_ID, build_public_release_bundle, run_sdc_gate
 from .report import build_operational_dashboard
 from .runner import OfflinePolicyViolation, PipelineOrchestrator
 from .verify import run_preflight
@@ -62,6 +63,16 @@ def _build_parser() -> argparse.ArgumentParser:
 
     p_dash = sub.add_parser("dashboard", help="Gera painel HTML offline com dados e metricas atuais")
     p_dash.add_argument("--output", type=Path, default=None, help="Caminho de destino para o HTML")
+
+    p_rel = sub.add_parser("build-release", help="Gera Public Release Bundle deterministico aprovado pelo Portao SDC")
+    p_rel.add_argument("--release-id", default=DEFAULT_RELEASE_ID, help="Identificador da versao do release")
+    p_rel.add_argument("--output-dir", type=Path, default=Path("apps/web/public/data"), help="Diretorio de destino do pacote")
+    p_rel.add_argument("--json", action="store_true", help="Saida em JSON estruturado")
+
+    p_sdc = sub.add_parser("sdc-gate", help="Executa Portao SDC em 4 barreiras sobre um diretorio candidato")
+    p_sdc.add_argument("--target-dir", type=Path, required=True, help="Diretorio candidato a inspecao SDC")
+    p_sdc.add_argument("--skip-contracts", action="store_true", help="Pula validacao estrita de JSON Schemas")
+    p_sdc.add_argument("--json", action="store_true", help="Saida em JSON estruturado")
 
     return parser
 
@@ -177,5 +188,27 @@ def main(argv: list[str] | None = None) -> int:
         rel = out.relative_to(cfg.root) if out.is_relative_to(cfg.root) else out
         print(f"DASHBOARD_WRITTEN: {rel}")
         return 0
+
+    if args.command == "build-release":
+        out_dir = args.output_dir if args.output_dir.is_absolute() else (cfg.root / args.output_dir).resolve()
+        summary = build_public_release_bundle(cfg.root, out_dir, release_id=args.release_id)
+        if args.json:
+            print(json.dumps(summary, indent=2, ensure_ascii=False))
+        else:
+            print(f"RELEASE_APPROVED: {summary['release_id']} ({summary['total_bundle_bytes']} bytes, status={summary['sdc_gate_status']})")
+        return 0
+
+    if args.command == "sdc-gate":
+        target = args.target_dir if args.target_dir.is_absolute() else (cfg.root / args.target_dir).resolve()
+        report = run_sdc_gate(
+            target,
+            schemas_dir=cfg.root / "packages/iara-contracts/schemas",
+            require_contracts=not args.skip_contracts,
+        )
+        if args.json:
+            print(json.dumps(report, indent=2, ensure_ascii=False))
+        else:
+            print(f"SDC_GATE_STATUS: {report['status']} (files={report['inspected_files_count']})")
+        return 0 if report["status"] == "APPROVED" else 2
 
     return 2

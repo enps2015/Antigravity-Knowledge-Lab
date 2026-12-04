@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/envelope.schema.json",
+  "title": "IARA Public Release Resource Envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "release_id",
+    "module",
+    "resource",
+    "epistemic_level",
+    "state_flags",
+    "transparency_card",
+    "data"
+  ],
+  "properties": {
+    "contract_version": { "type": "string", "pattern": "^1\\.[0-9]+\\.[0-9]+$" },
+    "release_id": { "type": "string", "minLength": 3 },
+    "module": { "type": "string", "enum": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"] },
+    "resource": { "type": "string", "minLength": 1 },
+    "epistemic_level": { "type": "string", "enum": ["Validado", "Exercitado", "Documentado", "Disponível"] },
+    "state_flags": {
+      "type": "object",
+      "required": ["has_partial_period", "partial_years", "sdc_threshold_k", "sdc_applied"],
+      "properties": {
+        "has_partial_period": { "type": "boolean" },
+        "partial_years": { "type": "array", "items": { "type": "integer" } },
+        "sdc_threshold_k": { "type": "integer", "minimum": 5 },
+        "sdc_applied": { "type": "boolean" }
+      }
+    },
+    "transparency_card": { "$ref": "transparency-card.schema.json" },
+    "data": { "type": "object" }
+  }
+}

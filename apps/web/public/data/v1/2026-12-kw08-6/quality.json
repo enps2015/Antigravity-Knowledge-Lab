@@ -1,0 +1,1799 @@
+{
+  "contract_version": "1.0.0",
+  "data": {
+    "coverage_matrix_8x10": [
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 3067
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2716
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2422
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2156
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2461
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 1220
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 947
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 1294
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "VALID",
+        "municipio": "Belém",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 747
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1501402",
+        "inmet_state": "PARTIAL_PERIOD",
+        "municipio": "Belém",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 652
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2222
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2114
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 2412
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 1199
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 138
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 65
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 105
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 125
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 108
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1500800",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Ananindeua",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 77
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 180
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 237
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 180
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 84
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 81
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 48
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 62
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 25
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 22
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1504422",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Marituba",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 12
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1501501",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Benevides",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 0
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "ZERO_REAL",
+          "value": 0
+        },
+        "sih_state": "ZERO_REAL"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1506351",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Bárbara do Pará",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 0
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 72
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 56
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 105
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 67
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 37
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 46
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 35
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 120
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 72
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1506500",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Santa Izabel do Pará",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 72
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "VALID",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 285
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "VALID",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 231
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "VALID",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 221
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "VALID",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 107
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 113
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 257
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Castanhal",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 180
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "VALID",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 226
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "VALID",
+        "municipio": "Castanhal",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 170
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1502400",
+        "inmet_state": "PARTIAL_PERIOD",
+        "municipio": "Castanhal",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 145
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2017,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 122
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2018,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 103
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2019,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 86
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2020,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 61
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2021,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 53
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2022,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_DECLARATION_NEG",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 87
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2023,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "MISSING_STRUCTURAL",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 75
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2024,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "VALID",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 49
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2025,
+        "ano_incompleto": false,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "VALID",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "VALID",
+          "value": 83
+        },
+        "sih_state": "VALID"
+      },
+      {
+        "ana_state": "EXTERNAL_UNAVAILABLE",
+        "ano": 2026,
+        "ano_incompleto": true,
+        "cod_ibge_7": "1501303",
+        "inmet_state": "MISSING_NO_STATION",
+        "municipio": "Barcarena",
+        "pop_state": "PARTIAL_PERIOD",
+        "sanitation_state": "MISSING_STRUCTURAL",
+        "sih_loc_count": {
+          "state": "PARTIAL_PERIOD",
+          "value": 45
+        },
+        "sih_state": "PARTIAL_PERIOD"
+      }
+    ],
+    "domain_coverage_summary": [
+      {
+        "descricao": "Demografia IBGE Estimativas/Censo",
+        "variavel": "pop_ibge",
+        "y_2017": "8/8",
+        "y_2018": "8/8",
+        "y_2019": "8/8",
+        "y_2020": "8/8",
+        "y_2021": "8/8",
+        "y_2022": "8/8",
+        "y_2023": "0/8",
+        "y_2024": "8/8",
+        "y_2025": "8/8",
+        "y_2026": "8/8"
+      },
+      {
+        "descricao": "SNIS Agua (2017-2022)",
+        "variavel": "snis_in055",
+        "y_2017": "4/8",
+        "y_2018": "4/8",
+        "y_2019": "4/8",
+        "y_2020": "4/8",
+        "y_2021": "4/8",
+        "y_2022": "4/8",
+        "y_2023": "0/8",
+        "y_2024": "0/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "SINISA Agua (2023-2024)",
+        "variavel": "sinisa_iag0001",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "8/8",
+        "y_2024": "8/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "SINISA Perdas Distribuicao (2023-2024)",
+        "variavel": "sinisa_iag2013",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "7/8",
+        "y_2024": "8/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "SINISA Esgoto Atendimento (2023-2024)",
+        "variavel": "sinisa_ies0001",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "5/8",
+        "y_2024": "5/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "DATASUS TabNet AIH Res (2017-2025)",
+        "variavel": "sih_res_atend_total",
+        "y_2017": "8/8",
+        "y_2018": "8/8",
+        "y_2019": "8/8",
+        "y_2020": "8/8",
+        "y_2021": "8/8",
+        "y_2022": "8/8",
+        "y_2023": "8/8",
+        "y_2024": "8/8",
+        "y_2025": "8/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "DATASUS SIH-RD Microdados DBC Res (2025-2026p)",
+        "variavel": "sih_rd_res_cmpt_a00_a09",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "0/8",
+        "y_2024": "0/8",
+        "y_2025": "8/8",
+        "y_2026": "8/8"
+      },
+      {
+        "descricao": "ANS Cobertura Suplementar (2017-2025)",
+        "variavel": "ans_cobertura_medica_pct",
+        "y_2017": "8/8",
+        "y_2018": "8/8",
+        "y_2019": "8/8",
+        "y_2020": "8/8",
+        "y_2021": "8/8",
+        "y_2022": "8/8",
+        "y_2023": "8/8",
+        "y_2024": "8/8",
+        "y_2025": "8/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "INMET Precipitacao A201/A202 (2017-2026p)",
+        "variavel": "inmet_precip_completude_pct",
+        "y_2017": "2/8",
+        "y_2018": "2/8",
+        "y_2019": "2/8",
+        "y_2020": "2/8",
+        "y_2021": "2/8",
+        "y_2022": "2/8",
+        "y_2023": "2/8",
+        "y_2024": "2/8",
+        "y_2025": "2/8",
+        "y_2026": "2/8"
+      }
+    ],
+    "granularity_warning": "As 640 linhas da matriz long NAO representam 640 observacoes independentes: sao 8 unidades municipais observadas longitudinalmente em 10 anos e 8 conceitos/variaveis.",
+    "local_only_summary": {
+      "categories": {
+        "cross_risk_originals": 4,
+        "detailed_small_cell_artifacts": 4,
+        "individual_sih_rd_csvs": 3,
+        "raw_heavy_dbc_and_inmet_2026": 23
+      },
+      "option_c_excluded_bytes": 72257161,
+      "option_c_excluded_count": 34,
+      "policy_note": "Arquivos brutos (.dbc DATASUS, CSVs horarios INMET), registros individuais SIH-RD e tabelas com celulas <5 permanecem exclusivamente locais sob Option C (.gitignore) e nunca sao expostos pela aplicacao Web.",
+      "public_download_allowed": false
+    },
+    "missing_taxonomy_summary": {
+      "by_category": {
+        "ausencia_de_declaracao": 44,
+        "ausencia_estrutural": 112,
+        "falha_de_coleta": 2,
+        "indisponibilidade_de_estacao": 63
+      },
+      "sample_events": [
+        {
+          "ano": "2023",
+          "cod_ibge_7": "1501402",
+          "detalhe": "IBGE nao publicou Estimativas_2023 (mantido nulo sem interpolacao)",
+          "fonte": "AUSENTE_IBGE_2023_NAO_PUBLICADO",
+          "municipio": "Belém",
+          "periodo": "2023 (Transicao SINISA)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "populacao"
+        },
+        {
+          "ano": "2025",
+          "cod_ibge_7": "1501402",
+          "detalhe": "SINISA ano-ref 2025 ainda nao publicado",
+          "fonte": "AUSENTE",
+          "municipio": "Belém",
+          "periodo": "2025 (Completo)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "abastecimento_agua"
+        },
+        {
+          "ano": "2025",
+          "cod_ibge_7": "1501402",
+          "detalhe": "SINISA ano-ref 2025 ainda nao publicado",
+          "fonte": "AUSENTE",
+          "municipio": "Belém",
+          "periodo": "2025 (Completo)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "coleta_esgoto"
+        },
+        {
+          "ano": "2025",
+          "cod_ibge_7": "1501402",
+          "detalhe": "SINISA ano-ref 2025 ainda nao publicado",
+          "fonte": "AUSENTE",
+          "municipio": "Belém",
+          "periodo": "2025 (Completo)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "tratamento_esgoto"
+        },
+        {
+          "ano": "2026",
+          "cod_ibge_7": "1501402",
+          "detalhe": "SINISA ano-ref 2026 ainda nao publicado",
+          "fonte": "AUSENTE",
+          "municipio": "Belém",
+          "periodo": "2026 (Parcial)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "abastecimento_agua"
+        },
+        {
+          "ano": "2026",
+          "cod_ibge_7": "1501402",
+          "detalhe": "SINISA ano-ref 2026 ainda nao publicado",
+          "fonte": "AUSENTE",
+          "municipio": "Belém",
+          "periodo": "2026 (Parcial)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "coleta_esgoto"
+        },
+        {
+          "ano": "2026",
+          "cod_ibge_7": "1501402",
+          "detalhe": "SINISA ano-ref 2026 ainda nao publicado",
+          "fonte": "AUSENTE",
+          "municipio": "Belém",
+          "periodo": "2026 (Parcial)",
+          "tipo_ausencia": "ausencia_estrutural",
+          "variavel": "tratamento_esgoto"
+        },
+        {
+          "ano": "2017",
+          "cod_ibge_7": "1500800",
+          "detalhe": "Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)",
+          "fonte": "INMET_AUSENTE",
+          "municipio": "Ananindeua",
+          "periodo": "2017-2022 (SNIS)",
+          "tipo_ausencia": "indisponibilidade_de_estacao",
+          "variavel": "precipitacao"
+        },
+        {
+          "ano": "2018",
+          "cod_ibge_7": "1500800",
+          "detalhe": "Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)",
+          "fonte": "INMET_AUSENTE",
+          "municipio": "Ananindeua",
+          "periodo": "2017-2022 (SNIS)",
+          "tipo_ausencia": "indisponibilidade_de_estacao",
+          "variavel": "precipitacao"
+        },
+        {
+          "ano": "2019",
+          "cod_ibge_7": "1500800",
+          "detalhe": "Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)",
+          "fonte": "INMET_AUSENTE",
+          "municipio": "Ananindeua",
+          "periodo": "2017-2022 (SNIS)",
+          "tipo_ausencia": "indisponibilidade_de_estacao",
+          "variavel": "precipitacao"
+        },
+        {
+          "ano": "2020",
+          "cod_ibge_7": "1500800",
+          "detalhe": "Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)",
+          "fonte": "INMET_AUSENTE",
+          "municipio": "Ananindeua",
+          "periodo": "2017-2022 (SNIS)",
+          "tipo_ausencia": "indisponibilidade_de_estacao",
+          "variavel": "precipitacao"
+        },
+        {
+          "ano": "2021",
+          "cod_ibge_7": "1500800",
+          "detalhe": "Municipio sem estacao INMET oficial dentro dos limites municipais (apenas A201 Belem e A202 Castanhal)",
+          "fonte": "INMET_AUSENTE",
+          "municipio": "Ananindeua",
+          "periodo": "2017-2022 (SNIS)",
+          "tipo_ausencia": "indisponibilidade_de_estacao",
+          "variavel": "precipitacao"
+        }
+      ],
+      "total_events": 221
+    },
+    "public_datasets": [
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 30724,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/iara_panel_v2_rmb_2017_2026.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "a06b3ab0c158452f55722cecdde80969ebe950eaf69d796544609ee083a5d140"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 7182,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_1_missing_data_audit.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "b7fdcfc6e4ecaa857abbeb312739570343c29075342109c96d35370d05f2671c"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 211967,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_1_municipal_scientific_matrix.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "49c89ea4aa0d0f9b1ad58dd699c5250a306ee299d5c33513bac8f5be76926755"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 10799,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_1_sih_reconciliation_table.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "0f849ab8ae5ebd60d409ad237a9192d208b3652d0cff6981a31cfefd739550e1"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 5142,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_1_snis_sinisa_comparability_matrix.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "a06cadb74bcf583afedd3573b0cadd3fcd248f1e141fab587bb13e3aeb8dd187"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 2154,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_belem_lag_robustness_comparison.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "49989757a41f9fd4769cbdc80662171261eb4611fabea27fbaf4714ad82c8248"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 3203,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_evidence_matrix.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "8e77b389bcdab0c91dd5f4af7093adca3d386fa6efe5a8453bba18ff3f41ae16"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 36808,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_missing_data_taxonomy.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "2fa2a933843381144846d4f8ce859bd54ba9a31d738e1ecd651401f75e6bf488"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 28295,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_municipal_analytical_matrix_wide.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "21cf289587805126aba478e1162880f0dfc9ebe5108d2205d9dfa78ecf475149"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 5100,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_municipal_matrix_wide_metadata.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "c5c8e0311a4e49e0b78f9d65b8808e95bd1232a760891754315c59415973a1a8"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 27639,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_robustness_summary.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "e36e447df22c742bd43bc08924fb2ee1e14dff966ad3862864a81120fd5578b6"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 12637,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_2_sanitation_sensitivity_loo.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "95ff2e5843232fd5614fa269ebee16233bee5b0f6ddfbeb67ff70c6ffa7f1b9f"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 2467,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_3_evidence_review_separated.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "30c10a5a82782863bc7110f4e4a101a6d5e9c46d8899138e6ba503d477a4bd03"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 4075,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_3_explanatory_modeling_diagnostics.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "bbaa106770f90bcbcbf1e639fb248be093fc94075e74828d16d12afdc76be0f7"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 3038,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_3_prioritization_scenarios.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "9ff77dbace645effcbd8e3e9f25c1f3e59e7424b0b6f456b57e8a0b58dbf43f2"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 1834,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_3_territorial_vulnerability_matrix.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "28991345e24a8e437f944960c6ec80472c83cc6c0cebb43c2cc66c7ac872ba9d"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 11720,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_4_nb2_stability_diagnostics.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "9f1873217bc07ef3776bbaf1c0393effd3788cbea56f86f1c7a75020c892572b"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 1081,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_4_territorial_sensitivity_matrix.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "f83e9d22fbeb9592fd4c9712e17cb7a119614ba85ed9e5dc3d2211b8d306fe9f"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 2962,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_disclosure_control_log.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "1e1ddcf4bc2b82f10ba7b11dee089658192dc6a114bb858c20850f4db61b8df6"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 5806,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_epi_audit_check_public.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "290ca21156257faf9079b305497a478d833708ef2aed9613feb7b35b70b43ece"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 13455,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_exploratory_stats_public.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "61b14950f00be7748b78a0d69249880880e674d34ed82e21e36a9ab7b4d266d4"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 749,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_sih_2024_in_2025_lag_summary_public.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "a0ccd4d606690cc2a8b67a8520499df1d45e3ee51c17a00a3a2457df80f84913"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 3345,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_sih_cid10_subgroups_public.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "5944f98e3390e0fca67882ecd21d823b0d5a810238d886ba2a1b277de49a8825"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 11389,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_sih_epi_characterization_public.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "cf804c3fb73c1fba30d982b159f610d4e69af8b06449b7938c51ea2d162c0816"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 6117,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_sih_rd_reconciliation_bridge_public.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "6ad6b9cdddfcbb1f86ddb178071b7936dc4a260b7a2d6ae994c0607edbb855f6"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 23810,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_strategy_summary_public.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "682d1631d92008b950a4f75f43041c3939ad058fb4bcdac1c6b19939854a8088"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 8156,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_5_validation_summary_public.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "edd2c115dbf92d72ded78e5a14e95aa67aae590da80fe61fccb59831aab6d701"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 930,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_coverage_matrix.csv",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "fe6767c2903e8fb01ce90c7efa349b8e456d7d8ec4d573423f11866a32ddf747"
+      },
+      {
+        "agency": "KW-08 integracao analitica IARA v2 e KW-08.1",
+        "bytes": 9538,
+        "category": "processed_analytical_output",
+        "git_tracked": true,
+        "path": "data/kw-08/processed/kw08_integration_summary.json",
+        "period": "2017-2026 (conforme arquivo)",
+        "sha256": "260ecfb6bcb6d7e91779220bd95646911577679a238ad21ce837bc7e40d46d28"
+      }
+    ],
+    "real_zeros_summary": {
+      "matrix_explicit_zeros_total": 21,
+      "matrix_missing_cells_total": 211,
+      "matrix_zero_variables": {
+        "internacoes_a00_a09_local_atendimento": 20,
+        "internacoes_a00_a09_residencia": 1
+      },
+      "sih_rd_dias_perm_zero_2025": 46,
+      "sih_rd_dias_perm_zero_2026_parcial": 59,
+      "strict_null_vs_zero_consistency": true
+    },
+    "sdc_gate_summary": {
+      "barriers": {
+        "B1_primary_suppression": true,
+        "B2_complementary_suppression": true,
+        "B3_cross_reconstruction": true,
+        "B4_residual_allowlist_schema_privacy": true
+      },
+      "cross_artifact_leaks": 0,
+      "guarantee_disclaimer": "k >= 5 e o limiar minimo operacional; exige supressao complementar, auditoria cruzada percentual x denominador e revisao de quase-identificadores.",
+      "k_min_threshold": 5,
+      "public_safe_outputs_count": 10,
+      "reconstructible_small_cells_count": 0,
+      "status": "APPROVED"
+    }
+  },
+  "epistemic_level": "Validado",
+  "module": "M7",
+  "release_id": "2026-12-kw08-6",
+  "resource": "quality",
+  "state_flags": {
+    "has_partial_period": true,
+    "partial_years": [
+      2026
+    ],
+    "sdc_applied": true,
+    "sdc_threshold_k": 5
+  },
+  "transparency_card": {
+    "cobertura": "73 artefatos publicos versionados (14.639.562 B) vs 34 locais Option C (72.257.161 B)",
+    "dados_ausentes": "221 eventos catalogados (112 estrutural, 63 sem estacao INMET, 44 declaracao negativa, 2 coleta <80%)",
+    "denominador": "80 unidades mun.-ano (wide) / 640 linhas (long) / 107 artefatos catalogados no manifesto",
+    "epistemic_level": "Validado",
+    "evidence_nature": "integridade_de_dados",
+    "fonte": "Manifesto KW-08.6 (sources/kw-08/metadata-manifest.json) + Auditorias KW-08.2 e KW-08.5/08.6",
+    "formula": "Classificacao taxonomica das lacunas + Portao SDC 4 barreiras + SHA-256 deterministico",
+    "limitacoes": [
+      "k >= 5 nao garante anonimizacao absoluta isoladamente; exige supressao complementar e auditoria cruzada",
+      "Reconstrucao local completa do zero exige reidratacao autorizada dos 34 artefatos pesados/Option C"
+    ],
+    "m7_audit_anchor": "/dados-qualidade?aba=sdc",
+    "m8_protocol_anchor": "/evidencias-metodos#protocolo",
+    "periodo": "2017-2026* (auditoria de referencia 2026-12-03)",
+    "territorio": "RMB (8 municipios) x 10 anos",
+    "transformacoes": "Separacao formal zero real (21 na matriz + 46/59 DIAS_PERM==0) vs ausencias e supressao SDC",
+    "unidade": "Eventos de ausencia, zeros observados reais, bytes, SHA-256 e contagem de celulas SDC",
+    "versao": "KW-08.6 / 2026-12-kw08-6"
+  }
+}

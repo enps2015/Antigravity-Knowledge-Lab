@@ -1,0 +1,163 @@
+{
+  "acquired_at_utc": "2026-12-04T02:44:09+00:00",
+  "all_8_validated": true,
+  "api_name": "API de Malhas Territoriais v3",
+  "block": "E1",
+  "consolidated_geojson_bytes": 39669,
+  "consolidated_geojson_path": "sources/pd-06/ibge_malhas_v3_rmb_8mun.geojson",
+  "consolidated_geojson_sha256": "f4cd213e4a077c1ffc077d1a7c5a099bb2abb7f7044dd4f2b2604d67e800139f",
+  "crs": "EPSG:4326 (WGS84 / SIRGAS 2000 equivalente na escala)",
+  "endpoint_template": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/{cod_ibge_7}?formato=application/vnd.geo+json&qualidade=intermediaria",
+  "license": "Dados Abertos IBGE — Dominio Publico / Politica de Dados Abertos (Decreto n. 8.777/2016)",
+  "mission": "PD-06",
+  "municipalities": [
+    {
+      "bbox_wgs84": [
+        -48.6244,
+        -1.5266,
+        -48.2961,
+        -1.0194
+      ],
+      "cod_ibge_7": "1501402",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Belém",
+      "response_bytes": 2044,
+      "response_sha256": "ede8407a90146586d2bea82c536c1f321bbab0d7ea9e3c2f00f92b231d3a9d34",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1501402?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 91,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.4354,
+        -1.4655,
+        -48.3315,
+        -1.221
+      ],
+      "cod_ibge_7": "1500800",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Ananindeua",
+      "response_bytes": 1518,
+      "response_sha256": "7dd287e6366847331b91aa0cb5374d333b5fd63628353e3af2c6cccfd097a07d",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1500800?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 66,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.3654,
+        -1.4712,
+        -48.2773,
+        -1.3234
+      ],
+      "cod_ibge_7": "1504422",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Marituba",
+      "response_bytes": 922,
+      "response_sha256": "cea0d9fbc68810455e3ed9dc4c7aa66b7942f9f87cea9916ba01453cf4361d96",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1504422?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 37,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.3534,
+        -1.4705,
+        -48.2074,
+        -1.2503
+      ],
+      "cod_ibge_7": "1501501",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Benevides",
+      "response_bytes": 1292,
+      "response_sha256": "3c510dee9b3dde942180c8da3c055b8ad66fa8032a29c98b513af291eac27f5a",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1501501?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 55,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.353,
+        -1.2956,
+        -48.1375,
+        -1.0891
+      ],
+      "cod_ibge_7": "1506351",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Santa Bárbara do Pará",
+      "response_bytes": 1123,
+      "response_sha256": "456793ad1edfd81c0ae1bbcf8f052dace9154063f6359e42b200da97a0298acc",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1506351?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 47,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.2603,
+        -1.5473,
+        -47.9861,
+        -1.1888
+      ],
+      "cod_ibge_7": "1506500",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Santa Izabel do Pará",
+      "response_bytes": 1049,
+      "response_sha256": "e74893f54110db1b83a5adedb4de8d9be1e6c6777cc1f02fc9e57417c7133cb8",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1506500?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 43,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.036,
+        -1.4925,
+        -47.6384,
+        -1.0388
+      ],
+      "cod_ibge_7": "1502400",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Castanhal",
+      "response_bytes": 1754,
+      "response_sha256": "450c8f32f5f167c991dce89b722ab5e9b2a32d811dbffe3b1bc56311a28aa000",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1502400?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 77,
+      "within_rmb_bbox": true
+    },
+    {
+      "bbox_wgs84": [
+        -48.8374,
+        -1.6993,
+        -48.4415,
+        -1.1922
+      ],
+      "cod_ibge_7": "1501303",
+      "geometry_type": "Polygon",
+      "http_status": 200,
+      "municipio": "Barcarena",
+      "response_bytes": 1548,
+      "response_sha256": "7aa670ce2faf6cc215f214b8de266bcfdf861ef294cfb72af5663b23f8c576fc",
+      "rings_closed_valid": true,
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/1501303?formato=application/vnd.geo+json&qualidade=intermediaria",
+      "vertices_count": 67,
+      "within_rmb_bbox": true
+    }
+  ],
+  "municipalities_count": 8,
+  "quality": "intermediaria",
+  "scale_reference": "Malha Municipal Digital IBGE (resolucao intermediaria API v3)",
+  "source_agency": "IBGE — Instituto Brasileiro de Geografia e Estatistica"
+}

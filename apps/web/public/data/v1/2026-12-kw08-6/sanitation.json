@@ -1,0 +1,2698 @@
+{
+  "contract_version": "1.0.0",
+  "data": {
+    "depara_comparability_matrix": [
+      {
+        "condicao_bloqueio_sinisa": "CAD2003 = 'Parcial - apenas producao de agua' ou (GTA0001 + GTA0002) > DFE0001",
+        "denominador_sinisa": "DFE0001 (Populacao total residente - IBGE)",
+        "denominador_snis": "POP_TOT (Populacao total do municipio - IBGE)",
+        "evidencia_empirica_rmb": "Belem: IN055 2022=95.52% -> IAG0001 2023=94.62% -> 2024=88.18%; Benevides/Sta Izabel passaram a informar em 2023/2024 apos lacunas no SNIS.",
+        "formula_sinisa_oficial": "[(GTA0001 + GTA0002) / DFE0001] x 100",
+        "indicador_sinisa": "IAG0001",
+        "indicador_snis_historico": "IN055",
+        "nome_oficial": "Atendimento da populacao total com rede de abastecimento de agua",
+        "numerador_sinisa": "GTA0001 (pop. urbana atendida c/ rede) + GTA0002 (pop. rural atendida c/ rede)",
+        "numerador_snis": "AG001 (Populacao total atendida com abastecimento de agua)",
+        "populacao_abrangida": "Populacao total residente municipal",
+        "regra_de_uso_iara": "Nao concatenar como serie homogenea sem dummy de quebra de sistema (2022->2023); manter colunas separadas.",
+        "status_comparabilidade": "parcialmente equivalente",
+        "unidade": "%"
+      },
+      {
+        "condicao_bloqueio_sinisa": "(GTA1001 + GTA1009 - GTA1207 - GTA1211 - GTA1203) < 0",
+        "denominador_sinisa": "GTA1001 + GTA1009 (Volume total disponibilizado para distribuicao)",
+        "denominador_snis": "AG006 + AG018 - AG024 (Volume disponibilizado para distribuicao)",
+        "evidencia_empirica_rmb": "SINISA 2023 gerou artefatos extremos ~99.98% na RMB (Belém 99.96%); SINISA 2024 retornou a faixa plausivel (16.14% Sta Izabel a 72.54% Castanhal; Belem 58.96%).",
+        "formula_sinisa_oficial": "[(GTA1001 + GTA1009 - GTA1207 - GTA1211 - GTA1203) / (GTA1001 + GTA1009)] x 100",
+        "indicador_sinisa": "IAG2013",
+        "indicador_snis_historico": "IN049",
+        "nome_oficial": "Perdas totais de agua na distribuicao",
+        "numerador_sinisa": "Volume entrada (GTA1001 produzido + GTA1009 importado) menos volumes servico (GTA1207), consumido (GTA1211) e exportado (GTA1203)",
+        "numerador_snis": "AG006 + AG018 - AG010 - AG024 (SNIS perdas na distribuicao)",
+        "populacao_abrangida": "Sistema tecnico-operacional do prestador no municipio",
+        "regra_de_uso_iara": "Uso exige auditoria de campos GTA1001/GTA1211; nunca comparar IAG2013 2023 diretamente sem flag de artefato.",
+        "status_comparabilidade": "parcialmente equivalente",
+        "unidade": "%"
+      },
+      {
+        "condicao_bloqueio_sinisa": "CAD2103 = 'Parcial - apenas tratamento de esgoto' ou (GTE0001 + GTE0002) > DFE0001",
+        "denominador_sinisa": "DFE0001 (Populacao total residente - IBGE)",
+        "denominador_snis": "POP_TOT (Populacao total do municipio - IBGE)",
+        "evidencia_empirica_rmb": "Ruptura severa observada na RMB: Ananindeua salta de IN056 3.42% (2022) para IES0001 37.39% (2023) e 37.27% (2024); Benevides, Sta Barbara e Sta Izabel permanecem sem IES0001.",
+        "formula_sinisa_oficial": "[(GTE0001 + GTE0002) / DFE0001] x 100",
+        "indicador_sinisa": "IES0001",
+        "indicador_snis_historico": "IN056",
+        "nome_oficial": "Atendimento da populacao total com rede coletora de esgoto",
+        "numerador_sinisa": "GTE0001 (pop. urbana atendida c/ rede coletora) + GTE0002 (pop. rural atendida c/ rede coletora)",
+        "numerador_snis": "ES001 (Populacao total atendida com esgotamento sanitario)",
+        "populacao_abrangida": "Populacao total residente municipal",
+        "regra_de_uso_iara": "PROIBIDO concatenar IN056 com IES0001 em serie unica ou modelo de painel.",
+        "status_comparabilidade": "nao equivalente",
+        "unidade": "%"
+      },
+      {
+        "condicao_bloqueio_sinisa": "CAD2003 = 'Parcial - apenas producao de agua' ou GTA0001 > DFE0002",
+        "denominador_sinisa": "DFE0002 (Populacao urbana residente)",
+        "denominador_snis": "POP_URB (Populacao urbana do municipio)",
+        "evidencia_empirica_rmb": "Recalibragem censitaria de DFE0002 apos Censo 2022 altera denominadores urbanos face ao SNIS pre-Censo.",
+        "formula_sinisa_oficial": "(GTA0001 / DFE0002) x 100",
+        "indicador_sinisa": "IAG0002",
+        "indicador_snis_historico": "IN023",
+        "nome_oficial": "Atendimento da populacao urbana com rede de abastecimento de agua",
+        "numerador_sinisa": "GTA0001 (Populacao urbana atendida com rede de abastecimento de agua)",
+        "numerador_snis": "AG026 (Populacao urbana atendida com abastecimento de agua)",
+        "populacao_abrangida": "Populacao urbana residente",
+        "regra_de_uso_iara": "Manter separado por sistema_origem.",
+        "status_comparabilidade": "parcialmente equivalente",
+        "unidade": "%"
+      },
+      {
+        "condicao_bloqueio_sinisa": "CAD2103 = 'Parcial - apenas tratamento de esgoto' ou sem atendimento de agua",
+        "denominador_sinisa": "GTA1211 (Volume de agua consumido)",
+        "denominador_snis": "AG010 - AG019 (Volume de agua consumido exceto exportado)",
+        "evidencia_empirica_rmb": "Belem: IN046 2022=14.43% -> IES2003 2023=27.51% -> 2024=24.30% (sensivel a prestador/abrangencia).",
+        "formula_sinisa_oficial": "[(GTE1014 + GTE1013) / GTA1211] x 100",
+        "indicador_sinisa": "IES2003",
+        "indicador_snis_historico": "IN046",
+        "nome_oficial": "Esgoto tratado referido a agua consumida",
+        "numerador_sinisa": "GTE1014 (vol. esgoto tratado) + GTE1013 (vol. exportado tratado)",
+        "numerador_snis": "ES006 (Volume de esgoto tratado)",
+        "populacao_abrangida": "Areas com atendimento de agua/esgoto pelo prestador",
+        "regra_de_uso_iara": "Analisar separadamente por regime SNIS vs SINISA.",
+        "status_comparabilidade": "parcialmente equivalente",
+        "unidade": "%"
+      },
+      {
+        "condicao_bloqueio_sinisa": "CAD2103 = 'Parcial - apenas tratamento de esgoto'",
+        "denominador_sinisa": "GTE1002 (vol. coletado) + GTE1009 (vol. bruto importado)",
+        "denominador_snis": "ES005 (Volume de esgoto coletado)",
+        "evidencia_empirica_rmb": "Quando a cobertura de coleta e baixissima (ex: Castanhal IES0001=0.72%), IES2004=100% reflete apenas a fracao minima coletada.",
+        "formula_sinisa_oficial": "[(GTE1014 + GTE1015 + GTE1013) / (GTE1002 + GTE1009)] x 100",
+        "indicador_sinisa": "IES2004",
+        "indicador_snis_historico": "IN016",
+        "nome_oficial": "Esgoto tratado referido ao esgoto coletado",
+        "numerador_sinisa": "Volumes tratados (GTE1014 + GTE1015 bruto exportado tratado + GTE1013)",
+        "numerador_snis": "ES006 (Volume de esgoto tratado)",
+        "populacao_abrangida": "Rede coletora existente do prestador",
+        "regra_de_uso_iara": "Nunca interpretar IES2004=100% como universalizacao do tratamento municipal.",
+        "status_comparabilidade": "parcialmente equivalente",
+        "unidade": "%"
+      },
+      {
+        "condicao_bloqueio_sinisa": "Ausencia de entidade prestadora declarante de esgotamento sanitario",
+        "denominador_sinisa": "DFE0001 presente",
+        "denominador_snis": "POP_TOT presente",
+        "evidencia_empirica_rmb": "GM 2024 confirma 'Nao' para servico de esgotamento nos 3 municipios; contudo, Censo 2022 registra rede/fossa ligada (7.17%, 2.93%, 8.09%) e fossas rudimentares (31.98%, 6.66%, 48.83%).",
+        "formula_sinisa_oficial": "Nao aplicavel / modulo Esgoto vazio",
+        "indicador_sinisa": "IES0001 (ausente em 3 municipios)",
+        "indicador_snis_historico": "IN056 (ausente 2017-2022)",
+        "nome_oficial": "Comparabilidade em municipios sem prestador de esgoto declarado",
+        "numerador_sinisa": "Ausente (GM 2024 declara: Existe prestacao de esgotamento sanitario? = Nao)",
+        "numerador_snis": "Ausente em SNIS 2017-2022",
+        "populacao_abrangida": "Benevides, Santa Barbara do Para e Santa Izabel do Para",
+        "regra_de_uso_iara": "Manter IES0001 nulo (nao preencher como 0% por inferencia) e usar Censo 2022 como referencia transversal independente.",
+        "status_comparabilidade": "indeterminado",
+        "unidade": "%"
+      }
+    ],
+    "editorial_contrast": {
+      "does_not_prove": [
+        "Nao prova ausencia de solucoes individuais ou ligacoes domiciliares nos municipios com GM 2024 = Nao (Censo 2022 registra 2,93% a 8,09% ligado e ate 48,83% em fossa rudimentar).",
+        "Nao mede investimentos financeiros (R$), tarifas, intermitencia do abastecimento ou potabilidade microbiologica da agua.",
+        "Nao sustenta comparacao causal direta entre niveis municipais de saneamento e taxas hospitalares ecologicas (n=8)."
+      ],
+      "shows": [
+        "Distancia estrutural entre infraestrutura declarada pelos prestadores (SNIS/SINISA) e cobertura domiciliar observada pelo Censo 2022 nos 8 municipios.",
+        "Mudanca oficial de metodologia entre SNIS (2017-2022) e SINISA (2023-2024), com tabela De-Para ACERTAR indicando nao equivalencia entre IN056 e IES0001.",
+        "Confirmacao via GM 2024 de ausencia de prestador de esgotamento sanitario em Benevides, Santa Barbara do Para e Santa Izabel do Para (sem converter em 0%)."
+      ]
+    },
+    "gm_2024_negative_declarations": [
+      {
+        "censo2022_esgoto_ligado_pct": 7.17,
+        "censo2022_fossa_rudimentar_pct": 31.98,
+        "cod_ibge_7": "1501501",
+        "gm_2024_services": [
+          {
+            "existe_prestacao": "Não",
+            "prestador": null,
+            "servico": "Esgotamento Sanitário"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Prefeitura Municipal de Benevides",
+            "servico": "Abastecimento de Água"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Secretaria Municipal de Obras, Viação e Infraestrutura",
+            "servico": "Limpeza Urbana e Manejo de Resíduos Sólidos"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Secretaria Municipal de Obras, Viação e Infra-Estrutura (Semovi)",
+            "servico": "Drenagem e Manejo das Águas Pluviais"
+          }
+        ],
+        "municipio": "Benevides"
+      },
+      {
+        "censo2022_esgoto_ligado_pct": 2.93,
+        "censo2022_fossa_rudimentar_pct": 6.66,
+        "cod_ibge_7": "1506351",
+        "gm_2024_services": [
+          {
+            "existe_prestacao": "Não",
+            "prestador": null,
+            "servico": "Esgotamento Sanitário"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Prefeitura Municipal de Santa Bárbara do Pará",
+            "servico": "Abastecimento de Água"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Secretaria de Infraestrutura",
+            "servico": "Limpeza Urbana e Manejo de Resíduos Sólidos"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Secretaria de Infraestrutura",
+            "servico": "Drenagem e Manejo das Águas Pluviais"
+          }
+        ],
+        "municipio": "Santa Bárbara do Pará"
+      },
+      {
+        "censo2022_esgoto_ligado_pct": 8.09,
+        "censo2022_fossa_rudimentar_pct": 48.83,
+        "cod_ibge_7": "1506500",
+        "gm_2024_services": [
+          {
+            "existe_prestacao": "Não",
+            "prestador": null,
+            "servico": "Esgotamento Sanitário"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Serviço Autônomo de Água e Esgotos",
+            "servico": "Abastecimento de Água"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Prefeitura Municipal de Santa Isabel do Pará",
+            "servico": "Limpeza Urbana e Manejo de Resíduos Sólidos"
+          },
+          {
+            "existe_prestacao": "Sim",
+            "prestador": "Prefeitura Municipal de Santa Isabel do Pará",
+            "servico": "Drenagem e Manejo das Águas Pluviais"
+          }
+        ],
+        "municipio": "Santa Izabel do Pará"
+      }
+    ],
+    "guardrails": [
+      "Separacao fisica obrigatoria entre SNIS (2017-2022) e SINISA (2023-2024): proibido concatenar IN056 com IES0001.",
+      "Nao converter IES0001 ausente em 0%: os 3 municipios GM 2024 = Nao possuem declaracao negativa institucional (MISSING_DECLARATION_NEG).",
+      "Diferenciar zero real, dado ausente estrutural (2025-2026*) e declaracao negativa de servico.",
+      "IES2004 = 100% em municipios com baixissima coleta (ex.: Castanhal IES0001 = 0,72%) refere-se apenas ao esgoto efetivamente coletado, nao ao municipio inteiro.",
+      "Nao produzir ranking unico que oculte assimetrias de cobertura entre Censo 2022 (n=8) e SINISA esgoto (n=5)."
+    ],
+    "investments_availability": {
+      "available": false,
+      "note": "Indicadores financeiros, receitas e investimentos em saneamento (modulos FN/DFN) nao foram ingeridos nos datasets validados KW-04/KW-08; registrados explicitamente como MISSING_STRUCTURAL sem fabricacao.",
+      "state": "MISSING_STRUCTURAL"
+    },
+    "municipal_series": [
+      {
+        "cod_ibge_7": "1501402",
+        "municipio": "Belém",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 94.62
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 95.44
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 99.96
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 19.34
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 27.51
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 88.18
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 88.64
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 58.96
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 25.27
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 24.95
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 20.21
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 71.88
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 0.78
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 36.42
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 71.27
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 12.99
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 9.05
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 70.9
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 2.33
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 39.87
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 70.3
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 13.56
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 9.22
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 72.11
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 2.82
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 40.37
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 71.5
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 15.77
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 49.74
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 74.04
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 3.61
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 40.99
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 73.41
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 17.14
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 49.74
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 77.51
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 3.63
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 45.17
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 76.84
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 17.12
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 37.9
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 2.38
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 35.1
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 95.52
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 19.88
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1500800",
+        "municipio": "Ananindeua",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 41.6
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 41.71
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 99.95
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 37.39
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 39.22
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 61.62
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 39.39
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 39.52
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 26.4
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 37.27
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 27.28
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 61.3
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 33.8
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 32.5
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 0.77
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 41.72
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 32.42
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 0.98
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 50
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 32.71
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 1.75
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 49.82
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 32.63
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 2.05
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 32.5
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 6.84
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 38.88
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 32.42
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 2.08
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 33.88
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 4.39
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 46.68
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 33.8
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 2.38
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 33.88
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 4.48
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 49.49
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 33.79
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 2.86
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 3.19
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 35.06
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 42.74
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 3.42
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1504422",
+        "municipio": "Marituba",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 45.24
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 45.72
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 99.98
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 13.68
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 31.03
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 42.87
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 42.98
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 68.48
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 12.98
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 38.85
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 22.09
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 37.11
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 21.86
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 50
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 32.01
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 15.59
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 46.62
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 31.68
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 11.01
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 44.51
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 31.5
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 18.92
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 47.5
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 31.17
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 10.83
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 30.99
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 26.89
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 51.55
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 30.67
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 10.66
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 95.65
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 32.46
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 19.62
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 49.96
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 32.13
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 10.49
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 10.22
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 29.63
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 48.99
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 13.83
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1501501",
+        "municipio": "Benevides",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 95.14
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 96.79
+            },
+            "iag2013_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMB",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 89.91
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 90.46
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 28.23
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMB",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMB",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMB",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMB",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMB",
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1506351",
+        "municipio": "Santa Bárbara do Pará",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 56.89
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 52.31
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 82.9
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMSBP",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 72.92
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 73.86
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 59
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "PMSBP",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1506500",
+        "municipio": "Santa Izabel do Pará",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 63.72
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 65.62
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 16.14
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 60.01
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 55.62
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 16.14
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "SAAE",
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1502400",
+        "municipio": "Castanhal",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 26.5
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 29.91
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 99.98
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 0.77
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 3.33
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 25.53
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 27.59
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 72.54
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 0.72
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 3.49
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "COSANPA",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 28.36
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 61.06
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 25.13
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 28.32
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 44.97
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 25.09
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 28.08
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 48.2
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 24.87
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 24.38
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 4.02
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 48.28
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 21.6
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 0.73
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 95.79
+            },
+            "in023_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 24.23
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 10.04
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 46.53
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 21.47
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 0.73
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 96.11
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 7.73
+            },
+            "in049_perdas_pct": {
+              "state": "VALID",
+              "value": 37.05
+            },
+            "in055_agua_total_pct": {
+              "state": "VALID",
+              "value": 26.31
+            },
+            "in056_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 0.78
+            },
+            "prestador": "COSANPA",
+            "regime": "SNIS"
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1501303",
+        "municipio": "Barcarena",
+        "post_2024_status": [
+          {
+            "ano": 2025,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "note": "Ciclo SINISA posterior a 2024 ainda nao publicado nos artefatos oficiais de referencia.",
+            "regime": "NAO_PUBLICADO",
+            "status": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ],
+        "sinisa_series": [
+          {
+            "ano": 2023,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 36.35
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 38.83
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 13.08
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 39.05
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "ASF",
+            "regime": "SINISA"
+          },
+          {
+            "ano": 2024,
+            "iag0001_agua_total_pct": {
+              "state": "VALID",
+              "value": 72.02
+            },
+            "iag0002_agua_urbana_pct": {
+              "state": "VALID",
+              "value": 87.29
+            },
+            "iag2013_perdas_pct": {
+              "state": "VALID",
+              "value": 40.38
+            },
+            "ies0001_esgoto_total_pct": {
+              "state": "VALID",
+              "value": 27.13
+            },
+            "ies2003_esg_trat_agua_pct": {
+              "state": "VALID",
+              "value": 44.81
+            },
+            "ies2004_esg_trat_col_pct": {
+              "state": "VALID",
+              "value": 100
+            },
+            "prestador": "ASF",
+            "regime": "SINISA"
+          }
+        ],
+        "snis_series": [
+          {
+            "ano": 2017,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2018,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": "ASF",
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2019,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2020,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2021,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          },
+          {
+            "ano": 2022,
+            "in016_esg_trat_col_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in023_agua_urbana_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in046_esg_trat_agua_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in049_perdas_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in055_agua_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "in056_esgoto_total_pct": {
+              "state": "MISSING_DECLARATION_NEG",
+              "value": null
+            },
+            "prestador": null,
+            "regime": "SNIS"
+          }
+        ]
+      }
+    ],
+    "municipal_snapshot": [
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 67.13
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 59.91
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 10.93
+        },
+        "cod_ibge_7": "1501402",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Belém",
+        "prestador_agua": "COSANPA",
+        "prestador_esgoto": "COSANPA",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 88.18
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 88.64
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 58.96
+        },
+        "sinisa_ies0001_pct": {
+          "state": "VALID",
+          "value": 25.27
+        },
+        "sinisa_ies2003_pct": {
+          "state": "VALID",
+          "value": 24.95
+        },
+        "sinisa_ies2004_pct": {
+          "state": "VALID",
+          "value": 100
+        },
+        "status_completude_sinisa_2024": "COMPLETO_AGUA_ESG_GM"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 37.33
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 31.48
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 16.05
+        },
+        "cod_ibge_7": "1500800",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Ananindeua",
+        "prestador_agua": "COSANPA",
+        "prestador_esgoto": "PMA | COSANPA",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 39.39
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 39.52
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 26.4
+        },
+        "sinisa_ies0001_pct": {
+          "state": "VALID",
+          "value": 37.27
+        },
+        "sinisa_ies2003_pct": {
+          "state": "VALID",
+          "value": 27.28
+        },
+        "sinisa_ies2004_pct": {
+          "state": "VALID",
+          "value": 61.3
+        },
+        "status_completude_sinisa_2024": "COMPLETO_AGUA_ESG_GM"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 51.07
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 22.2
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 28.25
+        },
+        "cod_ibge_7": "1504422",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Marituba",
+        "prestador_agua": "COSANPA",
+        "prestador_esgoto": "COSANPA",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 42.87
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 42.98
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 68.48
+        },
+        "sinisa_ies0001_pct": {
+          "state": "VALID",
+          "value": 12.98
+        },
+        "sinisa_ies2003_pct": {
+          "state": "VALID",
+          "value": 38.85
+        },
+        "sinisa_ies2004_pct": {
+          "state": "VALID",
+          "value": 100
+        },
+        "status_completude_sinisa_2024": "COMPLETO_AGUA_ESG_GM"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 70.65
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 7.17
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 31.98
+        },
+        "cod_ibge_7": "1501501",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Benevides",
+        "prestador_agua": "PMB",
+        "prestador_esgoto": "AUSENTE",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 89.91
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 90.46
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 28.23
+        },
+        "sinisa_ies0001_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "sinisa_ies2003_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "sinisa_ies2004_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "status_completude_sinisa_2024": "ESGOTO_AUSENTE"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 80.28
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 2.93
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 6.66
+        },
+        "cod_ibge_7": "1506351",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Santa Bárbara do Pará",
+        "prestador_agua": "PMSBP",
+        "prestador_esgoto": "AUSENTE",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 72.92
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 73.86
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 59
+        },
+        "sinisa_ies0001_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "sinisa_ies2003_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "sinisa_ies2004_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "status_completude_sinisa_2024": "ESGOTO_AUSENTE"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 73.97
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 8.09
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 48.83
+        },
+        "cod_ibge_7": "1506500",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Santa Izabel do Pará",
+        "prestador_agua": "SAAE",
+        "prestador_esgoto": "AUSENTE",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 60.01
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 55.62
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 16.14
+        },
+        "sinisa_ies0001_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "sinisa_ies2003_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "sinisa_ies2004_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "status_completude_sinisa_2024": "ESGOTO_AUSENTE"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 43.22
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 17.19
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 21.07
+        },
+        "cod_ibge_7": "1502400",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Castanhal",
+        "prestador_agua": "COSANPA",
+        "prestador_esgoto": "COSANPA",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 25.53
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 27.59
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 72.54
+        },
+        "sinisa_ies0001_pct": {
+          "state": "VALID",
+          "value": 0.72
+        },
+        "sinisa_ies2003_pct": {
+          "state": "VALID",
+          "value": 3.49
+        },
+        "sinisa_ies2004_pct": {
+          "state": "VALID",
+          "value": 100
+        },
+        "status_completude_sinisa_2024": "COMPLETO_AGUA_ESG_GM"
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 31.07
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 15.15
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 47.55
+        },
+        "cod_ibge_7": "1501303",
+        "gm_2024_abas_respondidas": 2,
+        "municipio": "Barcarena",
+        "prestador_agua": "ASF",
+        "prestador_esgoto": "ASF",
+        "sinisa_iag0001_pct": {
+          "state": "VALID",
+          "value": 72.02
+        },
+        "sinisa_iag0002_pct": {
+          "state": "VALID",
+          "value": 87.29
+        },
+        "sinisa_iag2013_perdas_pct": {
+          "state": "VALID",
+          "value": 40.38
+        },
+        "sinisa_ies0001_pct": {
+          "state": "VALID",
+          "value": 27.13
+        },
+        "sinisa_ies2003_pct": {
+          "state": "VALID",
+          "value": 44.81
+        },
+        "sinisa_ies2004_pct": {
+          "state": "VALID",
+          "value": 100
+        },
+        "status_completude_sinisa_2024": "COMPLETO_AGUA_ESG_GM"
+      }
+    ]
+  },
+  "epistemic_level": "Validado",
+  "module": "M4",
+  "release_id": "2026-12-kw08-6",
+  "resource": "sanitation",
+  "state_flags": {
+    "has_partial_period": true,
+    "partial_years": [
+      2026
+    ],
+    "sdc_applied": true,
+    "sdc_threshold_k": 5
+  },
+  "transparency_card": {
+    "cobertura": "8/8 no Censo 2022 e IAG0001 (agua); 5/8 em IES0001 (3 mun. com declaracao negativa GM 2024 = Nao)",
+    "dados_ausentes": "IES0001/IES2003/IES2004 ausentes por declaracao negativa (3 mun.); SNIS historico com nao respostas; investimentos nao coletados",
+    "denominador": "Domicilios particulares permanentes (Censo 2022) vs Pop. declarada/IBGE DFE0001 (SINISA 2024)",
+    "epistemic_level": "Validado",
+    "evidence_nature": "descricao_estrutural",
+    "fonte": "IBGE Censo 2022 (8/8), SNSA SNIS (2017-2022) e SINISA 2023-2024 / GM 2024 (KW-04 / KW-08)",
+    "formula": "Formulas oficiais SNSA/ACERTAR preservadas separadamente por regime (IN056 != IES0001)",
+    "limitacoes": [
+      "Proibido concatenar indicadores SNIS (IN056, 2017-2022) e SINISA (IES0001, 2023-2024) em curva unica",
+      "Ausencia de prestador formal de esgoto em GM 2024 (Benevides, Sta Barbara, Sta Izabel) jamais equivale a 0% domiciliar",
+      "Indicadores financeiros/investimentos e qualidade microbiologica da agua nao constam nos datasets KW-04/KW-08"
+    ],
+    "m7_audit_anchor": "/dados-qualidade?aba=ausencias",
+    "m8_protocol_anchor": "/evidencias-metodos#glossario",
+    "periodo": "SNIS 2017-2022 | Censo 2022 | SINISA 2023-2024 | 2025-2026* sem publicacao SINISA",
+    "territorio": "8 municipios da RMB",
+    "transformacoes": "Separacao fisica de series SNIS e SINISA; nenhuma interpolacao ou imputacao de 0%",
+    "unidade": "Percentual de cobertura/atendimento/tratamento/perdas (%)",
+    "versao": "KW-08.1 / KW-08.6 / 2026-12-kw08-6"
+  }
+}

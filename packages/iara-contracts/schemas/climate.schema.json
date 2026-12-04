@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/climate.schema.json",
+  "title": "IARA M5 Climate Contract",
+  "type": "object",
+  "required": [
+    "contract_version",
+    "release_id",
+    "module",
+    "resource",
+    "epistemic_level",
+    "state_flags",
+    "transparency_card",
+    "data"
+  ],
+  "properties": {
+    "module": { "const": "M5" },
+    "resource": { "const": "climate" },
+    "data": {
+      "type": "object",
+      "required": [
+        "editorial_contrast",
+        "guardrails",
+        "coverage_summary",
+        "local_stations",
+        "municipal_coverage_status",
+        "external_reference_stations",
+        "ana_hydrology_status"
+      ],
+      "properties": {
+        "editorial_contrast": { "type": "object", "required": ["shows", "does_not_prove"] },
+        "guardrails": { "type": "array", "minItems": 5 },
+        "coverage_summary": { "type": "object" },
+        "local_stations": { "type": "array", "minItems": 2, "maxItems": 2 },
+        "municipal_coverage_status": { "type": "array", "minItems": 8, "maxItems": 8 },
+        "external_reference_stations": { "type": "array", "minItems": 3 },
+        "ana_hydrology_status": { "type": "object", "required": ["state", "epistemic_level", "usable_data_obtained", "probes"] }
+      }
+    }
+  }
+}

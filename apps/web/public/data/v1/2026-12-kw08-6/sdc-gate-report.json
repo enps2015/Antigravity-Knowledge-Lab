@@ -1,0 +1,80 @@
+{
+  "barriers": {
+    "B1_primary_suppression": {
+      "issues": [],
+      "issues_count": 0,
+      "passed": true
+    },
+    "B2_complementary_suppression": {
+      "issues": [],
+      "issues_count": 0,
+      "passed": true
+    },
+    "B3_cross_reconstruction": {
+      "issues": [],
+      "issues_count": 0,
+      "passed": true
+    },
+    "B4_residual_allowlist_schema_privacy": {
+      "issues": [],
+      "issues_count": 0,
+      "passed": true
+    }
+  },
+  "guarantee_disclaimer": "k >= 5 atua como requisito minimo de divulgacao segura e NAO como garantia absoluta de anonimizacao; exige supressao complementar, auditoria cruzada e revisao residual.",
+  "inspected_files": [
+    {
+      "bytes": 29326,
+      "path": "climate.json",
+      "sha256": "9bd906dadbe19dac900eaacadbe9f48237c404811d53f81c9fe35999cd19f3d8"
+    },
+    {
+      "bytes": 34787,
+      "path": "evidence.json",
+      "sha256": "4d291a2d9bb17dfeba548eff631d873ef912653dbedacaa1a0c46424badf326f"
+    },
+    {
+      "bytes": 110082,
+      "path": "health.json",
+      "sha256": "a788e61e162562b0e4e21fed2c683312293b2ee52322a04f6c20fd4a9146d0cc"
+    },
+    {
+      "bytes": 146680,
+      "path": "laboratory.json",
+      "sha256": "b8bc4775c7e29d611c50dec8faf19f1f3d117e0725e5e5db0b8959af402e1f55"
+    },
+    {
+      "bytes": 46476,
+      "path": "overview.json",
+      "sha256": "743b078ad64253489e91fa5a3463b9b944051f1b36d63bf1512329c5bfd39d09"
+    },
+    {
+      "bytes": 1551,
+      "path": "public-manifest.json",
+      "sha256": "dac0472ae419ed80fcbcb635f0f9c0e20997072c179be39624918b6e33486fb1"
+    },
+    {
+      "bytes": 57522,
+      "path": "quality.json",
+      "sha256": "dcc60ef7536c2b75f99dba797a3e89baa70690824b46b41b53160747d4749428"
+    },
+    {
+      "bytes": 29839,
+      "path": "rmb-8mun.topojson",
+      "sha256": "882ce981f20fcc62d0e3ae488f53e2765e0518241cfa3b807f92394a1f1d82e0"
+    },
+    {
+      "bytes": 85565,
+      "path": "sanitation.json",
+      "sha256": "e0d8e69ba1737f33b97c1980432f33f73fceff88027dd2196ba5f2f3a71c6bf8"
+    },
+    {
+      "bytes": 19298,
+      "path": "territorial.json",
+      "sha256": "94b70302cb7dc8435b644bbb1a71c186c98b95b7831c7d5030fb7c81410b9c27"
+    }
+  ],
+  "inspected_files_count": 10,
+  "k_min_threshold": 5,
+  "status": "APPROVED"
+}

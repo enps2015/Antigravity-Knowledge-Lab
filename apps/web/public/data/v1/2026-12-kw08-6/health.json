@@ -1,0 +1,3671 @@
+{
+  "contract_version": "1.0.0",
+  "data": {
+    "cid10_subgroups": [
+      {
+        "ano_incompleto": false,
+        "categoria_cid10": "A09",
+        "descricao_cid10": "Diarreia e gastroenterite de origem infecciosa presumivel",
+        "dias_perm_media": 3.87,
+        "dias_perm_mediana": 3.0,
+        "n_aihs": {
+          "state": "VALID",
+          "value": 1063
+        },
+        "nota_epistemica_transmissao": "inespecifica_clinicamente_nao_permite_presumir_transmissao_hidrica",
+        "obitos_n": {
+          "state": "VALID",
+          "value": 16
+        },
+        "pct_aihs": {
+          "state": "VALID",
+          "value": 80.65
+        },
+        "pct_lt5_anos": {
+          "state": "VALID",
+          "value": 61.34
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2025_CMPT_12M",
+        "regra_sdc": "n_aihs >= 5 e obitos_n >= 5; pct_urgencia suprimido (evita reconstrucao Eletivo <5)",
+        "val_tot_mediana_brl": 356.9,
+        "val_tot_soma_brl": 502544.75
+      },
+      {
+        "ano_incompleto": false,
+        "categoria_cid10": "A08",
+        "descricao_cid10": "Infeccoes intestinais virais e outras especificadas",
+        "dias_perm_media": 7.28,
+        "dias_perm_mediana": 4.0,
+        "n_aihs": {
+          "state": "VALID",
+          "value": 132
+        },
+        "nota_epistemica_transmissao": "viral_contato_ou_alimentar_nem_sempre_hidrica",
+        "obitos_n": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_aihs": {
+          "state": "VALID",
+          "value": 10.02
+        },
+        "pct_lt5_anos": {
+          "state": "VALID",
+          "value": 18.94
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2025_CMPT_12M",
+        "regra_sdc": "Obitos <5 suprimidos primariamente para evitar singularizacao clinica; pct_urgencia suprimido (evita reconstrucao Eletivo <5)",
+        "val_tot_mediana_brl": 481.81,
+        "val_tot_soma_brl": 226856.28
+      },
+      {
+        "ano_incompleto": false,
+        "categoria_cid10": "A04",
+        "descricao_cid10": "Outras infeccoes intestinais bacterianas",
+        "dias_perm_media": 5.12,
+        "dias_perm_mediana": 3.0,
+        "n_aihs": {
+          "state": "VALID",
+          "value": 111
+        },
+        "nota_epistemica_transmissao": "heterogenea_alimentar_hospitalar_ou_hidrica",
+        "obitos_n": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_aihs": {
+          "state": "VALID",
+          "value": 8.42
+        },
+        "pct_lt5_anos": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2025_CMPT_12M",
+        "regra_sdc": "Obitos <5 suprimidos primariamente para evitar singularizacao clinica; pct_urgencia suprimido (evita reconstrucao Eletivo <5); pct_lt5_anos supressao complementar",
+        "val_tot_mediana_brl": 356.9,
+        "val_tot_soma_brl": 99416.38
+      },
+      {
+        "ano_incompleto": false,
+        "categoria_cid10": "Outros_A00_A03_A05_A07",
+        "descricao_cid10": "Outros subgrupos CID-10 A00-A07 (A00, A01, A02, A05, A06 reagrupados)",
+        "dias_perm_media": 2.83,
+        "dias_perm_mediana": 2.0,
+        "n_aihs": {
+          "state": "VALID",
+          "value": 12
+        },
+        "nota_epistemica_transmissao": "grupo_misto_reagrupado_por_controle_de_divulgacao_k>=5",
+        "obitos_n": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_aihs": {
+          "state": "VALID",
+          "value": 0.91
+        },
+        "pct_lt5_anos": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2025_CMPT_12M",
+        "regra_sdc": "Reagrupamento CID-10 n >= 12; supressao complementar de obitos e supressao primaria de pct_lt5_anos (<5) + pct_urgencia",
+        "val_tot_mediana_brl": 389.3,
+        "val_tot_soma_brl": 5187.85
+      },
+      {
+        "ano_incompleto": true,
+        "categoria_cid10": "A09",
+        "descricao_cid10": "Diarreia e gastroenterite de origem infecciosa presumivel",
+        "dias_perm_media": 3.96,
+        "dias_perm_mediana": 3.0,
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 714
+        },
+        "nota_epistemica_transmissao": "inespecifica_clinicamente_nao_permite_presumir_transmissao_hidrica",
+        "obitos_n": {
+          "state": "PARTIAL_PERIOD",
+          "value": 10
+        },
+        "pct_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 76.77
+        },
+        "pct_lt5_anos": {
+          "state": "PARTIAL_PERIOD",
+          "value": 57.28
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+        "regra_sdc": "n_aihs >= 5 e obitos_n >= 5; pct_urgencia suprimido (evita reconstrucao Eletivo <5)",
+        "val_tot_mediana_brl": 356.9,
+        "val_tot_soma_brl": 330665.44
+      },
+      {
+        "ano_incompleto": true,
+        "categoria_cid10": "A08",
+        "descricao_cid10": "Infeccoes intestinais virais e outras especificadas",
+        "dias_perm_media": 7.51,
+        "dias_perm_mediana": 4.0,
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 79
+        },
+        "nota_epistemica_transmissao": "viral_contato_ou_alimentar_nem_sempre_hidrica",
+        "obitos_n": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 8.49
+        },
+        "pct_lt5_anos": {
+          "state": "PARTIAL_PERIOD",
+          "value": 17.72
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+        "regra_sdc": "Obitos <5 suprimidos primariamente para evitar singularizacao clinica; pct_urgencia suprimido (evita reconstrucao Eletivo <5)",
+        "val_tot_mediana_brl": 962.97,
+        "val_tot_soma_brl": 160789.59
+      },
+      {
+        "ano_incompleto": true,
+        "categoria_cid10": "A04",
+        "descricao_cid10": "Outras infeccoes intestinais bacterianas",
+        "dias_perm_media": 5.49,
+        "dias_perm_mediana": 3.0,
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 124
+        },
+        "nota_epistemica_transmissao": "heterogenea_alimentar_hospitalar_ou_hidrica",
+        "obitos_n": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 13.33
+        },
+        "pct_lt5_anos": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+        "regra_sdc": "Obitos <5 suprimidos primariamente para evitar singularizacao clinica; pct_urgencia suprimido (evita reconstrucao Eletivo <5); pct_lt5_anos supressao complementar",
+        "val_tot_mediana_brl": 406.85,
+        "val_tot_soma_brl": 179377.98
+      },
+      {
+        "ano_incompleto": true,
+        "categoria_cid10": "Outros_A00_A03_A05_A07",
+        "descricao_cid10": "Outros subgrupos CID-10 A00-A07 (A00, A01, A02, A05, A06 reagrupados)",
+        "dias_perm_media": 4.31,
+        "dias_perm_mediana": 2.0,
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 13
+        },
+        "nota_epistemica_transmissao": "grupo_misto_reagrupado_por_controle_de_divulgacao_k>=5",
+        "obitos_n": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 1.4
+        },
+        "pct_lt5_anos": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "pct_urgencia": {
+          "state": "SUPPRESSED_SDC",
+          "value": null
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+        "regra_sdc": "Reagrupamento CID-10 n >= 12; supressao complementar de obitos e supressao primaria de pct_lt5_anos (<5) + pct_urgencia",
+        "val_tot_mediana_brl": 618.16,
+        "val_tot_soma_brl": 13344.96
+      }
+    ],
+    "dias_perm_zeros_reais": {
+      "2025": 46,
+      "2026_parcial": 59
+    },
+    "editorial_contrast": {
+      "does_not_prove": [
+        "Nao prova causalidade nem associacao estatistica entre saneamento, chuva e internacoes hospitalares.",
+        "Nao mede incidencia populacional nem individuos unicos (uma pessoa pode gerar multiplas AIHs).",
+        "Obito intra-hospitalar em AIH nao e taxa de letalidade epidemiologica e repasse SIH (VAL_TOT) nao representa custo economico total."
+      ],
+      "shows": [
+        "Conciliacao exata entre microdados publicos sanitizados SIH-RD (2.425 registros) e residentes RMB (2.248 = 1.318 em 2025 + 930 em 2026* parcial).",
+        "Separacao rigorosa entre domicilio do paciente (MUNIC_RES) e hospital de internacao (MUNIC_MOV), evidenciando 177 AIHs de nao residentes atendidas na RMB.",
+        "Perfil clinico sob SDC k >= 5: 52,73% das AIHs em menores de 5 anos em 2025 (48,28% em 2026*), predominio de A09 (80,65% / 76,77%) e 92,55% das 188 AIHs tardias de 2024 faturadas ate lag 3 em 2025."
+      ]
+    },
+    "epidemiological_profile": {
+      "carater_atendimento": [
+        {
+          "ano_incompleto": false,
+          "categoria": "Urgencia",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 1311
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 99.47
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "Eletivo",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 7
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 0.53
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "Urgencia",
+          "n_aihs": {
+            "state": "SUPPRESSED_SDC",
+            "value": null
+          },
+          "pct_no_periodo": {
+            "state": "SUPPRESSED_SDC",
+            "value": null
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "Supressao primaria + complementar em tabela binaria (impede reconstrucao via 930 - n)",
+          "status_divulgacao": "SUPRIMIDO_COMPLEMENTAR"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "Eletivo",
+          "n_aihs": {
+            "state": "SUPPRESSED_SDC",
+            "value": null
+          },
+          "pct_no_periodo": {
+            "state": "SUPPRESSED_SDC",
+            "value": null
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "Supressao primaria + complementar em tabela binaria (impede reconstrucao via 930 - n)",
+          "status_divulgacao": "SUPRIMIDO_PRIMARIO (<5)"
+        }
+      ],
+      "faixa_etaria": [
+        {
+          "ano_incompleto": false,
+          "categoria": "1-4 anos",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 515
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 39.07
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "15-59 anos",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 238
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 18.06
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "60+ anos",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 196
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 14.87
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "5-14 anos",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 189
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 14.34
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "<1 ano",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 180
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 13.66
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "1-4 anos",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 311
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 33.44
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "15-59 anos",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 193
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 20.75
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "60+ anos",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 154
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 16.56
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "<1 ano",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 138
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 14.84
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "5-14 anos",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 134
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 14.41
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        }
+      ],
+      "obito_hospitalar_morte": [
+        {
+          "ano_incompleto": false,
+          "categoria": "Nao",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 1295
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 98.25
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "Sim",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 23
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 1.75
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "Nao",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 915
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 98.39
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "Sim",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 15
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 1.61
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        }
+      ],
+      "sexo": [
+        {
+          "ano_incompleto": false,
+          "categoria": "Masculino",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 663
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 50.3
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": false,
+          "categoria": "Feminino",
+          "n_aihs": {
+            "state": "VALID",
+            "value": 655
+          },
+          "pct_no_periodo": {
+            "state": "VALID",
+            "value": 49.7
+          },
+          "periodo_competencia": "2025_CMPT_12M",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "Feminino",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 484
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 52.04
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "ano_incompleto": true,
+          "categoria": "Masculino",
+          "n_aihs": {
+            "state": "PARTIAL_PERIOD",
+            "value": 446
+          },
+          "pct_no_periodo": {
+            "state": "PARTIAL_PERIOD",
+            "value": 47.96
+          },
+          "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+          "regra_sdc": "n >= 5",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        }
+      ]
+    },
+    "guardrails": [
+      "AIH aprovada SUS != pessoa unica != incidencia populacional.",
+      "CID-10 A00-A09 (predominio A09 inespecifico) nao representa automaticamente doenca de veiculacao hidrica.",
+      "Separar obrigatoriamente MUNIC_RES (residencia) de MUNIC_MOV (atendimento hospitalar).",
+      "Obitos hospitalares em AIH (MORTE == 1) nao equivalem a letalidade epidemiologica.",
+      "VAL_TOT corresponde a repasse SIH, nao ao custo economico ou social total da internacao.",
+      "Preservar 2026* parcial (Jan-Set, 9m), zeros reais (46 e 59 DIAS_PERM == 0) e supressao SDC k >= 5."
+    ],
+    "monthly_cmpt_series": [
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-01",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 182
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 13.81
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-02",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 180
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 13.66
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-03",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 119
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 9.03
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-04",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 125
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 9.48
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-05",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 104
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 7.89
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-06",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 78
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 5.92
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-07",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 76
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 5.77
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-08",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 100
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 7.59
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-09",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 66
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 5.01
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-10",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 88
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 6.68
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-11",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 93
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 7.06
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": false,
+        "competencia_mes": "2025-12",
+        "n_aihs": {
+          "state": "VALID",
+          "value": 107
+        },
+        "pct_no_periodo": {
+          "state": "VALID",
+          "value": 8.12
+        },
+        "periodo_competencia": "2025_CMPT_12M"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-01",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 93
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 10.0
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-02",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 105
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 11.29
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-03",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 85
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 9.14
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-04",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 91
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 9.78
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-05",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 68
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 7.31
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-06",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 66
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 7.1
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-07",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 82
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 8.82
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-08",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 235
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 25.27
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      },
+      {
+        "ano_incompleto": true,
+        "competencia_mes": "2026-09",
+        "n_aihs": {
+          "state": "PARTIAL_PERIOD",
+          "value": 105
+        },
+        "pct_no_periodo": {
+          "state": "PARTIAL_PERIOD",
+          "value": 11.29
+        },
+        "periodo_competencia": "2026_CMPT_9M_PARCIAL"
+      }
+    ],
+    "municipal_annual_series": [
+      {
+        "cod_ibge_7": "1501402",
+        "municipio": "Belém",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 3067
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 3187
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2716
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 2898
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2422
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 2646
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2156
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 2279
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2461
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 2423
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 1220
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 1186
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 947
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 906
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 1294
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 1224
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "VALID",
+              "value": 905
+            },
+            "sih_rd_res_cmpt": {
+              "state": "VALID",
+              "value": 818
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 747
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 660
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 652
+            },
+            "sih_rd_res_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 562
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1500800",
+        "municipio": "Ananindeua",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2222
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 1962
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2114
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 1810
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 2412
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 2032
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 1199
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 1040
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 138
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 139
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 65
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 86
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 105
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 126
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 125
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 156
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "VALID",
+              "value": 114
+            },
+            "sih_rd_res_cmpt": {
+              "state": "VALID",
+              "value": 141
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 108
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 136
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 77
+            },
+            "sih_rd_res_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 103
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1504422",
+        "municipio": "Marituba",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 180
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 214
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 237
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 245
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 180
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 209
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 84
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 95
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 81
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 77
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 48
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 43
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 62
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 61
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 25
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 24
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "VALID",
+              "value": 22
+            },
+            "sih_rd_res_cmpt": {
+              "state": "VALID",
+              "value": 20
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 22
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 20
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 12
+            },
+            "sih_rd_res_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 13
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1501501",
+        "municipio": "Benevides",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 29
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 56
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 42
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 14
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_rd_res_cmpt": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 0
+            },
+            "sih_rd_res_cmpt": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1506351",
+        "municipio": "Santa Bárbara do Pará",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 7
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 10
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 7
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 5
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_rd_res_cmpt": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "sih_tabnet_res_atend": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 0
+            },
+            "sih_rd_res_cmpt": {
+              "state": "SUPPRESSED_SDC",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1506500",
+        "municipio": "Santa Izabel do Pará",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 72
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 86
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 56
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 63
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 105
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 89
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 67
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 54
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 37
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 40
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 46
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 59
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 35
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 39
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 120
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 133
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "VALID",
+              "value": 72
+            },
+            "sih_rd_res_cmpt": {
+              "state": "VALID",
+              "value": 78
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 72
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 78
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 72
+            },
+            "sih_rd_res_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 79
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1502400",
+        "municipio": "Castanhal",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 285
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 223
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 231
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 180
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 221
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 187
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 107
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 86
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 113
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 111
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 257
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 207
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 180
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 147
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 226
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 198
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "VALID",
+              "value": 180
+            },
+            "sih_rd_res_cmpt": {
+              "state": "VALID",
+              "value": 161
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 170
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 152
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 145
+            },
+            "sih_rd_res_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 123
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1501303",
+        "municipio": "Barcarena",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 122
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 125
+            }
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 103
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 113
+            }
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 86
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 86
+            }
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 61
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 65
+            }
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 53
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 53
+            }
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 87
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 89
+            }
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 75
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 76
+            }
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_rd_res_cmpt": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 49
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 49
+            }
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "sih_rd_mov_cmpt": {
+              "state": "VALID",
+              "value": 85
+            },
+            "sih_rd_res_cmpt": {
+              "state": "VALID",
+              "value": 89
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "VALID",
+              "value": 83
+            },
+            "sih_tabnet_res_atend": {
+              "state": "VALID",
+              "value": 87
+            }
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "sih_rd_mov_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 45
+            },
+            "sih_rd_res_cmpt": {
+              "state": "PARTIAL_PERIOD",
+              "value": 41
+            },
+            "sih_tabnet_loc_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            },
+            "sih_tabnet_res_atend": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          }
+        ]
+      }
+    ],
+    "processing_lag_summary": {
+      "belem_lag_2024_in_2025_count": 188,
+      "belem_lag_by_cmpt_month": {
+        "2025-01": 81,
+        "2025-02": 72,
+        "2025-03": 35
+      },
+      "belem_lag_by_diag": {
+        "A09": 180,
+        "Outros_A00_A08_reagrupado": 8
+      },
+      "belem_lag_by_dt_month": {
+        "202410": 68,
+        "202411": 75,
+        "202412": 45
+      },
+      "belem_lag_months_distribution": {
+        "1_a_2": 14,
+        "3": 174
+      },
+      "public_rows": [
+        {
+          "categoria": "2025-01",
+          "cod_ibge_7_residencia": "1501402",
+          "eixo_agregacao": "COMPETENCIA_MES_FAIXA_LT5",
+          "municipio_residencia": "Belém",
+          "n_aihs_ge5": "24",
+          "n_aihs_lt5": "57",
+          "n_aihs_total": "81",
+          "pct_no_total_188": "43.09",
+          "regra_sdc": "Agregacao mensal sem datas diarias (min celula = 7 >= 5)"
+        },
+        {
+          "categoria": "2025-02",
+          "cod_ibge_7_residencia": "1501402",
+          "eixo_agregacao": "COMPETENCIA_MES_FAIXA_LT5",
+          "municipio_residencia": "Belém",
+          "n_aihs_ge5": "15",
+          "n_aihs_lt5": "57",
+          "n_aihs_total": "72",
+          "pct_no_total_188": "38.3",
+          "regra_sdc": "Agregacao mensal sem datas diarias (min celula = 7 >= 5)"
+        },
+        {
+          "categoria": "2025-03",
+          "cod_ibge_7_residencia": "1501402",
+          "eixo_agregacao": "COMPETENCIA_MES_FAIXA_LT5",
+          "municipio_residencia": "Belém",
+          "n_aihs_ge5": "7",
+          "n_aihs_lt5": "28",
+          "n_aihs_total": "35",
+          "pct_no_total_188": "18.62",
+          "regra_sdc": "Agregacao mensal sem datas diarias (min celula = 7 >= 5)"
+        },
+        {
+          "categoria": "lag_1_a_2_meses",
+          "cod_ibge_7_residencia": "1501402",
+          "eixo_agregacao": "FAIXA_LAG_MESES",
+          "municipio_residencia": "Belém",
+          "n_aihs_ge5": "",
+          "n_aihs_lt5": "",
+          "n_aihs_total": "14",
+          "pct_no_total_188": "7.45",
+          "regra_sdc": "Reagrupamento lag 1-2 meses (14 >= 5) elimina celulas <5 por competencia"
+        },
+        {
+          "categoria": "lag_3_meses",
+          "cod_ibge_7_residencia": "1501402",
+          "eixo_agregacao": "FAIXA_LAG_MESES",
+          "municipio_residencia": "Belém",
+          "n_aihs_ge5": "",
+          "n_aihs_lt5": "",
+          "n_aihs_total": "174",
+          "pct_no_total_188": "92.55",
+          "regra_sdc": "Reagrupamento lag 1-2 meses (14 >= 5) elimina celulas <5 por competencia"
+        }
+      ]
+    },
+    "reconciliation_bridge": {
+      "bridge_steps": [
+        {
+          "arquivo_dbc": "RDPA2501..2609.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09 ou DIAG_SEC A00-A09",
+          "criterio_munic_res": "MUNIC_RES in RMB OU MUNIC_MOV in RMB",
+          "delta_etapa": "0",
+          "dt_inter_abrangencia": "2024-10..2026-09 (todos em RDPA2501..2609)",
+          "etapa_filtro": "01_UNIVERSO_INTERIM_KW08",
+          "justificativa": "Tabela base local consolidada SIH-RD (Option C - retida localmente, nao publicada) (inclui residentes e nao residentes atendidos na RMB).",
+          "n_aihs": "2425",
+          "nivel": "RESUMO_ETAPA",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2501..2609.dbc",
+          "criterio_diag_princ": "DIAG_PRINC nao A00-A09 e DIAGSEC* in A00-A09",
+          "criterio_munic_res": "NA",
+          "delta_etapa": "0",
+          "dt_inter_abrangencia": "NA",
+          "etapa_filtro": "02_DIAGNOSTICO_SECUNDARIO_APENAS",
+          "justificativa": "Zero casos na RMB: todos os 2.425 registros tem DIAG_PRINC em A00-A09 (apenas 1 registro acumula tambem secundario A0x).",
+          "n_aihs": "0",
+          "nivel": "RESUMO_ETAPA",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2501..2609.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES NOT in RMB AND MUNIC_MOV in RMB",
+          "delta_etapa": "-177",
+          "dt_inter_abrangencia": "2024-10..2026-09",
+          "etapa_filtro": "03_EXCLUIDOS_NAO_RESIDENTES_ATENDIDOS_RMB",
+          "justificativa": "Origem exata dos 177 registros: internacoes de residentes de fora da RMB (outros municipios do PA/outros estados) em hospitais da RMB.",
+          "n_aihs": "177",
+          "nivel": "RESUMO_ETAPA",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2501..2609.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES in RMB (2.204 em hospitais RMB + 44 em hospitais PA fora da RMB)",
+          "delta_etapa": "0",
+          "dt_inter_abrangencia": "2024-10..2026-09",
+          "etapa_filtro": "04_CARACTERIZADO_KW08_3_RESIDENTES_RMB_TOTAL",
+          "justificativa": "Total caracterizado na KW-08.3: 1.318 (CMPT 2025, 12m) + 930 (CMPT 2026*, 9m) = 2.248 AIHs de residentes da RMB.",
+          "n_aihs": "2248",
+          "nivel": "RESUMO_ETAPA",
+          "status_divulgacao": "PUBLICADO_INTEGRAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2501.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-7",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_01",
+          "justificativa": "interim=189 | res_rmb_total=182 | excluidos_nao_res_mov_rmb=7",
+          "n_aihs": "182",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2502.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-8",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_02",
+          "justificativa": "interim=188 | res_rmb_total=180 | excluidos_nao_res_mov_rmb=8",
+          "n_aihs": "180",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2503.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-7",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_03",
+          "justificativa": "interim=126 | res_rmb_total=119 | excluidos_nao_res_mov_rmb=7",
+          "n_aihs": "119",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2504.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-11",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_04",
+          "justificativa": "interim=136 | res_rmb_total=125 | excluidos_nao_res_mov_rmb=11",
+          "n_aihs": "125",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2505.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-6",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_05",
+          "justificativa": "interim=110 | res_rmb_total=104 | excluidos_nao_res_mov_rmb=6",
+          "n_aihs": "104",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2506.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-7",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_06",
+          "justificativa": "interim=85 | res_rmb_total=78 | excluidos_nao_res_mov_rmb=7",
+          "n_aihs": "78",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2507.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-7",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_07",
+          "justificativa": "interim=83 | res_rmb_total=76 | excluidos_nao_res_mov_rmb=7",
+          "n_aihs": "76",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2508.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-5",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_08",
+          "justificativa": "interim=105 | res_rmb_total=100 | excluidos_nao_res_mov_rmb=5",
+          "n_aihs": "100",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2509.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-5",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_09",
+          "justificativa": "interim=71 | res_rmb_total=66 | excluidos_nao_res_mov_rmb=5",
+          "n_aihs": "66",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2510.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-5",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_10",
+          "justificativa": "interim=93 | res_rmb_total=88 | excluidos_nao_res_mov_rmb=5",
+          "n_aihs": "88",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2511.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-10",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_11",
+          "justificativa": "interim=103 | res_rmb_total=93 | excluidos_nao_res_mov_rmb=10",
+          "n_aihs": "93",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2512.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-6",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2025_12",
+          "justificativa": "interim=113 | res_rmb_total=107 | excluidos_nao_res_mov_rmb=6",
+          "n_aihs": "107",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2601.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-14",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_01",
+          "justificativa": "interim=107 | res_rmb_total=93 | excluidos_nao_res_mov_rmb=14",
+          "n_aihs": "93",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2602.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-7",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_02",
+          "justificativa": "interim=112 | res_rmb_total=105 | excluidos_nao_res_mov_rmb=7",
+          "n_aihs": "105",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2603.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-14",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_03",
+          "justificativa": "interim=99 | res_rmb_total=85 | excluidos_nao_res_mov_rmb=14",
+          "n_aihs": "85",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2604.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-8",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_04",
+          "justificativa": "interim=99 | res_rmb_total=91 | excluidos_nao_res_mov_rmb=8",
+          "n_aihs": "91",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2605.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-11",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_05",
+          "justificativa": "interim=79 | res_rmb_total=68 | excluidos_nao_res_mov_rmb=11",
+          "n_aihs": "68",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2606.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-10",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_06",
+          "justificativa": "interim=76 | res_rmb_total=66 | excluidos_nao_res_mov_rmb=10",
+          "n_aihs": "66",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2607.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-8",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_07",
+          "justificativa": "interim=90 | res_rmb_total=82 | excluidos_nao_res_mov_rmb=8",
+          "n_aihs": "82",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2608.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-12",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_08",
+          "justificativa": "interim=247 | res_rmb_total=235 | excluidos_nao_res_mov_rmb=12",
+          "n_aihs": "235",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        },
+        {
+          "arquivo_dbc": "RDPA2609.dbc",
+          "criterio_diag_princ": "DIAG_PRINC A00-A09",
+          "criterio_munic_res": "MUNIC_RES vs MUNIC_MOV",
+          "delta_etapa": "-9",
+          "dt_inter_abrangencia": "Variavel conforme atraso de faturamento",
+          "etapa_filtro": "CMPT_2026_09",
+          "justificativa": "interim=114 | res_rmb_total=105 | excluidos_nao_res_mov_rmb=9",
+          "n_aihs": "105",
+          "nivel": "POR_ARQUIVO_DBC",
+          "status_divulgacao": "SANITIZADO_SDC_SEM_FORA_RMB_MENSAL"
+        }
+      ],
+      "excluded_by_mov_hospital_rmb": {
+        "Barcarena": 6,
+        "Belém": 118,
+        "Castanhal": 44,
+        "Marituba + Ananindeua (reagrupado SDC)": 9
+      },
+      "excluded_by_year": {
+        "2025": 84,
+        "2026": 93
+      },
+      "excluded_nonresidents_mov_rmb": 177,
+      "interim_total": 2425,
+      "res_rmb_2025": 1318,
+      "res_rmb_2026_parcial": 930,
+      "res_rmb_mov_fora_rmb": 44,
+      "res_rmb_mov_rmb": 2204,
+      "res_rmb_total": 2248
+    },
+    "rmb_annual_series": [
+      {
+        "ano": 2017,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2562951
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 5948
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 5833
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 227.59
+        }
+      },
+      {
+        "ano": 2018,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2613346
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 5457
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 5375
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 205.68
+        }
+      },
+      {
+        "ano": 2019,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2634954
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 5426
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 5298
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 201.07
+        }
+      },
+      {
+        "ano": 2020,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2656205
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 3674
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 3634
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 136.81
+        }
+      },
+      {
+        "ano": 2021,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2677089
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 2883
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 2862
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 106.91
+        }
+      },
+      {
+        "ano": 2022,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2370545
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 1723
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 1682
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 70.95
+        }
+      },
+      {
+        "ano": 2023,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 1404
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 1359
+        },
+        "taxa_bruta_100k": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        }
+      },
+      {
+        "ano": 2024,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2539097
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_rd_res_cmpt": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 1839
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 1795
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 70.69
+        }
+      },
+      {
+        "ano": 2025,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2544868
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "VALID",
+          "value": 1378
+        },
+        "sih_rd_res_cmpt": {
+          "state": "VALID",
+          "value": 1318
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "VALID",
+          "value": 1202
+        },
+        "sih_tabnet_res_atend": {
+          "state": "VALID",
+          "value": 1144
+        },
+        "taxa_bruta_100k": {
+          "state": "VALID",
+          "value": 44.95
+        }
+      },
+      {
+        "ano": 2026,
+        "ano_incompleto": true,
+        "pop_ibge": {
+          "state": "PARTIAL_PERIOD",
+          "value": 2550433
+        },
+        "sih_rd_mov_cmpt": {
+          "state": "PARTIAL_PERIOD",
+          "value": 1003
+        },
+        "sih_rd_res_cmpt": {
+          "state": "PARTIAL_PERIOD",
+          "value": 930
+        },
+        "sih_tabnet_loc_atend": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_atend": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "taxa_bruta_100k": {
+          "state": "PARTIAL_PERIOD",
+          "value": 36.46
+        }
+      }
+    ],
+    "territorial_sih_rd_periods": {
+      "2025_CMPT_12M": {
+        "MUNIC_MOV": [
+          {
+            "ano_incompleto": false,
+            "categoria": "Belém",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 905
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 65.67
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Castanhal",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 180
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 13.06
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Ananindeua",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 114
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 8.27
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Barcarena",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 85
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 6.17
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Santa Izabel do Pará",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 72
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 5.22
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Marituba",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 22
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 1.6
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          }
+        ],
+        "MUNIC_RES": [
+          {
+            "ano_incompleto": false,
+            "categoria": "Belém",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 818
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 62.06
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Castanhal",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 161
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 12.22
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Ananindeua",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 141
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 10.7
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Barcarena",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 89
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 6.75
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Santa Izabel do Pará",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 78
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 5.92
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Marituba",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 20
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 1.52
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": false,
+            "categoria": "Benevides + Santa Bárbara do Pará (reagrupado)",
+            "n_aihs": {
+              "state": "VALID",
+              "value": 11
+            },
+            "pct_no_periodo": {
+              "state": "VALID",
+              "value": 0.83
+            },
+            "periodo_competencia": "2025_CMPT_12M",
+            "regra_sdc": "Fusão Benevides + Santa Bárbara do Pará (elimina células <5 de Santa Bárbara sem criar categoria única exposta)",
+            "status_divulgacao": "REAGRUPADO_TERRITORIAL_SDC"
+          }
+        ]
+      },
+      "2026_CMPT_9M_PARCIAL": {
+        "MUNIC_MOV": [
+          {
+            "ano_incompleto": true,
+            "categoria": "Belém",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 652
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 65.0
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Castanhal",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 145
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 14.46
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Ananindeua",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 77
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 7.68
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Santa Izabel do Pará",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 72
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 7.18
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Barcarena",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 45
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 4.49
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Marituba",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 12
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 1.2
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          }
+        ],
+        "MUNIC_RES": [
+          {
+            "ano_incompleto": true,
+            "categoria": "Belém",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 562
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 60.43
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Castanhal",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 123
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 13.23
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Ananindeua",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 103
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 11.08
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Santa Izabel do Pará",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 79
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 8.49
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Barcarena",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 41
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 4.41
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Marituba",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 13
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 1.4
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "n >= 5",
+            "status_divulgacao": "PUBLICADO_INTEGRAL"
+          },
+          {
+            "ano_incompleto": true,
+            "categoria": "Benevides + Santa Bárbara do Pará (reagrupado)",
+            "n_aihs": {
+              "state": "PARTIAL_PERIOD",
+              "value": 9
+            },
+            "pct_no_periodo": {
+              "state": "PARTIAL_PERIOD",
+              "value": 0.97
+            },
+            "periodo_competencia": "2026_CMPT_9M_PARCIAL",
+            "regra_sdc": "Fusão Benevides + Santa Bárbara do Pará (elimina células <5 de Santa Bárbara sem criar categoria única exposta)",
+            "status_divulgacao": "REAGRUPADO_TERRITORIAL_SDC"
+          }
+        ]
+      }
+    }
+  },
+  "epistemic_level": "Validado",
+  "module": "M3",
+  "release_id": "2026-12-kw08-6",
+  "resource": "health",
+  "state_flags": {
+    "has_partial_period": true,
+    "partial_years": [
+      2026
+    ],
+    "sdc_applied": true,
+    "sdc_threshold_k": 5
+  },
+  "transparency_card": {
+    "cobertura": "8/8 municipios (com reagrupamento SDC Benevides + Santa Barbara do Para)",
+    "dados_ausentes": "IBGE 2023 ausente (sem taxa); 2026* parcial 9m; celulas <5 e urgencia 2026* suprimidas SDC",
+    "denominador": "Populacao IBGE (exceto 2023 ausente) e totais de AIH por competencia",
+    "epistemic_level": "Validado",
+    "evidence_nature": "integridade_de_dados",
+    "fonte": "DATASUS SIH-RD publico sanitizado (RDPA2501..2609) & TABNET NRPA (KW-08.5/08.6)",
+    "formula": "Ponte 2.425 = 2.248 Residentes RMB + 177 Nao Residentes; SDC k >= 5",
+    "limitacoes": [
+      "AIH aprovada nao equivale a pessoa unica nem mede incidencia epidemiologica",
+      "CID-10 A00-A09 (especialmente A09, 80,65% em 2025) nao prova isoladamente veiculacao hidrica",
+      "Obitos em AIH (MORTE == 1) nao equivalem a letalidade populacional; VAL_TOT nao mede custo economico total",
+      "Proibido comparar volume bruto 2026* (9 meses) diretamente com 2025 (12 meses)"
+    ],
+    "m7_audit_anchor": "/dados-qualidade?aba=sdc",
+    "m8_protocol_anchor": "/evidencias-metodos#desenhos",
+    "periodo": "Serie 2017-2026* (2025 completo 12m; 2026* parcial Jan-Set 9m)",
+    "territorio": "RMB (8 municipios) — distincao estrita MUNIC_RES vs MUNIC_MOV",
+    "transformacoes": "Reagrupamento CID-10 Outros A00-A07, supressao complementar de obitos/proporcoes e bloqueio <5 municipal",
+    "unidade": "AIH aprovada SUS (nao equivale a pessoa unica nem a incidencia populacional)",
+    "versao": "KW-08.5 / KW-08.6 / 2026-12-kw08-6"
+  }
+}

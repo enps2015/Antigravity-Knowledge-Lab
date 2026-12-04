@@ -151,7 +151,7 @@ def test_markdown_utf8_and_relative_links() -> None:
     md_files = [
         p
         for p in ROOT.rglob("*.md")
-        if ".git" not in p.parts and ".venv" not in p.parts
+        if ".git" not in p.parts and ".venv" not in p.parts and "node_modules" not in p.parts
     ]
     link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
     checked = 0
@@ -421,7 +421,7 @@ def test_privacy_whitespace_eof_and_kw01_to_03_preservation() -> None:
     ]
     checked = 0
     for p in ROOT.rglob("*"):
-        if ".git" in p.parts or ".venv" in p.parts or not p.is_file():
+        if ".git" in p.parts or ".venv" in p.parts or "node_modules" in p.parts or not p.is_file():
             continue
         if p.suffix in (".md", ".py", ".json", ".toml", ".lock", ".csv"):
             if p.name.startswith(("inmet_A201_", "inmet_A202_")):

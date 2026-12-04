@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" width="280" height="48" role="img" aria-label="Versao horizontal IARA Data Hub - Fundo Claro">
+  <title>IARA Data Hub — Horizontal Claro</title>
+  <rect width="280" height="48" rx="6" fill="#F5F1E8"/>
+  <g transform="translate(8, 4) scale(0.625)">
+    <rect x="6" y="6" width="52" height="52" rx="7" fill="#FCFBF7" stroke="#C7BCA6" stroke-width="2"/>
+    <path d="M14 50 C18 36, 24 31, 32 28 L32 13" fill="none" stroke="#0D5C54" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 50 C46 36, 40 31, 32 28" fill="none" stroke="#3A8F83" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="32" cy="28" r="4.5" fill="#9B5A14"/>
+  </g>
+  <text x="56" y="29" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" letter-spacing="2.5" fill="#162328">IARA</text>
+  <line x1="127" y1="13" x2="127" y2="35" stroke="#C7BCA6" stroke-width="1.2"/>
+  <text x="137" y="28" font-family="system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#0D5C54">ATLAS RMB · AMAZÔNIA</text>
+</svg>

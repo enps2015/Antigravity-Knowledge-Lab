@@ -1,0 +1,859 @@
+{
+  "contract_version": "1.0.0",
+  "data": {
+    "ana_hydrology_status": {
+      "checked_at": "2026-12-03T12:34:38+00:00",
+      "conclusion": "Endpoints publicos ANA/SNIRH testados retornaram HTTP 401/403/404/500 ou apenas WSDL sem dados automatizaveis sem autenticacao; integracao hidrologica registrada como bloqueada/indisponivel nesta rodada sem fabricacao.",
+      "epistemic_level": "Exercitado",
+      "probes": [
+        {
+          "body_bytes": 65116,
+          "endpoint_id": "ANA-TELEMETRIA-WSDL",
+          "http_status": 200,
+          "usable_data": false
+        },
+        {
+          "body_bytes": 403,
+          "endpoint_id": "ANA-TELEMETRIA-INVENTARIO-PA",
+          "http_status": 500,
+          "usable_data": false
+        },
+        {
+          "body_bytes": 216,
+          "endpoint_id": "SNIRH-HIDROWEB-REST-CONV",
+          "http_status": 401,
+          "usable_data": false
+        },
+        {
+          "body_bytes": 155,
+          "endpoint_id": "ANA-HIDROWEBSERVICE-V1",
+          "http_status": 401,
+          "usable_data": false
+        },
+        {
+          "body_bytes": 166,
+          "endpoint_id": "ANA-DADOS-ABERTOS-CKAN",
+          "http_status": 404,
+          "usable_data": false
+        }
+      ],
+      "state": "EXTERNAL_UNAVAILABLE",
+      "usable_data_obtained": false
+    },
+    "coverage_summary": {
+      "completeness_threshold_pct": 80,
+      "municipalities_covered": [
+        "1501402",
+        "1502400"
+      ],
+      "municipalities_uncovered": [
+        "1500800",
+        "1504422",
+        "1501501",
+        "1506351",
+        "1506500",
+        "1501303"
+      ],
+      "pop_covered_pct": 63.12,
+      "pop_uncovered_pct": 36.88,
+      "stations_local_count": 2
+    },
+    "editorial_contrast": {
+      "does_not_prove": [
+        "Nao representa o microclima dos 6 municipios sem estacao (Ananindeua, Marituba, Benevides, Sta Barbara, Sta Izabel, Barcarena).",
+        "Nao prova causalidade entre chuva, nivel fluvial e internacoes hospitalares (modelos KW-08.2/08.4 foram inconclusivos).",
+        "Nao gera previsoes climaticas nem substitui estacoes locais por estacoes externas de distancia (Tomé-Acu, Soure, Cameta)."
+      ],
+      "shows": [
+        "Series observadas de precipitacao e temperatura limpa nas duas unicas estacoes INMET locais da RMB: A201 (Belem) e A202 (Castanhal).",
+        "Criterio objetivo de qualidade (>= 80% de completude horaria), expondo baixa completude em A202 (2021-2023), 16 anomalias termicas em A201/2020 e corte parcial 2026* (Jan-Out).",
+        "Registro empirico (Exercitado) da tentativa de acesso a ANA/SNIRH com falhas HTTP, mantendo dados hidrologicos omitidos sem fabricacao."
+      ]
+    },
+    "external_reference_stations": [
+      {
+        "applicable_to_rmb": false,
+        "codigo_estacao": "A227",
+        "completude_2025_pct": 39.16,
+        "completude_2026_pct": 0.0,
+        "distancia_belem_km": 80.96,
+        "distancia_rmb_min_km": 60.46,
+        "estacao": "SOURE",
+        "municipio_rmb_mais_proximo": "Santa Bárbara do Pará",
+        "precip_2025_mm": {
+          "state": "VALID",
+          "value": 1059.8
+        },
+        "precip_2026_parcial_mm": {
+          "state": "MISSING_COLLECTION_FAIL",
+          "value": null
+        },
+        "uf": "PA"
+      },
+      {
+        "applicable_to_rmb": false,
+        "codigo_estacao": "A213",
+        "completude_2025_pct": 99.25,
+        "completude_2026_pct": 99.95,
+        "distancia_belem_km": 127.4,
+        "distancia_rmb_min_km": 124.38,
+        "estacao": "TOME ACU",
+        "municipio_rmb_mais_proximo": "Barcarena",
+        "precip_2025_mm": {
+          "state": "VALID",
+          "value": 2187.4
+        },
+        "precip_2026_parcial_mm": {
+          "state": "PARTIAL_PERIOD",
+          "value": 2363
+        },
+        "uf": "PA"
+      },
+      {
+        "applicable_to_rmb": false,
+        "codigo_estacao": "A236",
+        "completude_2025_pct": 0.0,
+        "completude_2026_pct": 0.0,
+        "distancia_belem_km": 140.83,
+        "distancia_rmb_min_km": 126.86,
+        "estacao": "CAMETA",
+        "municipio_rmb_mais_proximo": "Barcarena",
+        "precip_2025_mm": {
+          "state": "MISSING_COLLECTION_FAIL",
+          "value": null
+        },
+        "precip_2026_parcial_mm": {
+          "state": "MISSING_COLLECTION_FAIL",
+          "value": null
+        },
+        "uf": "PA"
+      },
+      {
+        "applicable_to_rmb": false,
+        "codigo_estacao": "A215",
+        "completude_2025_pct": 58.72,
+        "completude_2026_pct": 99.41,
+        "distancia_belem_km": 157.93,
+        "distancia_rmb_min_km": 98.15,
+        "estacao": "SALINOPOLIS",
+        "municipio_rmb_mais_proximo": "Castanhal",
+        "precip_2025_mm": {
+          "state": "VALID",
+          "value": 495.4
+        },
+        "precip_2026_parcial_mm": {
+          "state": "PARTIAL_PERIOD",
+          "value": 2641.8
+        },
+        "uf": "PA"
+      },
+      {
+        "applicable_to_rmb": false,
+        "codigo_estacao": "A248",
+        "completude_2025_pct": 58.06,
+        "completude_2026_pct": 99.99,
+        "distancia_belem_km": 163.79,
+        "distancia_rmb_min_km": 107.71,
+        "estacao": "CAPITAO POCO",
+        "municipio_rmb_mais_proximo": "Castanhal",
+        "precip_2025_mm": {
+          "state": "VALID",
+          "value": 766.8
+        },
+        "precip_2026_parcial_mm": {
+          "state": "PARTIAL_PERIOD",
+          "value": 2163.4
+        },
+        "uf": "PA"
+      },
+      {
+        "applicable_to_rmb": false,
+        "codigo_estacao": "A212",
+        "completude_2025_pct": 58.81,
+        "completude_2026_pct": 99.97,
+        "distancia_belem_km": 195.93,
+        "distancia_rmb_min_km": 184.52,
+        "estacao": "PARAGOMINAS",
+        "municipio_rmb_mais_proximo": "Castanhal",
+        "precip_2025_mm": {
+          "state": "VALID",
+          "value": 566
+        },
+        "precip_2026_parcial_mm": {
+          "state": "PARTIAL_PERIOD",
+          "value": 2055.2
+        },
+        "uf": "PA"
+      }
+    ],
+    "guardrails": [
+      "Apenas 2/8 municipios (Belem A201 e Castanhal A202 = 63,12% pop.) possuem estacao INMET local.",
+      "Proibido extrapolar dados de A201/A202 para os 6 municipios sem estacao (36,88% da populacao).",
+      "Nao transformar ausencia de observacao ou 0,0% de completude em zero milimetros (0 mm) de chuva.",
+      "Identificar explicitamente estacoes utilizadas (A201 Belem e A202 Castanhal) e corte de completude >= 80%.",
+      "Nao atribuir causalidade entre clima, saneamento e hospitalizacoes e nao produzir previsoes climaticas."
+    ],
+    "local_stations": [
+      {
+        "cod_ibge_7": "1501402",
+        "codigo_estacao": "A201",
+        "distancia_sede_km": 8.77,
+        "excluded_months_lt80_note": "Meses 2022-06 e 2025-12 excluidos das series mensais por completude < 80%; anomalia termica <15C em 2020 tratada.",
+        "latitude": -1.41111111,
+        "longitude": -48.43944444,
+        "municipio": "Belém",
+        "nome": "BELEM",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "periodo_obs": "2017-01-01..2017-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 3275
+            },
+            "precip_completude_pct": 99.1,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 49
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 36.8,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.88
+            },
+            "temp_min_c": 21.8,
+            "umid_completude_pct": 99.14,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "periodo_obs": "2018-01-01..2018-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 4172.8
+            },
+            "precip_completude_pct": 99.45,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 51.4
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 34.6,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.59
+            },
+            "temp_min_c": 21.8,
+            "umid_completude_pct": 99.44,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "periodo_obs": "2019-01-01..2019-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 4268
+            },
+            "precip_completude_pct": 99.85,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 55
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 34.6,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.81
+            },
+            "temp_min_c": 21.4,
+            "umid_completude_pct": 99.84,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "periodo_obs": "2020-01-01..2020-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 4080.6
+            },
+            "precip_completude_pct": 95.8,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 81.2
+            },
+            "quality_note": "16 anomalias termicas < 15 C removidas no calculo limpo",
+            "temp_anomalias_lt15c": 16,
+            "temp_max_c": 35.5,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27
+            },
+            "temp_min_c": -5.0,
+            "umid_completude_pct": 95.67,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "periodo_obs": "2021-01-01..2021-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 4300.2
+            },
+            "precip_completude_pct": 98.3,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 76.6
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.2,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.82
+            },
+            "temp_min_c": 21.2,
+            "umid_completude_pct": 96.08,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "periodo_obs": "2022-01-01..2022-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 3721.4
+            },
+            "precip_completude_pct": 96.5,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 63.4
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.6,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.88
+            },
+            "temp_min_c": 21.6,
+            "umid_completude_pct": 96.31,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "periodo_obs": "2023-01-01..2023-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 2631.2
+            },
+            "precip_completude_pct": 96.92,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 57.8
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 37.0,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27.53
+            },
+            "temp_min_c": 21.0,
+            "umid_completude_pct": 96.89,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "periodo_obs": "2024-01-01..2024-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 3184.2
+            },
+            "precip_completude_pct": 100.0,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 57
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 37.1,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27.88
+            },
+            "temp_min_c": 22.3,
+            "umid_completude_pct": 100.0,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "periodo_obs": "2025-01-01..2025-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 3090.2
+            },
+            "precip_completude_pct": 91.27,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 47
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.7,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27.12
+            },
+            "temp_min_c": 22.0,
+            "umid_completude_pct": 91.27,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "periodo_obs": "2026/01/01..2026/10/31",
+            "precip_anual_mm": {
+              "state": "PARTIAL_PERIOD",
+              "value": 3263.2
+            },
+            "precip_completude_pct": 99.52,
+            "precip_max_horaria_mm": {
+              "state": "PARTIAL_PERIOD",
+              "value": null
+            },
+            "quality_note": "Periodo parcial 2026* (Jan-Out 10 meses); proibido comparar total mm contra anos de 12 meses.",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": null,
+            "temp_media_c_limpa": {
+              "state": "PARTIAL_PERIOD",
+              "value": 27.26
+            },
+            "temp_min_c": null,
+            "umid_completude_pct": 99.52,
+            "valido_80pct": true
+          }
+        ]
+      },
+      {
+        "cod_ibge_7": "1502400",
+        "codigo_estacao": "A202",
+        "distancia_sede_km": 2.94,
+        "excluded_months_lt80_note": "Anos 2021-2023 apresentaram completude horaria < 80% (53,87%, 57,31%, 78,96%).",
+        "latitude": -1.30083333,
+        "longitude": -47.94805555,
+        "municipio": "Castanhal",
+        "nome": "CASTANHAL",
+        "series": [
+          {
+            "ano": 2017,
+            "ano_incompleto": false,
+            "periodo_obs": "2017-01-01..2017-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 1549
+            },
+            "precip_completude_pct": 99.78,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 40.6
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 36.9,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.72
+            },
+            "temp_min_c": 21.4,
+            "umid_completude_pct": 99.78,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2018,
+            "ano_incompleto": false,
+            "periodo_obs": "2018-01-01..2018-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 2435.4
+            },
+            "precip_completude_pct": 98.89,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 43
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.9,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.3
+            },
+            "temp_min_c": 21.2,
+            "umid_completude_pct": 98.89,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2019,
+            "ano_incompleto": false,
+            "periodo_obs": "2019-01-01..2019-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 2518.4
+            },
+            "precip_completude_pct": 96.95,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 45.4
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 34.8,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.47
+            },
+            "temp_min_c": 21.2,
+            "umid_completude_pct": 96.95,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2020,
+            "ano_incompleto": false,
+            "periodo_obs": "2020-01-01..2020-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 3221.6
+            },
+            "precip_completude_pct": 98.11,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 53.8
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.0,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.59
+            },
+            "temp_min_c": 21.6,
+            "umid_completude_pct": 98.11,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2021,
+            "ano_incompleto": false,
+            "periodo_obs": "2021-01-01..2021-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 1728.4
+            },
+            "precip_completude_pct": 53.87,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 44.4
+            },
+            "quality_note": "Baixa completude (< 80%): mes/ano nao recomendavel para serie continua",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 34.0,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.29
+            },
+            "temp_min_c": 21.4,
+            "umid_completude_pct": 53.87,
+            "valido_80pct": false
+          },
+          {
+            "ano": 2022,
+            "ano_incompleto": false,
+            "periodo_obs": "2022-01-01..2022-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 1884.8
+            },
+            "precip_completude_pct": 57.31,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 42
+            },
+            "quality_note": "Baixa completude (< 80%): mes/ano nao recomendavel para serie continua",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.2,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27.22
+            },
+            "temp_min_c": 21.5,
+            "umid_completude_pct": 57.31,
+            "valido_80pct": false
+          },
+          {
+            "ano": 2023,
+            "ano_incompleto": false,
+            "periodo_obs": "2023-01-01..2023-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 1890.2
+            },
+            "precip_completude_pct": 78.96,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 54
+            },
+            "quality_note": "Baixa completude (< 80%): mes/ano nao recomendavel para serie continua",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 36.4,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27.36
+            },
+            "temp_min_c": 21.6,
+            "umid_completude_pct": 78.97,
+            "valido_80pct": false
+          },
+          {
+            "ano": 2024,
+            "ano_incompleto": false,
+            "periodo_obs": "2024-01-01..2024-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 2641.6
+            },
+            "precip_completude_pct": 99.93,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 64.8
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 36.7,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 27.42
+            },
+            "temp_min_c": 22.3,
+            "umid_completude_pct": 99.93,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2025,
+            "ano_incompleto": false,
+            "periodo_obs": "2025-01-01..2025-12-31",
+            "precip_anual_mm": {
+              "state": "VALID",
+              "value": 2777.6
+            },
+            "precip_completude_pct": 99.92,
+            "precip_max_horaria_mm": {
+              "state": "VALID",
+              "value": 42.2
+            },
+            "quality_note": "Valido (>= 80% completude horaria)",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": 35.5,
+            "temp_media_c_limpa": {
+              "state": "VALID",
+              "value": 26.73
+            },
+            "temp_min_c": 21.0,
+            "umid_completude_pct": 99.93,
+            "valido_80pct": true
+          },
+          {
+            "ano": 2026,
+            "ano_incompleto": true,
+            "periodo_obs": "2026/01/01..2026/10/31",
+            "precip_anual_mm": {
+              "state": "PARTIAL_PERIOD",
+              "value": 2128.2
+            },
+            "precip_completude_pct": 99.99,
+            "precip_max_horaria_mm": {
+              "state": "PARTIAL_PERIOD",
+              "value": null
+            },
+            "quality_note": "Periodo parcial 2026* (Jan-Out 10 meses); proibido comparar total mm contra anos de 12 meses.",
+            "temp_anomalias_lt15c": 0,
+            "temp_max_c": null,
+            "temp_media_c_limpa": {
+              "state": "PARTIAL_PERIOD",
+              "value": 26.88
+            },
+            "temp_min_c": null,
+            "umid_completude_pct": 99.99,
+            "valido_80pct": true
+          }
+        ]
+      }
+    ],
+    "municipal_coverage_status": [
+      {
+        "cod_ibge_7": "1501402",
+        "coverage_state": {
+          "state": "VALID",
+          "value": "A201"
+        },
+        "distance_to_a201_km": 8.77,
+        "distance_to_a202_km": 64.2,
+        "extrapolation_policy": "Estacao INMET automatica situada no territorio municipal.",
+        "has_local_station": true,
+        "municipio": "Belém",
+        "nearest_local_station": "A201 (Belém)",
+        "nearest_station_distance_km": 8.77,
+        "station_code": "A201"
+      },
+      {
+        "cod_ibge_7": "1500800",
+        "coverage_state": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "distance_to_a201_km": 9.03,
+        "distance_to_a202_km": 47.7,
+        "extrapolation_policy": "Sem estacao INMET local: extrapolacao espacial de chuva/temperatura expressamente proibida.",
+        "has_local_station": false,
+        "municipio": "Ananindeua",
+        "nearest_local_station": "A201 (Belém)",
+        "nearest_station_distance_km": 9.03,
+        "station_code": null
+      },
+      {
+        "cod_ibge_7": "1504422",
+        "coverage_state": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "distance_to_a201_km": 12.24,
+        "distance_to_a202_km": 44.27,
+        "extrapolation_policy": "Sem estacao INMET local: extrapolacao espacial de chuva/temperatura expressamente proibida.",
+        "has_local_station": false,
+        "municipio": "Marituba",
+        "nearest_local_station": "A201 (Belém)",
+        "nearest_station_distance_km": 12.24,
+        "station_code": null
+      },
+      {
+        "cod_ibge_7": "1501501",
+        "coverage_state": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "distance_to_a201_km": 22.34,
+        "distance_to_a202_km": 33.66,
+        "extrapolation_policy": "Sem estacao INMET local: extrapolacao espacial de chuva/temperatura expressamente proibida.",
+        "has_local_station": false,
+        "municipio": "Benevides",
+        "nearest_local_station": "A201 (Belém)",
+        "nearest_station_distance_km": 22.34,
+        "station_code": null
+      },
+      {
+        "cod_ibge_7": "1506351",
+        "coverage_state": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "distance_to_a201_km": 26.29,
+        "distance_to_a202_km": 39.43,
+        "extrapolation_policy": "Sem estacao INMET local: extrapolacao espacial de chuva/temperatura expressamente proibida.",
+        "has_local_station": false,
+        "municipio": "Santa Bárbara do Pará",
+        "nearest_local_station": "A201 (Belém)",
+        "nearest_station_distance_km": 26.29,
+        "station_code": null
+      },
+      {
+        "cod_ibge_7": "1506500",
+        "coverage_state": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "distance_to_a201_km": 33.43,
+        "distance_to_a202_km": 23.63,
+        "extrapolation_policy": "Sem estacao INMET local: extrapolacao espacial de chuva/temperatura expressamente proibida.",
+        "has_local_station": false,
+        "municipio": "Santa Izabel do Pará",
+        "nearest_local_station": "A202 (Castanhal)",
+        "nearest_station_distance_km": 23.63,
+        "station_code": null
+      },
+      {
+        "cod_ibge_7": "1502400",
+        "coverage_state": {
+          "state": "VALID",
+          "value": "A202"
+        },
+        "distance_to_a201_km": 58.92,
+        "distance_to_a202_km": 2.94,
+        "extrapolation_policy": "Estacao INMET automatica situada no territorio municipal.",
+        "has_local_station": true,
+        "municipio": "Castanhal",
+        "nearest_local_station": "A202 (Castanhal)",
+        "nearest_station_distance_km": 2.94,
+        "station_code": "A202"
+      },
+      {
+        "cod_ibge_7": "1501303",
+        "coverage_state": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "distance_to_a201_km": 23.24,
+        "distance_to_a202_km": 78.71,
+        "extrapolation_policy": "Sem estacao INMET local: extrapolacao espacial de chuva/temperatura expressamente proibida.",
+        "has_local_station": false,
+        "municipio": "Barcarena",
+        "nearest_local_station": "A201 (Belém)",
+        "nearest_station_distance_km": 23.24,
+        "station_code": null
+      }
+    ]
+  },
+  "epistemic_level": "Validado",
+  "module": "M5",
+  "release_id": "2026-12-kw08-6",
+  "resource": "climate",
+  "state_flags": {
+    "has_partial_period": true,
+    "partial_years": [
+      2026
+    ],
+    "sdc_applied": true,
+    "sdc_threshold_k": 5
+  },
+  "transparency_card": {
+    "cobertura": "2/8 com estacao local (63,12% pop.); 6/8 sem estacao INMET local (36,88% pop.)",
+    "dados_ausentes": "6/8 municipios sem estacao; meses <80% (2022-06, 2025-12 em A201; 2021-2023 A202); ANA 401/403/404/500",
+    "denominador": "8.760 h/ano (8.784 h bissexto); corte minimo >= 80% de horas validas",
+    "epistemic_level": "Validado",
+    "evidence_nature": "lacuna_externa",
+    "fonte": "INMET Estacoes Automaticas A201/A202 e referencias PA (KW-04/KW-08) + Sonda ANA/SNIRH",
+    "formula": "Soma horaria valida de precipitacao e media termica limpa (excluindo registros < 15 C)",
+    "limitacoes": [
+      "Duas estacoes (A201 e A202) NAO representam climaticamente todos os 8 municipios da RMB",
+      "Proibido extrapolar ou interpolar chuva/temperatura para os 6 municipios sem estacao local",
+      "Falha de coleta (0,0% completude em A227/A236) nao significa precipitacao zero (0 mm)",
+      "Hidrologia ANA/SNIRH permanece indisponivel/omitida; proibida inferencia causal clima-saude ou previsao climatica"
+    ],
+    "m7_audit_anchor": "/dados-qualidade?aba=ausencias",
+    "m8_protocol_anchor": "/evidencias-metodos#matriz",
+    "periodo": "2017-2025 completo + 2026* parcial (Jan-Out 10 meses)",
+    "territorio": "Cobertura local em 2/8 municipios da RMB (Belem A201 e Castanhal A202 = 63,12% pop.)",
+    "transformacoes": "Filtro de anomalias termicas A201/2020 (< 15 C), flag de completude >=80% e separacao de 2026* parcial",
+    "unidade": "Precipitacao acumulada/horaria (mm), temperatura (C) e completude horaria (%)",
+    "versao": "KW-04 / KW-08.6 / 2026-12-kw08-6"
+  }
+}

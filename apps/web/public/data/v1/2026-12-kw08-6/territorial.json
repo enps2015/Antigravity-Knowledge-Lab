@@ -1,0 +1,669 @@
+{
+  "contract_version": "1.0.0",
+  "data": {
+    "geometry_provenance_note": "Malha municipal oficial IBGE (API de Malhas Territoriais v3, qualidade intermediaria, 8/8 municipios validados; Dados Abertos IBGE / Decreto n. 8.777/2016).",
+    "municipalities": [
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 67.13
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 59.91
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 10.93
+        },
+        "cod_ibge_6": "150140",
+        "cod_ibge_7": "1501402",
+        "has_inmet_local": true,
+        "in_historico_7_pre2023": true,
+        "municipio": "Belém",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 1397315
+        },
+        "positions": {
+          "A": 8,
+          "A_rank": 8,
+          "A_sens": 8,
+          "A_zscore": 8,
+          "B": 3,
+          "C": 1,
+          "D": 8,
+          "sinisa_2024_n5": {
+            "state": "VALID",
+            "value": 5
+          }
+        },
+        "razao_loc_sobre_res_2025": 1.132,
+        "scores": {
+          "A": 0.1228,
+          "A_sens_20_40_40": 0.0939,
+          "B": 0.8095,
+          "C": 1.0,
+          "D": 0.0
+        },
+        "sensitivity": {
+          "amplitude_A_D": 7,
+          "amplitude_intra_A": 0,
+          "amplitude_intra_B": 1,
+          "stability_label": "ESTAVEL (amp<=1)"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 747
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 562
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 660
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 88.18
+        },
+        "sinisa_gm_esgoto_status": "COMPLETO_AGUA_ESG_GM",
+        "sinisa_ies0001": {
+          "state": "VALID",
+          "value": 25.27
+        },
+        "taxa_lt5_100k_2025": 570.62,
+        "taxa_sus_dep_100k_2025": 66.34,
+        "vigencia_legal_inicio": 1995
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 37.33
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 31.48
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 16.05
+        },
+        "cod_ibge_6": "150080",
+        "cod_ibge_7": "1500800",
+        "has_inmet_local": false,
+        "in_historico_7_pre2023": true,
+        "municipio": "Ananindeua",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 509227
+        },
+        "positions": {
+          "A": 6,
+          "A_rank": 6,
+          "A_sens": 6,
+          "A_zscore": 6,
+          "B": 5,
+          "C": 2,
+          "D": 6,
+          "sinisa_2024_n5": {
+            "state": "VALID",
+            "value": 3
+          }
+        },
+        "razao_loc_sobre_res_2025": 0.794,
+        "scores": {
+          "A": 0.5315,
+          "A_sens_20_40_40": 0.4632,
+          "B": 0.1801,
+          "C": 0.2788,
+          "D": 0.4375
+        },
+        "sensitivity": {
+          "amplitude_A_D": 4,
+          "amplitude_intra_A": 3,
+          "amplitude_intra_B": 0,
+          "stability_label": "SENSIVEL_A_PESOS_OU_ESCALA"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 108
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 103
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 136
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 39.39
+        },
+        "sinisa_gm_esgoto_status": "COMPLETO_AGUA_ESG_GM",
+        "sinisa_ies0001": {
+          "state": "VALID",
+          "value": 37.27
+        },
+        "taxa_lt5_100k_2025": 100.38,
+        "taxa_sus_dep_100k_2025": 32.53,
+        "vigencia_legal_inicio": 1995
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 51.07
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 22.2
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 28.25
+        },
+        "cod_ibge_6": "150442",
+        "cod_ibge_7": "1504422",
+        "has_inmet_local": false,
+        "in_historico_7_pre2023": true,
+        "municipio": "Marituba",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 119437
+        },
+        "positions": {
+          "A": 4,
+          "A_rank": 5,
+          "A_sens": 4,
+          "A_zscore": 4,
+          "B": 6,
+          "C": 6,
+          "D": 5,
+          "sinisa_2024_n5": {
+            "state": "VALID",
+            "value": 2
+          }
+        },
+        "razao_loc_sobre_res_2025": 1.1,
+        "scores": {
+          "A": 0.5891,
+          "A_sens_20_40_40": 0.5882,
+          "B": 0.0667,
+          "C": 0.0489,
+          "D": 0.4584
+        },
+        "sensitivity": {
+          "amplitude_A_D": 2,
+          "amplitude_intra_A": 1,
+          "amplitude_intra_B": 0,
+          "stability_label": "ESTAVEL (amp<=1)"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 22
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 13
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 20
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 42.87
+        },
+        "sinisa_gm_esgoto_status": "COMPLETO_AGUA_ESG_GM",
+        "sinisa_ies0001": {
+          "state": "VALID",
+          "value": 12.98
+        },
+        "taxa_lt5_100k_2025": 64.98,
+        "taxa_sus_dep_100k_2025": 17.78,
+        "vigencia_legal_inicio": 1995
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 70.65
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 7.17
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 31.98
+        },
+        "cod_ibge_6": "150150",
+        "cod_ibge_7": "1501501",
+        "has_inmet_local": false,
+        "in_historico_7_pre2023": true,
+        "municipio": "Benevides",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 68962
+        },
+        "positions": {
+          "A": 5,
+          "A_rank": 2,
+          "A_sens": 3,
+          "A_zscore": 5,
+          "B": 7,
+          "C": 7,
+          "D": 1,
+          "sinisa_2024_n5": {
+            "state": "MISSING_DECLARATION_NEG",
+            "value": null
+          }
+        },
+        "razao_loc_sobre_res_2025": 0.0,
+        "scores": {
+          "A": 0.5739,
+          "A_sens_20_40_40": 0.6495,
+          "B": 0.0267,
+          "C": 0.0222,
+          "D": 1.0
+        },
+        "sensitivity": {
+          "amplitude_A_D": 6,
+          "amplitude_intra_A": 4,
+          "amplitude_intra_B": 1,
+          "stability_label": "SENSIVEL_A_PESOS_OU_ESCALA"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 0
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 8
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 9
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 89.91
+        },
+        "sinisa_gm_esgoto_status": "ESGOTO_AUSENTE",
+        "sinisa_ies0001": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "taxa_lt5_100k_2025": 43.96,
+        "taxa_sus_dep_100k_2025": 14.09,
+        "vigencia_legal_inicio": 1995
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 80.28
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 2.93
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 6.66
+        },
+        "cod_ibge_6": "150635",
+        "cod_ibge_7": "1506351",
+        "has_inmet_local": false,
+        "in_historico_7_pre2023": true,
+        "municipio": "Santa Bárbara do Pará",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 22530
+        },
+        "positions": {
+          "A": 7,
+          "A_rank": 7,
+          "A_sens": 7,
+          "A_zscore": 7,
+          "B": 8,
+          "C": 8,
+          "D": 2,
+          "sinisa_2024_n5": {
+            "state": "MISSING_DECLARATION_NEG",
+            "value": null
+          }
+        },
+        "razao_loc_sobre_res_2025": 0.0,
+        "scores": {
+          "A": 0.3333,
+          "A_sens_20_40_40": 0.4,
+          "B": 0.0209,
+          "C": 0.0,
+          "D": 1.0
+        },
+        "sensitivity": {
+          "amplitude_A_D": 6,
+          "amplitude_intra_A": 0,
+          "amplitude_intra_B": 1,
+          "stability_label": "ESTAVEL (amp<=1)"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 0
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 1
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 2
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 72.92
+        },
+        "sinisa_gm_esgoto_status": "ESGOTO_AUSENTE",
+        "sinisa_ies0001": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "taxa_lt5_100k_2025": 65.96,
+        "taxa_sus_dep_100k_2025": 9.15,
+        "vigencia_legal_inicio": 2010
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 73.97
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 8.09
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 48.83
+        },
+        "cod_ibge_6": "150650",
+        "cod_ibge_7": "1506500",
+        "has_inmet_local": false,
+        "in_historico_7_pre2023": true,
+        "municipio": "Santa Izabel do Pará",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 79195
+        },
+        "positions": {
+          "A": 2,
+          "A_rank": 3,
+          "A_sens": 2,
+          "A_zscore": 2,
+          "B": 1,
+          "C": 5,
+          "D": 3,
+          "sinisa_2024_n5": {
+            "state": "MISSING_DECLARATION_NEG",
+            "value": null
+          }
+        },
+        "razao_loc_sobre_res_2025": 0.923,
+        "scores": {
+          "A": 0.6792,
+          "A_sens_20_40_40": 0.7894,
+          "B": 0.8736,
+          "C": 0.0784,
+          "D": 0.8333
+        },
+        "sensitivity": {
+          "amplitude_A_D": 4,
+          "amplitude_intra_A": 3,
+          "amplitude_intra_B": 2,
+          "stability_label": "SENSIVEL_A_PESOS_OU_ESCALA"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 72
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 79
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 78
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 60.01
+        },
+        "sinisa_gm_esgoto_status": "ESGOTO_AUSENTE",
+        "sinisa_ies0001": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        },
+        "taxa_lt5_100k_2025": 437.46,
+        "taxa_sus_dep_100k_2025": 101.54,
+        "vigencia_legal_inicio": 2010
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 43.22
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 17.19
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 21.07
+        },
+        "cod_ibge_6": "150240",
+        "cod_ibge_7": "1502400",
+        "has_inmet_local": true,
+        "in_historico_7_pre2023": true,
+        "municipio": "Castanhal",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 209126
+        },
+        "positions": {
+          "A": 3,
+          "A_rank": 4,
+          "A_sens": 5,
+          "A_zscore": 3,
+          "B": 4,
+          "C": 3,
+          "D": 7,
+          "sinisa_2024_n5": {
+            "state": "VALID",
+            "value": 1
+          }
+        },
+        "razao_loc_sobre_res_2025": 1.118,
+        "scores": {
+          "A": 0.6148,
+          "A_sens_20_40_40": 0.5872,
+          "B": 0.6271,
+          "C": 0.1818,
+          "D": 0.0938
+        },
+        "sensitivity": {
+          "amplitude_A_D": 4,
+          "amplitude_intra_A": 3,
+          "amplitude_intra_B": 0,
+          "stability_label": "SENSIVEL_A_PESOS_OU_ESCALA"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 170
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 123
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 152
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 25.53
+        },
+        "sinisa_gm_esgoto_status": "COMPLETO_AGUA_ESG_GM",
+        "sinisa_ies0001": {
+          "state": "VALID",
+          "value": 0.72
+        },
+        "taxa_lt5_100k_2025": 308.27,
+        "taxa_sus_dep_100k_2025": 78.66,
+        "vigencia_legal_inicio": 2011
+      },
+      {
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 31.07
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 15.15
+        },
+        "censo2022_fossa_rudimentar_pct": {
+          "state": "VALID",
+          "value": 47.55
+        },
+        "cod_ibge_6": "150130",
+        "cod_ibge_7": "1501303",
+        "has_inmet_local": false,
+        "in_historico_7_pre2023": false,
+        "municipio": "Barcarena",
+        "pop_2025": {
+          "state": "VALID",
+          "value": 139076
+        },
+        "positions": {
+          "A": 1,
+          "A_rank": 1,
+          "A_sens": 1,
+          "A_zscore": 1,
+          "B": 2,
+          "C": 4,
+          "D": 4,
+          "sinisa_2024_n5": {
+            "state": "VALID",
+            "value": 4
+          }
+        },
+        "razao_loc_sobre_res_2025": 0.954,
+        "scores": {
+          "A": 0.9184,
+          "A_sens_20_40_40": 0.9021,
+          "B": 0.8503,
+          "C": 0.107,
+          "D": 0.625
+        },
+        "sensitivity": {
+          "amplitude_A_D": 3,
+          "amplitude_intra_A": 0,
+          "amplitude_intra_B": 1,
+          "stability_label": "ESTAVEL (amp<=1)"
+        },
+        "sih_loc_2025": {
+          "state": "VALID",
+          "value": 83
+        },
+        "sih_rd_2026_9m_parcial": {
+          "state": "PARTIAL_PERIOD",
+          "value": 41
+        },
+        "sih_res_2025": {
+          "state": "VALID",
+          "value": 87
+        },
+        "sinisa2024_iag0001_pct": {
+          "state": "VALID",
+          "value": 72.02
+        },
+        "sinisa_gm_esgoto_status": "COMPLETO_AGUA_ESG_GM",
+        "sinisa_ies0001": {
+          "state": "VALID",
+          "value": 27.13
+        },
+        "taxa_lt5_100k_2025": 543.21,
+        "taxa_sus_dep_100k_2025": 78.69,
+        "vigencia_legal_inicio": 2023
+      }
+    ],
+    "no_universal_ranking_warning": "Nao existe ranking unico universal de vulnerabilidade municipal na RMB (n=8). Belem varia 7 posicoes entre os cenarios A/D (8o) e C (1o), enquanto Benevides varia 4 posicoes dentro do proprio Cenario A.",
+    "scenarios": [
+      {
+        "description": "Pesos iguais (1/3, 1/3, 1/3): deficit de rede de agua, deficit de esgoto ligado e % fossa rudimentar.",
+        "id": "A",
+        "limitation": "Retrata infraestrutura domiciliar de 2022; nao mede qualidade microbiologica da agua.",
+        "source": "IBGE Censo 2022 (8/8 completo)",
+        "title": "Cenario A — Deficit Sanitario (Censo 2022)"
+      },
+      {
+        "description": "Pesos iguais (0,5, 0,5): taxa_sus_dep_100k e taxa_lt5_100k_censo2022.",
+        "id": "B",
+        "limitation": "Municipios menores possuem alta variancia em taxas; denominador <5 usa Censo 2022.",
+        "source": "DATASUS SIH 2025 + ANS + Censo 2022 (<5 anos)",
+        "title": "Cenario B — Carga Relativa AIH (2025)"
+      },
+      {
+        "description": "Pesos iguais (0,5, 0,5): populacao estimada 2025 e total de AIHs de residentes.",
+        "id": "C",
+        "limitation": "Reflete escala demografica metropolitana e concentracao urbana.",
+        "source": "IBGE Estimativas 2025 + DATASUS SIH 2025",
+        "title": "Cenario C — Volume Absoluto de Demanda (2025)"
+      },
+      {
+        "description": "Pesos iguais (1/3, 1/3, 1/3): % celulas ausentes, ausencia INMET local e falta de IES0001/leito local.",
+        "id": "D",
+        "limitation": "Prioriza vigilancia e cobertura de coleta de dados, nao morbidade isolada.",
+        "source": "Auditoria KW-08.1 / INMET / SINISA GM 2024",
+        "title": "Cenario D — Lacunas Informacionais e de Servico"
+      }
+    ],
+    "sinisa_excluded_cods": [
+      "1501501",
+      "1506351",
+      "1506500"
+    ]
+  },
+  "epistemic_level": "Validado",
+  "module": "M2",
+  "release_id": "2026-12-kw08-6",
+  "resource": "territorial",
+  "state_flags": {
+    "has_partial_period": true,
+    "partial_years": [
+      2026
+    ],
+    "sdc_applied": true,
+    "sdc_threshold_k": 5
+  },
+  "transparency_card": {
+    "cobertura": "8/8 completo em Censo 2022; 5/8 em SINISA IES0001 (Benevides, Sta Barbara, Sta Izabel GM 2024 = Nao)",
+    "dados_ausentes": "3/8 sem IES0001 por declaracao negativa; 6/8 sem INMET local; IBGE 2023 nao interpolado",
+    "denominador": "Amplitude dos 8 municipios (min-max/z-score/rank); n=5 na subamostra SINISA IES0001",
+    "epistemic_level": "Validado",
+    "evidence_nature": "descricao_estrutural",
+    "fonte": "IBGE Censo 2022/Est. 2025/Malhas v3, SNSA SINISA 2024/GM 2024, DATASUS SIH 2025, ANS 2025, INMET",
+    "formula": "Cenarios explicitos A (1/3,1/3,1/3), B (0,5,0,5), C (0,5,0,5) e D (1/3,1/3,1/3) + LOO de pesos",
+    "limitacoes": [
+      "Proibido apresentar qualquer cenario isolado como ranking unico universal de vulnerabilidade",
+      "Estudo ecologico com n=8 unidades nao suporta inferencia causal nem regressao multivariada",
+      "Mapa usa malha poligonal oficial IBGE (API Malhas v3, qualidade intermediaria, 8/8 municipios)"
+    ],
+    "m7_audit_anchor": "/dados-qualidade?aba=ausencias",
+    "m8_protocol_anchor": "/evidencias-metodos#protocolo",
+    "periodo": "Censo 2022; SINISA 2024; SIH/ANS/Pop 2025 (2026* parcial apenas em referencia separada)",
+    "territorio": "8 municipios da RMB (Barcarena incorporada legalmente em 2023 via LC 164/2023)",
+    "transformacoes": "Normalizacoes min-max, z-score e rank ordinal; sem imputacao de 0% em declaracao negativa",
+    "unidade": "Escore normalizado [0,1], posicao ordinal (1o..8o), AIHs aprovadas (!= pessoas) e cobertura (%)",
+    "versao": "KW-08.3 / KW-08.4 / 2026-12-kw08-6"
+  }
+}

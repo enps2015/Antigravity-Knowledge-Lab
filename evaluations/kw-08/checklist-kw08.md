@@ -21,13 +21,15 @@
 | **I** | Fechamento formal e auditoria final KW-08 (`KW-08..KW-08.4`: manifestos, hashes SHA-256, reexecução KW-08.4, consistência documental, regressão 4 suítes e auditoria Git) | Concluído | Validado | [knowledge/kw-08/kw08-final-closure-report.md](../../knowledge/kw-08/kw08-final-closure-report.md) |
 | **J** | Hardening de privacidade, controle de divulgação e clone limpo KW-08.5 (exclusão Option C dos 3 CSVs individuais + 4 detalhados `<5`, artefatos seguros `*_public.*`, testes SDC e clone limpo real) | Concluído | Validado | [knowledge/kw-08/kw08-5-privacy-hardening-report.md](../../knowledge/kw-08/kw08-5-privacy-hardening-report.md) |
 | **K** | Auditoria final de divulgação cruzada e prontidão de commit KW-08.6 (bloqueio reconstrução por proporções `pct_urgencia`/`pct_lt5_anos`, sanitização JSONs/ponte `107=73+34`, reconciliação `109` candidatos) | Concluído | Validado | [knowledge/kw-08/kw08-6-final-disclosure-audit.md](../../knowledge/kw-08/kw08-6-final-disclosure-audit.md) |
+| **L** | Staging nominal exclusivo e commit local autorizado KW-08.7 (`109` arquivos = `2 M + 107 A`, hash `f03302ff5c9bdbbe25f4c662dc432acda6034c58`, sem push) | Concluído | Validado | [knowledge/kw-08/kw08-7-commit-and-closure-report.md](../../knowledge/kw-08/kw08-7-commit-and-closure-report.md) |
 
 ---
 
-## Resultado Verificado das Suítes de Testes (Regressão Final KW-08.6)
+## Resultado Verificado das Suítes de Testes e Commit Local (KW-08.6 / KW-08.7)
 
+- **Commit local KW-08 (`main`):** `f03302ff5c9bdbbe25f4c662dc432acda6034c58` (`109` arquivos = `2 M + 107 A`, árvore limpa pós-commit, staging vazio, zero push remoto).
 - `projects/kw-08/tests/test_kw08_integrity.py`: **7 passed** (inclui controle de divulgação `<5`, auditoria cruzada JSON/proporções/Markdown e teste real em clone limpo sem os `34` arquivos locais).
 - `projects/kw-07/tests/test_kw07_orchestrator.py`: **10 passed**.
 - `projects/kw-05/tests/test_kw05_evals.py`: **10 passed**.
 - `projects/kw-04/tests/test_kw04_integrity.py`: **12 passed**.
-- **Total consolidado:** **39/39 passed** (`git diff --check` limpo, código de saída `0`; staging vazio; sem commit ou push para KW-08..KW-08.6).
+- **Total consolidado pré-commit:** **39/39 passed** (`git diff --cached --check` limpo após ajuste pontual de EOF em `5` arquivos `.md`; revalidado `7/7` KW-08 + `12/12` KW-04 imediatamente antes do commit).

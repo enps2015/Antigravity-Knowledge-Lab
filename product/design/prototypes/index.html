@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IARA Data Hub — Protótipo Alta Fidelidade (PD-09)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="shell-wrap masthead-top">
+        <a href="?mod=m1" class="brand-lockup" aria-label="IARA Data Hub">
+          <img id="brand-mark-img" src="../brand/iara-symbol.svg" alt="Símbolo IARA" width="38" height="38" />
+          <span class="brand-title-text">
+            <span class="brand-name">IARA</span>
+            <span class="brand-kicker">Atlas Científico · Amazônia RMB</span>
+          </span>
+        </a>
+
+        <nav class="chapter-nav" aria-label="Capítulos do Atlas IARA">
+          <button type="button" class="chapter-link" data-mod="m1">I. Visão Geral</button>
+          <button type="button" class="chapter-link" data-mod="m2">II. Território</button>
+          <button type="button" class="chapter-link" data-mod="m3" disabled title="Disponível em RC-H01">III. Saúde</button>
+          <button type="button" class="chapter-link" data-mod="m4" disabled title="Disponível em RC-H01">IV. Saneamento</button>
+          <button type="button" class="chapter-link" data-mod="m5" disabled title="Disponível em RC-H01">V. Clima</button>
+          <button type="button" class="chapter-link" data-mod="m6">VI. Laboratório</button>
+          <button type="button" class="chapter-link" data-mod="m7">VII. Qualidade</button>
+          <button type="button" class="chapter-link" data-mod="m8" disabled title="Disponível em RC-H01">VIII. Métodos</button>
+        </nav>
+
+        <div style="display:flex; align-items:center; gap:8px;">
+          <div class="theme-switch" role="group" aria-label="Alternar direção visual">
+            <button type="button" id="btn-theme-a" data-set-theme="dark">Dir. A · Escuro</button>
+            <button type="button" id="btn-theme-b" data-set-theme="light">Dir. B · Claro</button>
+          </div>
+          <button type="button" class="mobile-menu-btn" id="mobile-nav-select">Capítulos ▾</button>
+        </div>
+      </div>
+
+      <div class="context-ribbon">
+        <div class="shell-wrap context-inner">
+          <div class="context-fields">
+            <label>
+              <strong>Território:</strong>
+              <select class="context-select" aria-label="Território">
+                <option value="RMB">RMB Completa (8 municípios)</option>
+                <option value="1501402">Belém (1501402)</option>
+                <option value="1500800">Ananindeua (1500800)</option>
+                <option value="1501303">Barcarena (LC 164/2023)</option>
+              </select>
+            </label>
+            <label>
+              <strong>Período:</strong>
+              <select class="context-select" aria-label="Período">
+                <option>2017–2026* (Histórico)</option>
+                <option>2025 (12 meses)</option>
+              </select>
+            </label>
+          </div>
+          <div class="atlas-meta">
+            <span class="etag etag-valid">Portão SDC · Aprovado</span>
+            <span class="mono">2026-12-kw08-6</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-folio">
+      <div class="shell-wrap" id="prototype-root"></div>
+    </main>
+
+    <footer class="folio-footer">
+      <div class="shell-wrap footer-grid">
+        <div>
+          <strong>IARA Data Hub — Protótipo PD-09 (Direções A &amp; B)</strong> · Camada pública estática sob Portão SDC <span class="mono">k &gt;= 5</span> · Dados originais <span class="mono">2026-12-kw08-6</span> sem recálculo.
+        </div>
+        <div class="author-signature" aria-label="Assinatura discreta do autor">
+          <span class="avatar-slot" title="Avatar do autor (recorte do rosto, 28x28 px)"><img src="../brand/avatar-author.png" alt="Retrato do autor" width="28" height="28"></span>
+          <span class="author-meta">
+            <span class="author-name">Eric Pimentel</span>
+            <span class="author-role">Embaixador Estudantil Google Brasil 2026 · Belém–PA</span>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      let activeTheme = params.get("tema") === "b" || params.get("theme") === "light" ? "light" : "dark";
+      let activeMod = (params.get("mod") || "m1").toLowerCase();
+      if (!["m1", "m2", "m6", "m7"].includes(activeMod)) activeMod = "m1";
+
+      function applyTheme(theme) {
+        activeTheme = theme;
+        document.documentElement.setAttribute("data-theme", theme);
+        document.getElementById("btn-theme-a").classList.toggle("active", theme === "dark");
+        document.getElementById("btn-theme-b").classList.toggle("active", theme === "light");
+        document.getElementById("brand-mark-img").src =
+          theme === "dark" ? "../brand/iara-favicon.svg" : "../brand/iara-symbol.svg";
+        renderModule();
+      }
+
+      function renderM1() {
+        const barColors = activeTheme === "dark"
+          ? { bar: "#4FB3A5", partial: "#D89A3C", grid: "#23383E", ink: "#A8B5B2" }
+          : { bar: "#0D5C54", partial: "#9B5A14", grid: "#D8CEBA", ink: "#435357" };
+        const years = [
+          ["2017", 412, false], ["2018", 489, false], ["2019", 451, false], ["2020", 362, false],
+          ["2021", 892, false], ["2022", 1104, false], ["2023", 1245, false], ["2024", 1286, false],
+          ["2025", 1318, false], ["2026*", 930, true]
+        ];
+        const maxV = 1400;
+        const barsSvg = years.map(([yr, val, part], idx) => {
+          const x = 52 + idx * 62;
+          const h = Math.round((val / maxV) * 165);
+          const y = 195 - h;
+          const fill = part ? "url(#pat-partial)" : barColors.bar;
+          return `<rect x="${x}" y="${y}" width="38" height="${h}" rx="2" fill="${fill}"/>
+                  <text x="${x + 19}" y="${y - 6}" text-anchor="middle" font-family="monospace" font-size="11" fill="${barColors.ink}">${val}${part ? "*" : ""}</text>
+                  <text x="${x + 19}" y="216" text-anchor="middle" font-family="monospace" font-size="11" fill="${barColors.ink}">${yr}</text>`;
+        }).join("");
+
+        return `
+          <section class="hero-header">
+            <div>
+              <div class="kicker-line"><span>Capítulo I</span><span>·</span><span>Panorama Metropolitano</span></div>
+              <h1 class="hero-title">Visão Geral — Água, Saneamento &amp; Saúde na RMB</h1>
+              <p class="hero-lead">Síntese longitudinal dos 8 municípios da Região Metropolitana de Belém (7 até 2022; Barcarena vigente desde 2023 via LC 164/2023).</p>
+            </div>
+            <button type="button" class="btn-editorial">Ficha de Transparência (11 campos)</button>
+          </section>
+
+          <div class="epistemic-ribbon">
+            <span><strong>Limites ativos:</strong> IBGE 2023 ausente oficial · 2026* parcial (9 meses Jan–Set) · Clima INMET restrito a 2/8 municípios e ANA omitida · AIH ≠ pessoa única nem incidência · CID-10 A00–A09 multicausal.</span>
+            <span class="etag etag-partial">Modelagem Belém: Inconclusivo</span>
+          </div>
+
+          <div class="atlas-grid">
+            <article class="atlas-panel">
+              <h2 class="atlas-panel-title">Evolução Anual de Internações Hospitalares (CID-10 A00–A09 · 2017–2026*)</h2>
+              <p class="atlas-panel-sub">AIHs aprovadas SUS por município de residência (≠ pessoas únicas). Barra 2026* hachurada = 9 meses parciais; proibido comparar volume diretamente com 2025.</p>
+              <svg viewBox="0 0 690 236" width="100%" role="img" aria-label="Evolução anual de AIHs A00-A09 na RMB">
+                <defs>
+                  <pattern id="pat-partial" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                    <rect width="7" height="7" fill="${barColors.partial}" fill-opacity="0.32"/>
+                    <line x1="0" y1="0" x2="0" y2="7" stroke="${barColors.partial}" stroke-width="2.5"/>
+                  </pattern>
+                </defs>
+                <line x1="42" y1="195" x2="670" y2="195" stroke="${barColors.grid}" stroke-width="1.2"/>
+                <line x1="42" y1="112" x2="670" y2="112" stroke="${barColors.grid}" stroke-dasharray="3 4"/>
+                <line x1="42" y1="30" x2="670" y2="30" stroke="${barColors.grid}" stroke-dasharray="3 4"/>
+                <text x="36" y="198" text-anchor="end" font-family="monospace" font-size="10" fill="${barColors.ink}">0</text>
+                <text x="36" y="115" text-anchor="end" font-family="monospace" font-size="10" fill="${barColors.ink}">700</text>
+                <text x="36" y="34" text-anchor="end" font-family="monospace" font-size="10" fill="${barColors.ink}">1.400</text>
+                ${barsSvg}
+              </svg>
+            </article>
+
+            <aside class="ledger-rail" aria-label="Indicadores estruturais consolidados">
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">População RMB (Censo 2022)</span><span class="etag etag-valid">Validado</span></div>
+                <div class="ledger-value mono">2.370.545</div>
+                <div class="ledger-note">Habitantes nos 8 municípios (2023 permanece estruturalmente ausente)</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">AIHs A00–A09 Residentes (2025)</span><span class="etag etag-valid">Validado</span></div>
+                <div class="ledger-value mono">1.318</div>
+                <div class="ledger-note">Ponte auditada 2025–2026*: 2.248 residentes + 177 não residentes</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">AIHs A00–A09 (2026* Parcial)</span><span class="etag etag-partial">Parcial 9m</span></div>
+                <div class="ledger-value mono">930*</div>
+                <div class="ledger-note">Competências Jan–Set/2026; incomparável a anos completos</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Cobertura INMET Local</span><span class="etag etag-missing">2/8 Municípios</span></div>
+                <div class="ledger-value mono">63,12%</div>
+                <div class="ledger-note">Belém (A201) e Castanhal (A202); 6 municípios sem extrapolação</div>
+              </div>
+            </aside>
+          </div>
+
+          <section class="diptych">
+            <div class="diptych-col">
+              <h3>O que os dados confirmam hoje</h3>
+              <ul>
+                <li>Desigualdade estrutural de rede de água e esgoto entre Censo 2022 e SINISA 2024.</li>
+                <li>Reconciliação auditada SIH-RD: 2.425 registros (2.248 RMB + 177 não residentes).</li>
+                <li>Ruptura oficial SNIS (2017–2022) → SINISA (2023–2024) e GM 2024 negativo em 3 mun.</li>
+              </ul>
+            </div>
+            <div class="diptych-col limits">
+              <h3>O que não pode ser afirmado</h3>
+              <ul>
+                <li>Que chuva mensal cause ou preveja AIHs A00–A09 (70/72 NB2 sem evidência; LB12 p=0,0168).</li>
+                <li>Ranking único definitivo de risco municipal com apenas n=8 unidades ecológicas.</li>
+                <li>Clima local nos 6 municípios sem estação ou hidrologia fluvial (ANA indisponível).</li>
+              </ul>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderM2() {
+        const mapFile = activeTheme === "dark" ? "../cartography/rmb-8mun-official-dark.svg" : "../cartography/rmb-8mun-official-light.svg";
+        return `
+          <section class="hero-header">
+            <div>
+              <div class="kicker-line"><span>Capítulo II</span><span>·</span><span>Cartografia Oficial IBGE &amp; Sensibilidade</span></div>
+              <h1 class="hero-title">Inteligência Territorial — RMB (8 Municípios)</h1>
+              <p class="hero-lead">Não existe ranking único universal na RMB (n=8): Belém oscila 7 posições entre o Cenário C (1º em escala) e os Cenários A/D (8º).</p>
+            </div>
+            <button type="button" class="btn-editorial">Alternar Subamostra SINISA (n=5)</button>
+          </section>
+
+          <div class="epistemic-ribbon">
+            <span><strong>Falácia ecológica:</strong> escores municipais agregados não se aplicam a indivíduos nem medem causalidade. Barcarena (1501303) vigente desde a LC Estadual 164/2023.</span>
+            <span class="etag etag-valid">IBGE Malhas v3 · EPSG:4326</span>
+          </div>
+
+          <div class="atlas-grid">
+            <article class="atlas-panel">
+              <img src="${mapFile}" alt="Cartografia Oficial IBGE da Região Metropolitana de Belém" style="width:100%; height:auto; display:block; border-radius:4px;" />
+            </article>
+
+            <aside class="ledger-rail">
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Cenário A · Déficit Sanitário</span><span class="etag etag-valid">Censo 2022</span></div>
+                <div class="ledger-value serif" style="font-size:1.25rem;">1º Barcarena (0,9184)</div>
+                <div class="ledger-note">2º Santa Izabel (0,6792) · 3º Castanhal (0,6148)</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Cenário B · Carga Relativa AIH</span><span class="etag etag-valid">Taxa 100k</span></div>
+                <div class="ledger-value serif" style="font-size:1.25rem;">1º Santa Izabel (0,8736)</div>
+                <div class="ledger-note">2º Barcarena (0,8503) · 3º Belém (0,8095)</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Cenário C · Demanda Absoluta</span><span class="etag etag-valid">Volume</span></div>
+                <div class="ledger-value serif" style="font-size:1.25rem;">1º Belém (1,0000)</div>
+                <div class="ledger-note">2º Ananindeua (0,2788) · 3º Castanhal (0,1818)</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Cenário D · Lacunas de Dados</span><span class="etag etag-missing">Cobertura</span></div>
+                <div class="ledger-value serif" style="font-size:1.25rem;">1º Benevides / Sta Bárbara</div>
+                <div class="ledger-note">Ambas em 1,0000 por GM=Não + ausência INMET local</div>
+              </div>
+            </aside>
+          </div>
+        `;
+      }
+
+      function renderM6() {
+        const c = activeTheme === "dark"
+          ? { orig: "#7F918F", adj: "#4FB3A5", rule: "#23383E", ink: "#EAE4D6", clay: "#E07A5F" }
+          : { orig: "#9E927C", adj: "#0D5C54", rule: "#D8CEBA", ink: "#162328", clay: "#8F2D1C" };
+        const lags = [["Lag 0m", 0.1931, -0.0563], ["Lag 1m", 0.1401, -0.0754], ["Lag 2m", 0.1162, -0.1024], ["Lag 3m", 0.0096, -0.1441]];
+        const zeroY = 128;
+        const lagBars = lags.map(([lbl, r1, r2], idx) => {
+          const x = 86 + idx * 145;
+          const h1 = Math.round(Math.abs(r1) * 320);
+          const h2 = Math.round(Math.abs(r2) * 320);
+          const y1 = r1 >= 0 ? zeroY - h1 : zeroY;
+          const y2 = r2 >= 0 ? zeroY - h2 : zeroY;
+          return `<rect x="${x}" y="${y1}" width="32" height="${h1}" rx="2" fill="${c.orig}"/>
+                  <rect x="${x + 38}" y="${y2}" width="32" height="${h2}" rx="2" fill="${c.adj}"/>
+                  <text x="${x + 16}" y="${y1 - 5}" text-anchor="middle" font-family="monospace" font-size="10.5" fill="${c.ink}">${r1.toFixed(3)}</text>
+                  <text x="${x + 54}" y="${y2 + h2 + 13}" text-anchor="middle" font-family="monospace" font-size="10.5" fill="${c.adj}">${r2.toFixed(3)}</text>
+                  <text x="${x + 35}" y="218" text-anchor="middle" font-family="monospace" font-size="11" fill="${c.ink}">${lbl}</text>`;
+        }).join("");
+
+        return `
+          <section class="hero-header">
+            <div>
+              <div class="kicker-line"><span>Capítulo VI</span><span>·</span><span>Auditoria Estatística Reprodutível</span></div>
+              <h1 class="hero-title">Laboratório Científico — Belém NB2 &amp; Sensibilidade LOO</h1>
+              <p class="hero-lead">Sem seleção pós-hoc: todos os 4 lags simultâneos com Holm-Bonferroni, 72 especificações NB2 dependentes e diagnóstico de potência prospectiva antes da leitura LOO.</p>
+            </div>
+            <span class="etag etag-partial">Conclusão · Inconclusivo / Não Causal</span>
+          </section>
+
+          <div class="epistemic-ribbon">
+            <span><strong>Potência prospectiva (Desenho LOO):</strong> Monte Carlo (3.000 réplicas, alfa=0,05) indica apenas <strong>22,1%</strong> em n=8 e <strong>17,9%</strong> assintótica em n=5 (p exato=0,0833 para |rho|=0,90).</span>
+            <span class="etag etag-valid">p &gt;= 0,05 ≠ efeito nulo</span>
+          </div>
+
+          <div class="atlas-grid">
+            <article class="atlas-panel">
+              <h2 class="atlas-panel-title">Análise Conjunta dos 4 Lags em Belém (Janela 64m · INMET A201)</h2>
+              <p class="atlas-panel-sub">Spearman bruto vs ajustado (resíduos após tendência, degrau 2023 e harmônicos k=1,2). Legenda separada acima do gráfico evita colisão em desktop e mobile.</p>
+              <div style="display:flex; gap:18px; flex-wrap:wrap; font-size:0.78rem; margin-bottom:10px;">
+                <span><strong style="color:${c.orig};">■</strong> Spearman Bruto</span>
+                <span><strong style="color:${c.adj};">■</strong> Spearman Ajustado (tendência + sazonalidade)</span>
+              </div>
+              <svg viewBox="0 0 680 232" width="100%" role="img" aria-label="Análise conjunta dos 4 lags em Belém">
+                <line x1="56" y1="${zeroY}" x2="650" y2="${zeroY}" stroke="${c.clay}" stroke-dasharray="4 4" stroke-width="1.2"/>
+                <line x1="56" y1="64" x2="650" y2="64" stroke="${c.rule}" stroke-dasharray="2 4"/>
+                <line x1="56" y1="192" x2="650" y2="192" stroke="${c.rule}" stroke-dasharray="2 4"/>
+                <text x="48" y="68" text-anchor="end" font-family="monospace" font-size="10" fill="${c.ink}">+0,20</text>
+                <text x="48" y="${zeroY + 4}" text-anchor="end" font-family="monospace" font-size="10" fill="${c.clay}">0,00</text>
+                <text x="48" y="196" text-anchor="end" font-family="monospace" font-size="10" fill="${c.ink}">-0,20</text>
+                ${lagBars}
+              </svg>
+            </article>
+
+            <aside class="ledger-rail">
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Grade de Estabilidade NB2</span><span class="etag etag-valid">Dependentes</span></div>
+                <div class="ledger-value mono">70 / 72</div>
+                <div class="ledger-note">Especificações sem evidência (p &gt;= 0,05 · IRR 0,9138–1,1349)</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Ljung-Box Lag 12 (64m Din.)</span><span class="etag etag-partial">Autocorr. &lt;0,05</span></div>
+                <div class="ledger-value mono">0,0168</div>
+                <div class="ledger-note">Lag 6 = 0,0671 mas lag 12 denuncia sazonalidade residual</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Influência Máxima (Cook D)</span><span class="etag etag-valid">2023-01</span></div>
+                <div class="ledger-value mono">0,9326</div>
+                <div class="ledger-note">hat = 0,4523 · 114 AIHs · exclusão não estabiliza efeito positivo</div>
+              </div>
+            </aside>
+          </div>
+
+          <section class="atlas-panel" style="margin-top:20px;">
+            <h2 class="atlas-panel-title">Enquadramento Científico Auditável (Síntese Separada)</h2>
+            <div class="framing-grid">
+              <div class="framing-cell"><strong>1. Pergunta</strong>Variações mensais de chuva em Belém (A201) explicam AIHs A00–A09 além de tendência e sazonalidade?</div>
+              <div class="framing-cell"><strong>2. Sobredispersão &amp; Estimação</strong>Poisson Pearson 7,131–12,564 exige Binomial Negativa NB2-HAC com offset populacional e Holm-Bonferroni.</div>
+              <div class="framing-cell"><strong>3. Interpretação Permitida</strong>Evidência atualmente inconclusiva; p &gt;= 0,05 com n curto não prova efeito biológico nulo.</div>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderM7() {
+        const rows = [
+          ["Belém", "Validado", "Validado", "Validado", "A201 Validado", "ANA Omitida"],
+          ["Ananindeua", "Validado", "Validado", "Validado", "Sem estação", "ANA Omitida"],
+          ["Marituba", "Validado", "Validado", "Validado", "Sem estação", "ANA Omitida"],
+          ["Benevides", "Validado", "GM 2024 = Não", "Suprimido SDC", "Sem estação", "ANA Omitida"],
+          ["Santa Bárbara do Pará", "Validado", "GM 2024 = Não", "Suprimido SDC", "Sem estação", "ANA Omitida"],
+          ["Santa Izabel do Pará", "Validado", "GM 2024 = Não", "Validado", "Sem estação", "ANA Omitida"],
+          ["Castanhal", "Validado", "Validado", "Validado", "A202 Validado", "ANA Omitida"],
+          ["Barcarena (LC 164/23)", "Validado", "Validado", "Validado", "Sem estação", "ANA Omitida"],
+        ];
+        const tag = (v) => {
+          if (v.includes("Validado")) return `<span class="etag etag-valid">${v}</span>`;
+          if (v.includes("GM") || v.includes("Sem") || v.includes("Omitida") || v.includes("SDC"))
+            return `<span class="etag etag-missing">${v}</span>`;
+          return `<span class="etag etag-partial">${v}</span>`;
+        };
+        const trs = rows.map(r => `<tr><td><strong>${r[0]}</strong></td><td>${tag(r[1])}</td><td>${tag(r[2])}</td><td>${tag(r[3])}</td><td>${tag(r[4])}</td><td>${tag(r[5])}</td></tr>`).join("");
+
+        return `
+          <section class="hero-header">
+            <div>
+              <div class="kicker-line"><span>Capítulo VII</span><span>·</span><span>Governança de Dados &amp; Privacidade</span></div>
+              <h1 class="hero-title">Dados &amp; Qualidade — Cobertura Real e Portão SDC</h1>
+              <p class="hero-lead">Separação transparente entre ausências estruturais, declarações negativas, zeros observados reais e ativos locais retidos sob política Option C.</p>
+            </div>
+            <span class="etag etag-valid">Portão SDC · 4/4 Barreiras Aprovadas</span>
+          </section>
+
+          <div class="atlas-grid">
+            <article class="atlas-panel">
+              <h2 class="atlas-panel-title">Mapa de Cobertura de Fontes por Município (Safra 2024–2026*)</h2>
+              <p class="atlas-panel-sub">Ano 2023 sem estimativa populacional oficial do IBGE; 2026* parcial (9m SIH / 10m INMET). Lacunas hachuradas nunca são imputadas como zero.</p>
+              <div class="table-wrap">
+                <table class="atlas-table">
+                  <thead>
+                    <tr>
+                      <th>Município</th><th>População</th><th>Saneamento SINISA</th><th>Saúde SIH</th><th>Clima INMET</th><th>Hidrologia ANA</th>
+                    </tr>
+                  </thead>
+                  <tbody>${trs}</tbody>
+                </table>
+              </div>
+            </article>
+
+            <aside class="ledger-rail">
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Limiar SDC Operacional</span><span class="etag etag-valid">Barreira B1–B4</span></div>
+                <div class="ledger-value mono">k &gt;= 5</div>
+                <div class="ledger-note">Não é garantia absoluta de anonimização; aplica supressão complementar e auditoria cruzada</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Zeros Observados Reais</span><span class="etag etag-valid">DIAS_PERM == 0</span></div>
+                <div class="ledger-value mono">46 / 59</div>
+                <div class="ledger-note">Alta no mesmo dia em 2025 e 2026* parcial — zero genuíno preservado</div>
+              </div>
+              <div class="ledger-item">
+                <div class="ledger-top"><span class="ledger-label">Ativos Retidos Localmente</span><span class="etag etag-missing">Option C</span></div>
+                <div class="ledger-value mono">34 locais</div>
+                <div class="ledger-note">Microdados SIH-RD/.dbc retidos fora do bundle público (563.399 B em 11 arquivos)</div>
+              </div>
+            </aside>
+          </div>
+        `;
+      }
+
+      function renderModule() {
+        document.querySelectorAll(".chapter-link[data-mod]").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.mod === activeMod);
+        });
+        const root = document.getElementById("prototype-root");
+        if (activeMod === "m1") root.innerHTML = renderM1();
+        else if (activeMod === "m2") root.innerHTML = renderM2();
+        else if (activeMod === "m6") root.innerHTML = renderM6();
+        else if (activeMod === "m7") root.innerHTML = renderM7();
+      }
+
+      document.querySelectorAll(".chapter-link[data-mod]").forEach(btn => {
+        if (!btn.disabled) {
+          btn.addEventListener("click", () => {
+            activeMod = btn.dataset.mod;
+            renderModule();
+          });
+        }
+      });
+      document.getElementById("btn-theme-a").addEventListener("click", () => applyTheme("dark"));
+      document.getElementById("btn-theme-b").addEventListener("click", () => applyTheme("light"));
+
+      applyTheme(activeTheme);
+    </script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://iara-data-hub.local/schemas/transparency-card.schema.json",
+  "title": "IARA Universal Transparency Card (11 Fields)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "fonte",
+    "periodo",
+    "territorio",
+    "unidade",
+    "denominador",
+    "formula",
+    "cobertura",
+    "dados_ausentes",
+    "transformacoes",
+    "versao",
+    "limitacoes",
+    "epistemic_level",
+    "evidence_nature",
+    "m7_audit_anchor",
+    "m8_protocol_anchor"
+  ],
+  "properties": {
+    "fonte": { "type": "string", "minLength": 1 },
+    "periodo": { "type": "string", "minLength": 1 },
+    "territorio": { "type": "string", "minLength": 1 },
+    "unidade": { "type": "string", "minLength": 1 },
+    "denominador": { "type": ["string", "null"], "minLength": 1 },
+    "formula": { "type": "string", "minLength": 1 },
+    "cobertura": { "type": "string", "minLength": 1 },
+    "dados_ausentes": { "type": "string", "minLength": 1 },
+    "transformacoes": { "type": "string", "minLength": 1 },
+    "versao": { "type": "string", "minLength": 1 },
+    "limitacoes": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "epistemic_level": {
+      "type": "string",
+      "enum": ["Validado", "Exercitado", "Documentado", "Disponível"]
+    },
+    "evidence_nature": {
+      "type": "string",
+      "enum": [
+        "integridade_de_dados",
+        "descricao_estrutural",
+        "evidencia_epidemiologica",
+        "lacuna_externa"
+      ]
+    },
+    "m7_audit_anchor": { "type": "string", "minLength": 1 },
+    "m8_protocol_anchor": { "type": "string", "minLength": 1 }
+  }
+}

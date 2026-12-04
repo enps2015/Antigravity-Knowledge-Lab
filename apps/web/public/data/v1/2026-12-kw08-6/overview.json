@@ -1,0 +1,1782 @@
+{
+  "contract_version": "1.0.0",
+  "data": {
+    "ana_status": {
+      "epistemic_level": "Exercitado",
+      "http_statuses": [],
+      "message": "ANA/SNIRH HydroWeb indisponivel por bloqueio externo (HTTP 401/404/500); hidrologia omitida.",
+      "state": "EXTERNAL_UNAVAILABLE",
+      "usable_data_obtained": false
+    },
+    "annual_series": [
+      {
+        "ano": 2017,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2562951
+        },
+        "sanitation_regime": "SNIS",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 5833
+        }
+      },
+      {
+        "ano": 2018,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2613346
+        },
+        "sanitation_regime": "SNIS",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 5375
+        }
+      },
+      {
+        "ano": 2019,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2634954
+        },
+        "sanitation_regime": "SNIS",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 5298
+        }
+      },
+      {
+        "ano": 2020,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2656205
+        },
+        "sanitation_regime": "SNIS",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 3634
+        }
+      },
+      {
+        "ano": 2021,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2677089
+        },
+        "sanitation_regime": "SNIS",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 2862
+        }
+      },
+      {
+        "ano": 2022,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2370545
+        },
+        "sanitation_regime": "SNIS",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 1682
+        }
+      },
+      {
+        "ano": 2023,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sanitation_regime": "SINISA",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 1359
+        }
+      },
+      {
+        "ano": 2024,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2539097
+        },
+        "sanitation_regime": "SINISA",
+        "sih_rd_res_a00_a09": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 1795
+        }
+      },
+      {
+        "ano": 2025,
+        "ano_incompleto": false,
+        "pop_ibge": {
+          "state": "VALID",
+          "value": 2544868
+        },
+        "sanitation_regime": "NAO_PUBLICADO",
+        "sih_rd_res_a00_a09": {
+          "state": "VALID",
+          "value": 1318
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "VALID",
+          "value": 1144
+        }
+      },
+      {
+        "ano": 2026,
+        "ano_incompleto": true,
+        "pop_ibge": {
+          "state": "PARTIAL_PERIOD",
+          "value": 2550433
+        },
+        "sanitation_regime": "NAO_PUBLICADO",
+        "sih_rd_res_a00_a09": {
+          "state": "PARTIAL_PERIOD",
+          "value": 930
+        },
+        "sih_tabnet_res_a00_a09": {
+          "state": "PARTIAL_PERIOD",
+          "value": null
+        }
+      }
+    ],
+    "domain_coverage": [
+      {
+        "descricao": "Demografia IBGE Estimativas/Censo",
+        "variavel": "pop_ibge",
+        "y_2017": "8/8",
+        "y_2018": "8/8",
+        "y_2019": "8/8",
+        "y_2020": "8/8",
+        "y_2021": "8/8",
+        "y_2022": "8/8",
+        "y_2023": "0/8",
+        "y_2024": "8/8",
+        "y_2025": "8/8",
+        "y_2026": "8/8"
+      },
+      {
+        "descricao": "SNIS Agua (2017-2022)",
+        "variavel": "snis_in055",
+        "y_2017": "4/8",
+        "y_2018": "4/8",
+        "y_2019": "4/8",
+        "y_2020": "4/8",
+        "y_2021": "4/8",
+        "y_2022": "4/8",
+        "y_2023": "0/8",
+        "y_2024": "0/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "SINISA Agua (2023-2024)",
+        "variavel": "sinisa_iag0001",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "8/8",
+        "y_2024": "8/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "SINISA Perdas Distribuicao (2023-2024)",
+        "variavel": "sinisa_iag2013",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "7/8",
+        "y_2024": "8/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "SINISA Esgoto Atendimento (2023-2024)",
+        "variavel": "sinisa_ies0001",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "5/8",
+        "y_2024": "5/8",
+        "y_2025": "0/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "DATASUS TabNet AIH Res (2017-2025)",
+        "variavel": "sih_res_atend_total",
+        "y_2017": "8/8",
+        "y_2018": "8/8",
+        "y_2019": "8/8",
+        "y_2020": "8/8",
+        "y_2021": "8/8",
+        "y_2022": "8/8",
+        "y_2023": "8/8",
+        "y_2024": "8/8",
+        "y_2025": "8/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "DATASUS SIH-RD Microdados DBC Res (2025-2026p)",
+        "variavel": "sih_rd_res_cmpt_a00_a09",
+        "y_2017": "0/8",
+        "y_2018": "0/8",
+        "y_2019": "0/8",
+        "y_2020": "0/8",
+        "y_2021": "0/8",
+        "y_2022": "0/8",
+        "y_2023": "0/8",
+        "y_2024": "0/8",
+        "y_2025": "8/8",
+        "y_2026": "8/8"
+      },
+      {
+        "descricao": "ANS Cobertura Suplementar (2017-2025)",
+        "variavel": "ans_cobertura_medica_pct",
+        "y_2017": "8/8",
+        "y_2018": "8/8",
+        "y_2019": "8/8",
+        "y_2020": "8/8",
+        "y_2021": "8/8",
+        "y_2022": "8/8",
+        "y_2023": "8/8",
+        "y_2024": "8/8",
+        "y_2025": "8/8",
+        "y_2026": "0/8"
+      },
+      {
+        "descricao": "INMET Precipitacao A201/A202 (2017-2026p)",
+        "variavel": "inmet_precip_completude_pct",
+        "y_2017": "2/8",
+        "y_2018": "2/8",
+        "y_2019": "2/8",
+        "y_2020": "2/8",
+        "y_2021": "2/8",
+        "y_2022": "2/8",
+        "y_2023": "2/8",
+        "y_2024": "2/8",
+        "y_2025": "2/8",
+        "y_2026": "2/8"
+      }
+    ],
+    "editorial_contrast": {
+      "does_not_prove": [
+        "Que a variacao mensal de chuva cause ou preveja aumento de internacoes A00-A09 (70/72 modelos NB2 nulos; Ljung-Box lag 12 p=0,0168).",
+        "Qualquer ranking unico universal de risco municipal com apenas n=8 unidades ecologicas.",
+        "Clima local nos 6 municipios sem estacao INMET (36,88% da populacao) ou dinamica fluvial (ANA omitida)."
+      ],
+      "shows": [
+        "Desigualdade estrutural de agua e esgoto entre os 8 municipios no Censo 2022 e no SINISA 2024.",
+        "Ponte auditada SIH-RD 2025-2026*: 2.425 registros = 2.248 AIHs de residentes da RMB + 177 nao residentes atendidos na RMB.",
+        "Ruptura metodologica oficial entre SNIS (2017-2022) e SINISA (2023-2024) e declaracao negativa de esgoto (GM 2024) em 3 municipios."
+      ]
+    },
+    "kpis": [
+      {
+        "id": "kpi-pop-2022",
+        "label": "Populacao RMB (Censo 2022)",
+        "note": "Serie 2023 mantida nula sem interpolacao.",
+        "period": "Censo IBGE 2022 (2023 ausente oficial)",
+        "unit": "habitantes (8 municipios)",
+        "value": {
+          "state": "VALID",
+          "value": 2370545
+        }
+      },
+      {
+        "id": "kpi-aih-2025",
+        "label": "AIHs A00-A09 residentes (2025)",
+        "note": "52.73% em menores de 5 anos; A09 = 80,65%.",
+        "period": "2025 (12 competencias)",
+        "unit": "AIHs aprovadas SUS (!= pessoas)",
+        "value": {
+          "state": "VALID",
+          "value": 1318
+        }
+      },
+      {
+        "id": "kpi-aih-2026",
+        "label": "AIHs A00-A09 residentes (2026* parcial)",
+        "note": "Periodo incompleto: nao comparar totais diretamente com 2025.",
+        "period": "Jan-Set 2026* (9 competencias)",
+        "unit": "AIHs aprovadas SUS* (!= pessoas)",
+        "value": {
+          "state": "PARTIAL_PERIOD",
+          "value": 930
+        }
+      },
+      {
+        "id": "kpi-inmet-cov",
+        "label": "Cobertura INMET local RMB",
+        "note": "36,88% da populacao em 6 municipios sem estacao local.",
+        "period": "2017-2026* (A201 Belem, A202 Castanhal)",
+        "unit": "% populacao em mun. com estacao (2/8)",
+        "value": {
+          "state": "VALID",
+          "value": 63.12
+        }
+      }
+    ],
+    "municipalities": [
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 747
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 660
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 562
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 67.13
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 59.91
+        },
+        "cobertura_media_7vars_pct": 90.0,
+        "cod_ibge_7": "1501402",
+        "estacao_inmet": "A201",
+        "has_inmet_local": true,
+        "inmet_status": {
+          "state": "VALID",
+          "value": "A201"
+        },
+        "municipio": "Belém",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 1397315
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 1303403
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 3187
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1452275
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2898
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1485732
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2646
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1492745
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2279
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1499641
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2423
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1506420
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 1186
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1303403
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 906
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 1224
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1398531
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 660
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 1397315
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 562
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 1396157
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "VALID",
+          "value": 25.27
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 108
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 136
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 103
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 37.33
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 31.48
+        },
+        "cobertura_media_7vars_pct": 75.71,
+        "cod_ibge_7": "1500800",
+        "estacao_inmet": null,
+        "has_inmet_local": false,
+        "inmet_status": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "municipio": "Ananindeua",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 509227
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 478778
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 1962
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 516057
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 1810
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 525566
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2032
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 530598
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 1040
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 535547
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 139
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 540410
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 86
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 478778
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 126
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 156
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 507838
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 136
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 509227
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 103
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 510563
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "VALID",
+          "value": 37.27
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 22
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 20
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 13
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 51.07
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 22.2
+        },
+        "cobertura_media_7vars_pct": 72.85,
+        "cod_ibge_7": "1504422",
+        "estacao_inmet": null,
+        "has_inmet_local": false,
+        "inmet_status": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "municipio": "Marituba",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 119437
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 111785
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 214
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 127858
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 245
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 129321
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 209
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 131521
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 95
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 133685
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 77
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 135812
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 43
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 111785
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 61
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 24
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 118998
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 20
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 119437
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 13
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 119859
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "VALID",
+          "value": 12.98
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 0
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 9
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 8
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 70.65
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 7.17
+        },
+        "cobertura_media_7vars_pct": 44.29,
+        "cod_ibge_7": "1501501",
+        "estacao_inmet": null,
+        "has_inmet_local": false,
+        "inmet_status": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "municipio": "Benevides",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 68962
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 63567
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 29
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 60990
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 56
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 61689
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 42
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 62737
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 13
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 63768
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 14
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 64780
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 9
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 63567
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 4
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 9
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 68191
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 9
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 68962
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 8
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 69703
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 0
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 2
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 1
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 80.28
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 2.93
+        },
+        "cobertura_media_7vars_pct": 44.29,
+        "cod_ibge_7": "1506351",
+        "estacao_inmet": null,
+        "has_inmet_local": false,
+        "inmet_status": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "municipio": "Santa Bárbara do Pará",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 22530
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 21087
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 7
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 20492
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 10
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 20704
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 7
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 21079
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 21449
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 5
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 21811
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 3
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 21087
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "ZERO_REAL",
+              "value": 0
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 22288
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 2
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 22530
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 1
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 22764
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 72
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 78
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 79
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 73.97
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 8.09
+        },
+        "cobertura_media_7vars_pct": 44.29,
+        "cod_ibge_7": "1506500",
+        "estacao_inmet": null,
+        "has_inmet_local": false,
+        "inmet_status": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "municipio": "Santa Izabel do Pará",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 79195
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 73019
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 86
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 68836
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 63
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 69746
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 89
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 70801
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 54
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 71837
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 40
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 72856
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 59
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 73019
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 39
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 133
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 78317
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 78
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 79195
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 79
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 80039
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "MISSING_DECLARATION_NEG",
+          "value": null
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 170
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 152
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 123
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 43.22
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 17.19
+        },
+        "cobertura_media_7vars_pct": 77.14,
+        "cod_ibge_7": "1502400",
+        "estacao_inmet": "A202",
+        "has_inmet_local": true,
+        "inmet_status": {
+          "state": "VALID",
+          "value": "A202"
+        },
+        "municipio": "Castanhal",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 209126
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 192256
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 223
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 195253
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 180
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 198294
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 187
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 200793
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 86
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 203251
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 111
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 205667
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 207
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 192256
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 147
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 198
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 207603
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 152
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 209126
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 123
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 210592
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "VALID",
+          "value": 0.72
+        }
+      },
+      {
+        "aih_loc_2025": {
+          "state": "VALID",
+          "value": 83
+        },
+        "aih_res_2025": {
+          "state": "VALID",
+          "value": 87
+        },
+        "aih_res_2026_parcial_9m": {
+          "state": "PARTIAL_PERIOD",
+          "value": 41
+        },
+        "censo2022_agua_rede_pct": {
+          "state": "VALID",
+          "value": 31.07
+        },
+        "censo2022_esgoto_ligado_pct": {
+          "state": "VALID",
+          "value": 15.15
+        },
+        "cobertura_media_7vars_pct": 50.0,
+        "cod_ibge_7": "1501303",
+        "estacao_inmet": null,
+        "has_inmet_local": false,
+        "inmet_status": {
+          "state": "MISSING_NO_STATION",
+          "value": null
+        },
+        "municipio": "Barcarena",
+        "observacao_2026": "9 competencias RDPA2601..2609 (ano_incompleto=True)",
+        "pop_2023": {
+          "state": "MISSING_STRUCTURAL",
+          "value": null
+        },
+        "pop_2025": {
+          "state": "VALID",
+          "value": 139076
+        },
+        "pop_censo_2022": {
+          "state": "VALID",
+          "value": 126650
+        },
+        "series": [
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 125
+            },
+            "ano": 2017,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 121190
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 113
+            },
+            "ano": 2018,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 122294
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 86
+            },
+            "ano": 2019,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 124680
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 65
+            },
+            "ano": 2020,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 127027
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 53
+            },
+            "ano": 2021,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 129333
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 89
+            },
+            "ano": 2022,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 126650
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 76
+            },
+            "ano": 2023,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "MISSING_STRUCTURAL",
+              "value": null
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 49
+            },
+            "ano": 2024,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 137331
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "VALID",
+              "value": 87
+            },
+            "ano": 2025,
+            "ano_incompleto": false,
+            "pop_ibge": {
+              "state": "VALID",
+              "value": 139076
+            }
+          },
+          {
+            "aih_res_a00_a09": {
+              "state": "PARTIAL_PERIOD",
+              "value": 41
+            },
+            "ano": 2026,
+            "ano_incompleto": true,
+            "pop_ibge": {
+              "state": "PARTIAL_PERIOD",
+              "value": 140756
+            }
+          }
+        ],
+        "sinisa2024_ies0001_pct": {
+          "state": "VALID",
+          "value": 27.13
+        }
+      }
+    ],
+    "rmb_summary": {
+      "aih_res_2025_12m": 1318,
+      "aih_res_2026_9m_parcial": 930,
+      "inmet_pop_covered_pct": 63.12,
+      "inmet_pop_uncovered_pct": 36.88,
+      "pct_lt5_2025": 52.73,
+      "pct_lt5_2026_parcial": 48.28,
+      "pop_censo_2022": 2370545,
+      "pop_est_2025": 2544868
+    },
+    "territory_scope": {
+      "barcarena_vigencia_inicio": 2023,
+      "municipalities_count": 8,
+      "name": "Regiao Metropolitana de Belem (RMB)",
+      "pre_2023_count": 7
+    }
+  },
+  "epistemic_level": "Validado",
+  "module": "M1",
+  "release_id": "2026-12-kw08-6",
+  "resource": "overview",
+  "state_flags": {
+    "has_partial_period": true,
+    "partial_years": [
+      2026
+    ],
+    "sdc_applied": true,
+    "sdc_threshold_k": 5
+  },
+  "transparency_card": {
+    "cobertura": "8/8 mun. em Demografia/Saude/Censo 2022; 5/8 em SINISA IES0001; 2/8 em INMET (63,12% pop.); 0/8 em ANA",
+    "dados_ausentes": "IBGE 2023 (estrutural), 3 mun. GM 2024 = Nao em esgoto, 6/8 mun. sem INMET, ANA indisponivel",
+    "denominador": "Populacao IBGE Censo 2022 (2.370.545) e Estimativas 2025 (2.544.868); 2023 ausente oficial",
+    "epistemic_level": "Validado",
+    "evidence_nature": "descricao_estrutural",
+    "fonte": "IBGE (SIDRA 4714/6579 e Estimativas), DATASUS (SIH-RD/TabNet), SNSA (SNIS/SINISA/GM), INMET e ANS",
+    "formula": "Consolidacao longitudinal RMB v2 (8x10) sem interpolacao de lacunas e sob SDC k >= 5",
+    "limitacoes": [
+      "AIH aprovada nao equivale a pessoa unica nem a incidencia populacional",
+      "Proibido comparar volume parcial 2026* (9m) diretamente contra anos de 12 meses",
+      "Associacao chuva-AIH em Belem permanece inconclusiva (70/72 modelos NB2 com p >= 0,05)",
+      "Hidrologia ANA/SNIRH indisponivel neste ciclo (HTTP 401/404/500)"
+    ],
+    "m7_audit_anchor": "/dados-qualidade?aba=cobertura",
+    "m8_protocol_anchor": "/evidencias-metodos#protocolo",
+    "periodo": "2017-2025 completos e 2026* parcial (Jan-Set SIH-RD / Jan-Out INMET)",
+    "territorio": "Regiao Metropolitana de Belem (8 municipios; Barcarena vigente na RMB desde 2023)",
+    "transformacoes": "Reconciliacao de chaves 6/7d, separacao MUNIC_RES vs MUNIC_MOV e supressao SDC k>=5",
+    "unidade": "Populacao (hab.), AIH aprovada SUS (nao equivale a pessoa unica), cobertura (%), chuva (mm)",
+    "versao": "IARA Panel v2 / 2026-12-kw08-6"
+  }
+}

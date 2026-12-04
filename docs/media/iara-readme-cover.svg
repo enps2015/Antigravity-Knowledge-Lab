@@ -1,33 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="620" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
-<title id="title">IARA Data Hub — Água, Saneamento &amp; Saúde na Amazônia</title>
-<desc id="desc">Capa editorial com linhas inspiradas em rios amazônicos, nós de dados e a identidade cromática do IARA.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-labelledby="t d">
+<title id="t">IARA Data Hub — Observatório territorial da Amazônia</title>
+<desc id="d">Capa editorial de ciência de dados e território, com mapa abstrato da região estuarina, confluências fluviais, curvas topográficas e identidade IARA.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F1A33"/><stop offset=".58" stop-color="#1A2A4F"/><stop offset="1" stop-color="#123F48"/></linearGradient>
-  <linearGradient id="river" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FE3D0"/><stop offset="1" stop-color="#9DB4FF"/></linearGradient>
-  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#A8C7D9" stroke-opacity=".08" stroke-width="1"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b34"/><stop offset=".52" stop-color="#1a2c4b"/><stop offset="1" stop-color="#123f43"/></linearGradient>
+ <linearGradient id="land" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6b9b82" stop-opacity=".82"/><stop offset="1" stop-color="#244e4c" stop-opacity=".2"/></linearGradient>
+ <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#54d8c6"/><stop offset="1" stop-color="#789bd7"/></linearGradient>
+ <pattern id="mesh" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#d4e3e7" stroke-opacity=".065"/></pattern>
+ <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
 </defs>
-<rect width="1600" height="620" rx="28" fill="url(#bg)"/><rect width="1600" height="620" rx="28" fill="url(#grid)"/>
-<g opacity=".18" fill="none" stroke="#8FAAC8" stroke-width="1.4">
-<path d="M960-30C900 90 1110 120 1020 230S890 370 1040 650"/><path d="M1100-30C1040 90 1240 140 1140 250S1040 390 1170 650"/><path d="M1250-30C1180 100 1380 160 1280 270S1180 420 1320 650"/>
+<rect width="1600" height="640" rx="26" fill="url(#bg)"/><rect width="1600" height="640" rx="26" fill="url(#mesh)"/>
+<!-- Topographic contours -->
+<g fill="none" stroke="#b9d5c9" stroke-opacity=".16" stroke-width="1.5">
+ <path d="M850-60C1040 40 840 130 1000 210S1240 300 1100 420 990 560 1200 700"/>
+ <path d="M910-70C1100 30 900 130 1060 210S1300 300 1160 420 1050 560 1260 700"/>
+ <path d="M970-80C1160 20 960 130 1120 210S1360 300 1220 420 1110 560 1320 700"/>
+ <path d="M1030-90C1220 10 1020 130 1180 210S1420 300 1280 420 1170 560 1380 700"/>
+ <path d="M1090-100C1280 0 1080 130 1240 210S1480 300 1340 420 1230 560 1440 700"/>
 </g>
-<g fill="none" stroke="url(#river)" stroke-width="7" stroke-linecap="round" filter="url(#glow)">
-<path d="M1010 72C920 142 1080 196 1018 258S900 365 1038 470 1130 554 1080 650"/>
-<path d="M1250 45C1185 130 1288 178 1202 250S1080 356 1162 438 1260 548 1225 650" opacity=".85"/>
-<path d="M1450 100C1350 180 1450 240 1350 300S1240 390 1320 475 1410 550 1390 650" opacity=".65"/>
+<!-- Abstract estuary territory -->
+<g transform="translate(890 70)">
+ <path d="M150 40 250 10 325 58 390 44 455 110 428 174 480 230 430 300 450 365 380 408 318 390 270 452 195 420 150 455 92 400 50 330 78 258 20 202 58 130Z" fill="url(#land)" stroke="#b8d8c8" stroke-opacity=".55" stroke-width="2"/>
+ <path d="M150 40 250 10 325 58 390 44 455 110 428 174 480 230 430 300 450 365 380 408 318 390 270 452 195 420 150 455 92 400 50 330 78 258 20 202 58 130Z" fill="none" stroke="#d6e9dc" stroke-opacity=".25" stroke-dasharray="4 8" stroke-width="1.5"/>
+ <path d="M0 120C110 140 105 210 175 230S290 240 320 300 395 350 500 315" fill="none" stroke="url(#water)" stroke-width="18" stroke-linecap="round" opacity=".85"/>
+ <path d="M180 -5C165 80 210 120 175 230S115 330 135 475" fill="none" stroke="#63cfc0" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+ <path d="M300 20C270 110 310 170 320 300" fill="none" stroke="#7ba7d9" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+ <g fill="#ffc15e" stroke="#10213a" stroke-width="5">
+  <circle cx="175" cy="230" r="10"/><circle cx="320" cy="300" r="9"/><circle cx="135" cy="380" r="8"/><circle cx="390" cy="350" r="8"/>
+ </g>
+ <g fill="#e9f3ed" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="1.5" opacity=".9">
+  <text x="165" y="210">GUAMÁ</text><text x="330" y="288">CONFLUÊNCIA</text><text x="70" y="370">ESTUÁRIO</text>
+ </g>
 </g>
-<g fill="#4FE3D0" stroke="#0F1A33" stroke-width="5">
-<circle cx="1018" cy="258" r="12"/><circle cx="1038" cy="470" r="12"/><circle cx="1202" cy="250" r="10"/><circle cx="1162" cy="438" r="10"/><circle cx="1350" cy="300" r="9"/>
+<!-- IARA mark, inspired by its actual symbol -->
+<g transform="translate(112 104)">
+ <rect width="78" height="78" rx="18" fill="#ecf0f4" fill-opacity=".1" stroke="#4fe3d0" stroke-opacity=".65"/>
+ <path d="M19 56C23 39 29 34 39 29V15M59 56C55 39 49 34 39 29" fill="none" stroke="#4fe3d0" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="39" cy="29" r="5" fill="#ffc15e"/><circle cx="19" cy="56" r="3" fill="#4fe3d0"/><circle cx="59" cy="56" r="3" fill="#4fe3d0"/>
 </g>
-<g transform="translate(108 112)">
-<rect width="74" height="74" rx="18" fill="#ECF0F4" fill-opacity=".12" stroke="#4FE3D0" stroke-opacity=".8"/>
-<path d="M18 50C28 37 35 26 42 18M42 18C49 27 53 36 57 50M18 50H57" fill="none" stroke="#4FE3D0" stroke-width="4" stroke-linecap="round"/>
-<circle cx="42" cy="18" r="5" fill="#FFC15E"/>
-</g>
-<text x="108" y="270" fill="#4FE3D0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="5">OBSERVATÓRIO TERRITORIAL • AMAZÔNIA</text>
-<text x="102" y="370" fill="#F4F1E8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="82" font-weight="750" letter-spacing="-2">IARA Data Hub</text>
-<text x="108" y="426" fill="#D3DDED" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="29" font-weight="450">Água, Saneamento &amp; Saúde na Amazônia</text>
-<path d="M108 475H680" stroke="#4FE3D0" stroke-width="3" opacity=".8"/>
-<text x="108" y="520" fill="#C3CDE3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19">Dados públicos • Inteligência territorial • Transparência científica</text>
-<text x="108" y="565" fill="#9DB4FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="2">REGIÃO METROPOLITANA DE BELÉM · PARÁ · BRASIL</text>
+<text x="112" y="250" fill="#4fe3d0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="4.5">OBSERVATÓRIO TERRITORIAL • AMAZÔNIA</text>
+<text x="104" y="354" fill="#f4f1e8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="78" font-weight="750" letter-spacing="-2.5">IARA Data Hub</text>
+<text x="112" y="410" fill="#d4dfec" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27">Água, Saneamento &amp; Saúde na Amazônia</text>
+<path d="M112 455H690" stroke="#4fe3d0" stroke-width="2.5" opacity=".8"/>
+<text x="112" y="498" fill="#c3cde3" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Ciência de dados · Inteligência territorial · Transparência metodológica</text>
+<text x="112" y="548" fill="#9db4ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2.3">BELÉM · PARÁ · BRASIL</text>
+<text x="112" y="590" fill="#aab9cd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="1.6">ERIC PIMENTEL  /  GOOGLE STUDENT AMBASSADOR 2026</text>
 </svg>
